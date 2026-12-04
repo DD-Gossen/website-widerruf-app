@@ -24,7 +24,7 @@
 - No reason required; the optional reason section is hidden by default
 - All form texts editable in every language; form uses the theme's font
 - Small "Powered by Maiko" line below the form
-- Dashboard with all withdrawals, status, notes and CSV export (ID, date, time, time zone, UTC timestamp, order number, name, email, reason, status)
+- Dashboard with all withdrawals, status, notes and CSV export (ID, date, time, time zone, UTC timestamp, order number, name, email, reason, status, withdrawn items with quantities, customer's item description, reason details)
 - Retention 365 days by default, adjustable from 1 to 3,650 days on every plan; older entries are deleted automatically
 - After uninstalling, dashboard access ends; all store data is deleted after Shopify's deletion request (48 hours after uninstall), at the latest within 30 days
 
