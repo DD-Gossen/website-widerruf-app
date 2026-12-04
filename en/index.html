@@ -150,14 +150,101 @@
                 "@type": "Answer",
                 "text": "The Free plan is free forever and includes the form, confirmation emails in all 24 EU languages and the dashboard. The Pro plan costs $12/month or $120/year (17% savings) and adds automatic Shopify Returns, product exclusions, your own withdrawal period and a custom sender domain, among other features."
             }
-        }
-    ,
+        },
         {
             "@type": "Question",
             "name": "Can I exclude certain products from withdrawal?",
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Yes. With the Pro plan you can define product tags (e.g. e-book, custom-made). Products with these tags are automatically excluded from withdrawal. Whole collections can be excluded as well. The withdrawal period in the form counts from delivery: 20 days on the Free plan, adjustable with Pro (from 14 days or unlimited)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does the Free plan cover everything the EU withdrawal button requires?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Everything Directive (EU) 2023/2673 requires is included in the Free plan: a clearly labelled withdrawal link in the store, a form that works without customer login and for guest orders, selection of single items and quantities, a second step with the button \"Confirm withdrawal\", and an immediate confirmation email with the content of the declaration and the date and time of receipt. Form and email are available in all 24 EU languages. Pro adds convenience features such as automatic Shopify Returns, product exclusions, your own colours and logo, and removing the Maiko branding."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is the form available during the whole withdrawal period, also before delivery?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The form is permanently available in the store and Maiko never rejects a withdrawal because of time. Withdrawals before delivery and orders without a recorded delivery date are accepted. If Shopify has a confirmed delivery date and the withdrawal arrives after the period (20 days from delivery on Free, your own period on Pro), it is still accepted and only marked for you as \"deadline possibly exceeded\". You decide how to handle it. This also covers national rules with longer periods."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can customers withdraw without an order number?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The form asks for name, email and order number. If the number cannot be matched to an order, for example because the customer typed it wrong or only knows the purchase date, the withdrawal is still accepted. The customer then describes the items in a free text field. This setting is on by default for new installs and can be switched off in the settings."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does the customer have to give a reason?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. A reason is not required by law, so the reason section is hidden by default. You can switch it on in the form editor. It then stays optional."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What does the confirmation email contain, and which time zone is used?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The customer receives the email right after submitting, in the language they used in the store, for example Slovenian. It contains the name, order number, the withdrawn items with quantities or the customer's own item description, and the date and time of receipt. The time is set by our server at the moment the declaration is stored, not by the customer's device. Date and time are shown in Central European Time (Europe/Berlin, the same as Ljubljana or Vienna). The CSV export additionally contains the time zone and the UTC timestamp. To see the email yourself, install the app and submit a test withdrawal with your own email address."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is the Free plan really free, and are there limits?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The Free plan is free without time limit. There is no limit on the number of withdrawals per month or in total. The only restriction is spam protection: more than 10 submissions from the same email address within 10 minutes are blocked."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How long are withdrawals stored, and what does the CSV export contain?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Withdrawals are stored for 365 days by default. You can set your own period between 1 and 3,650 days on every plan, older entries are then deleted automatically. The CSV export contains withdrawal ID, date, time, time zone, UTC timestamp (ISO 8601), order number, customer name, email, reason and status. The withdrawn items and the customer's free text are shown in the detail view of each withdrawal and in the confirmation email."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What happens to the data when I uninstall the app?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Access to the dashboard ends when you uninstall. Shopify asks us to delete the store data 48 hours after uninstalling, and we delete all withdrawals and settings then, at the latest within 30 days. Export the CSV file before uninstalling if you need the records."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Where does the form appear, and what can I customise on Free?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The onboarding creates a withdrawal page and links it in your menu, footer or as a floating button, whichever you choose. You can also link the page from your existing footer yourself. On Free you can edit all texts and labels in every language, the form uses your theme's font. Colours, corner radius, the logo in emails and a custom menu label are part of Pro. On Free a small line \"Powered by Maiko\" appears below the form. Pro removes it."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is there a data processing agreement (DPA), and who are the sub-processors?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The DPA under Art. 28 GDPR applies to all plans, including Free. You accept it in the app settings, the full text is at widerruf.app/dpa.html. Sub-processors: Fly.io for the application server and database in Frankfurt, Germany, and Mailjet for email delivery in France. All processing takes place in the EU."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Has Maiko been checked against the law in my country?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Maiko implements the functions required by Directive (EU) 2023/2673, which every EU country transposes with almost the same wording, for example § 356a BGB in Germany, § 13a FAGG in Austria and Article 138a ZVPot-1 in Slovenia. We are software developers and have not obtained a separate legal opinion for each country. The legal assessment of your store, your withdrawal policy and your legal texts stays with you or your lawyer."
             }
         }
     ]
@@ -882,7 +969,7 @@
       transition: max-height .3s ease;
     }
 
-    .faq-item.open .faq-a { max-height: 200px; }
+    .faq-item.open .faq-a { max-height: 900px; }
 
     .faq-a p {
       padding-bottom: 20px;
@@ -1431,6 +1518,50 @@
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Can I exclude certain products from withdrawal?</button>
           <div class="faq-a"><p>Yes. With the Pro plan you can define product tags, e.g. "e-book" or "custom-made". Products with these tags are automatically hidden in the withdrawal form. Whole collections can be excluded as well. The withdrawal period in the form counts from delivery: 20 days on the Free plan, adjustable with Pro (from 14 days or unlimited).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Does the Free plan cover everything the EU withdrawal button requires?</button>
+          <div class="faq-a"><p>Yes. Everything Directive (EU) 2023/2673 requires is included in the Free plan: a clearly labelled withdrawal link in the store, a form that works without customer login and for guest orders, selection of single items and quantities, a second step with the button "Confirm withdrawal", and an immediate confirmation email with the content of the declaration and the date and time of receipt. Form and email are available in all 24 EU languages. Pro adds convenience features such as automatic Shopify Returns, product exclusions, your own colours and logo, and removing the Maiko branding.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Is the form available during the whole withdrawal period, also before delivery?</button>
+          <div class="faq-a"><p>Yes. The form is permanently available in the store and Maiko never rejects a withdrawal because of time. Withdrawals before delivery and orders without a recorded delivery date are accepted. If Shopify has a confirmed delivery date and the withdrawal arrives after the period (20 days from delivery on Free, your own period on Pro), it is still accepted and only marked for you as "deadline possibly exceeded". You decide how to handle it. This also covers national rules with longer periods.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Can customers withdraw without an order number?</button>
+          <div class="faq-a"><p>The form asks for name, email and order number. If the number cannot be matched to an order, for example because the customer typed it wrong or only knows the purchase date, the withdrawal is still accepted. The customer then describes the items in a free text field. This setting is on by default for new installs and can be switched off in the settings.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Does the customer have to give a reason?</button>
+          <div class="faq-a"><p>No. A reason is not required by law, so the reason section is hidden by default. You can switch it on in the form editor. It then stays optional.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">What does the confirmation email contain, and which time zone is used?</button>
+          <div class="faq-a"><p>The customer receives the email right after submitting, in the language they used in the store, for example Slovenian. It contains the name, order number, the withdrawn items with quantities or the customer's own item description, and the date and time of receipt. The time is set by our server at the moment the declaration is stored, not by the customer's device. Date and time are shown in Central European Time (Europe/Berlin, the same as Ljubljana or Vienna). The CSV export additionally contains the time zone and the UTC timestamp. To see the email yourself, install the app and submit a test withdrawal with your own email address.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Is the Free plan really free, and are there limits?</button>
+          <div class="faq-a"><p>The Free plan is free without time limit. There is no limit on the number of withdrawals per month or in total. The only restriction is spam protection: more than 10 submissions from the same email address within 10 minutes are blocked.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">How long are withdrawals stored, and what does the CSV export contain?</button>
+          <div class="faq-a"><p>Withdrawals are stored for 365 days by default. You can set your own period between 1 and 3,650 days on every plan, older entries are then deleted automatically. The CSV export contains withdrawal ID, date, time, time zone, UTC timestamp (ISO 8601), order number, customer name, email, reason and status. The withdrawn items and the customer's free text are shown in the detail view of each withdrawal and in the confirmation email.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">What happens to the data when I uninstall the app?</button>
+          <div class="faq-a"><p>Access to the dashboard ends when you uninstall. Shopify asks us to delete the store data 48 hours after uninstalling, and we delete all withdrawals and settings then, at the latest within 30 days. Export the CSV file before uninstalling if you need the records.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Where does the form appear, and what can I customise on Free?</button>
+          <div class="faq-a"><p>The onboarding creates a withdrawal page and links it in your menu, footer or as a floating button, whichever you choose. You can also link the page from your existing footer yourself. On Free you can edit all texts and labels in every language, the form uses your theme's font. Colours, corner radius, the logo in emails and a custom menu label are part of Pro. On Free a small line "Powered by Maiko" appears below the form. Pro removes it.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Is there a data processing agreement (DPA), and who are the sub-processors?</button>
+          <div class="faq-a"><p>Yes. The DPA under Art. 28 GDPR applies to all plans, including Free. You accept it in the app settings, the full text is at widerruf.app/dpa.html. Sub-processors: Fly.io for the application server and database in Frankfurt, Germany, and Mailjet for email delivery in France. All processing takes place in the EU.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Has Maiko been checked against the law in my country?</button>
+          <div class="faq-a"><p>Maiko implements the functions required by Directive (EU) 2023/2673, which every EU country transposes with almost the same wording, for example § 356a BGB in Germany, § 13a FAGG in Austria and Article 138a ZVPot-1 in Slovenia. We are software developers and have not obtained a separate legal opinion for each country. The legal assessment of your store, your withdrawal policy and your legal texts stays with you or your lawyer.</p></div>
         </div>
       </div>
     </div>

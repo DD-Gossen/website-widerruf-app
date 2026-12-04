@@ -1,0 +1,48 @@
+# Maiko - EU Withdrawal Button
+
+> Shopify app that adds the EU withdrawal button (Directive (EU) 2023/2673) to a store: a withdrawal link, a two-step withdrawal form without customer login and an immediate confirmation email in all 24 EU languages. Everything the directive requires is in the Free plan. Built by Maik Gossen, DD-Gossen, Germany. Contact: info@dd-gossen.com
+
+- App listing: https://apps.shopify.com/widerruf-app
+- Website (English): https://widerruf.app/en/
+- Website (German): https://widerruf.app/
+- FAQ with all details (English): https://widerruf.app/en/#faq
+- Data processing agreement (DPA, English): https://widerruf.app/dpa.html
+- Auftragsverarbeitungsvertrag (AVV, German): https://widerruf.app/avv.html
+
+## Free plan (free without time limit)
+
+- Withdrawal link in menu, footer or as floating button, form on its own page
+- Works without customer login and for guest orders
+- Customers select single items and quantities
+- Second step with the button "Confirm withdrawal" (translated in all 24 EU languages, Slovenian: "Potrdi odstop")
+- Immediate confirmation email with name, order number, withdrawn items or the customer's own item description, and date and time of receipt
+- Time of receipt set by the server when the declaration is stored, shown in Central European Time (Europe/Berlin); CSV export adds time zone and UTC timestamp (ISO 8601)
+- Form and confirmation email in all 24 EU languages, in the language the customer uses in the store
+- No limit on the number of withdrawals; spam protection blocks more than 10 submissions from the same email within 10 minutes
+- Form is always available and never rejects a withdrawal because of time, also before delivery and without a delivery date; late withdrawals (after a confirmed delivery date plus 20 days on Free) are accepted and only marked for the merchant
+- Withdrawals without a matching order number are accepted; the customer describes the items in a free text field (default for new installs, can be switched off)
+- No reason required; the optional reason section is hidden by default
+- All form texts editable in every language; form uses the theme's font
+- Small "Powered by Maiko" line below the form
+- Dashboard with all withdrawals, status, notes and CSV export (ID, date, time, time zone, UTC timestamp, order number, name, email, reason, status)
+- Retention 365 days by default, adjustable from 1 to 3,650 days on every plan; older entries are deleted automatically
+- After uninstalling, dashboard access ends; all store data is deleted after Shopify's deletion request (48 hours after uninstall), at the latest within 30 days
+
+## Pro plan ($12/month or $120/year)
+
+- Automatic Shopify Returns
+- Exclude products by tag or collection
+- Own withdrawal period (from 14 days or no limit) for the late marker
+- Own colours and corner radius for the form, logo in emails, custom menu label
+- Custom sender domain or own SMTP server
+- No "Powered by Maiko" line
+
+## Data protection
+
+- DPA under Art. 28 GDPR applies to all plans, including Free
+- Sub-processors: Fly.io (application server and database, Frankfurt, Germany), Mailjet (email delivery, France)
+- All processing in the EU
+
+## Legal note
+
+Maiko implements the functions required by Directive (EU) 2023/2673 and its national versions, for example § 356a BGB (Germany), § 13a FAGG (Austria) and Article 138a ZVPot-1 (Slovenia). There is no separate legal opinion per country. The legal assessment of a store and its legal texts stays with the merchant.

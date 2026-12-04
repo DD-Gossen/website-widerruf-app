@@ -150,14 +150,101 @@
                 "@type": "Answer",
                 "text": "Der Free-Plan ist dauerhaft kostenlos und enthält das Formular, Bestätigungsmails in allen 24 EU-Sprachen und das Dashboard. Der Pro-Plan kostet $12/Monat oder $120/Jahr (17% Ersparnis) und bietet unter anderem automatische Shopify Returns, Produktausschlüsse, eine eigene Widerrufsfrist und eine eigene Absender-Domain."
             }
-        }
-    ,
+        },
         {
             "@type": "Question",
             "name": "Kann ich bestimmte Produkte vom Widerruf ausschließen?",
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Ja. Im Pro-Plan kannst du Produkt-Tags festlegen (z.B. E-Book, Maßanfertigung). Produkte mit diesen Tags werden automatisch vom Widerruf ausgeschlossen. Auch ganze Kollektionen lassen sich ausschließen. Die Widerrufsfrist im Formular zählt ab Lieferung: im Free-Plan 20 Tage, mit Pro legst du sie selbst fest (ab 14 Tagen oder ohne Begrenzung)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Deckt der Free-Plan alles ab, was der Widerrufsbutton verlangt?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Alles, was die Richtlinie (EU) 2023/2673 und § 356a BGB verlangen, ist im Free-Plan enthalten: ein gut sichtbarer Widerrufslink im Shop, ein Formular ohne Kundenlogin, auch für Gastbestellungen, die Auswahl einzelner Artikel und Mengen, ein zweiter Schritt mit dem Button „Widerruf bestätigen“ und sofort eine Eingangsbestätigung per E-Mail mit dem Inhalt der Erklärung sowie Datum und Uhrzeit des Eingangs. Formular und Mail gibt es in allen 24 EU-Sprachen. Pro ergänzt Komfort wie automatische Shopify-Retouren, Produktausschlüsse, eigene Farben und Logo und das Entfernen des Maiko-Hinweises."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ist das Formular während der ganzen Widerrufsfrist erreichbar, auch vor der Lieferung?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Das Formular ist dauerhaft im Shop erreichbar, und Maiko lehnt nie einen Widerruf wegen der Zeit ab. Widerrufe vor der Lieferung und bei Bestellungen ohne Zustelldatum werden angenommen. Kennt Shopify ein bestätigtes Zustelldatum und kommt der Widerruf nach der Frist (20 Tage ab Lieferung im Free-Plan, eigene Frist mit Pro), wird er trotzdem angenommen und für dich nur als „Frist möglicherweise abgelaufen“ markiert. Du entscheidest, wie du damit umgehst. So passt es auch zu Ländern mit längeren Fristen."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Geht ein Widerruf auch ohne Bestellnummer?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Das Formular fragt nach Name, E-Mail und Bestellnummer. Lässt sich die Nummer keiner Bestellung zuordnen, etwa weil sie falsch eingetippt wurde oder der Kunde nur das Kaufdatum kennt, wird der Widerruf trotzdem angenommen. Der Kunde beschreibt die Artikel dann in einem Freitextfeld. Diese Einstellung ist bei neuen Installationen an und lässt sich in den Einstellungen abschalten."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Muss der Kunde einen Grund angeben?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nein. Rechtlich ist kein Grund nötig, deshalb ist die Abfrage standardmäßig ausgeblendet. Du kannst sie im Formular-Editor einschalten. Sie bleibt dann freiwillig."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Was steht in der Bestätigungsmail, und welche Zeitzone gilt?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Der Kunde bekommt die Mail direkt nach dem Absenden, in der Sprache, die er im Shop nutzt. Sie enthält Name, Bestellnummer, die widerrufenen Artikel mit Menge oder die eigene Beschreibung des Kunden sowie Datum und Uhrzeit des Eingangs. Den Zeitpunkt setzt unser Server beim Speichern der Erklärung, nicht das Gerät des Kunden. Datum und Uhrzeit stehen in mitteleuropäischer Zeit (Europe/Berlin). Der CSV-Export enthält zusätzlich die Zeitzone und den UTC-Zeitstempel. Wenn du die Mail selbst sehen willst, installiere die App und schick einen Testwiderruf an deine eigene Adresse."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ist der Free-Plan wirklich kostenlos, und gibt es Grenzen?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Der Free-Plan ist ohne zeitliche Begrenzung kostenlos. Es gibt keine Höchstzahl an Widerrufen, weder pro Monat noch insgesamt. Einzige Grenze ist der Spamschutz: Mehr als 10 Absendungen von derselben E-Mail-Adresse innerhalb von 10 Minuten werden blockiert."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Wie lange werden Widerrufe gespeichert, und was enthält der CSV-Export?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Widerrufe werden standardmäßig 365 Tage gespeichert. Du kannst in jedem Plan eine eigene Frist zwischen 1 und 3.650 Tagen einstellen, ältere Einträge werden dann automatisch gelöscht. Der CSV-Export enthält Widerrufs-ID, Datum, Uhrzeit, Zeitzone, UTC-Zeitstempel (ISO 8601), Bestellnummer, Kundenname, E-Mail, Grund und Status. Die widerrufenen Artikel und den Freitext des Kunden siehst du in der Detailansicht jedes Widerrufs und in der Bestätigungsmail."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Was passiert mit den Daten, wenn ich die App deinstalliere?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Mit der Deinstallation endet der Zugang zum Dashboard. Shopify fordert uns 48 Stunden danach auf, die Shopdaten zu löschen, und wir löschen dann alle Widerrufe und Einstellungen, spätestens innerhalb von 30 Tagen. Exportiere vorher die CSV-Datei, wenn du die Einträge brauchst."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Wo erscheint das Formular, und was kann ich im Free-Plan anpassen?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Das Onboarding legt eine Widerrufsseite an und verlinkt sie im Menü, im Footer oder als schwebenden Button, je nachdem, was du wählst. Du kannst die Seite auch selbst aus deinem bestehenden Footer verlinken. Im Free-Plan bearbeitest du alle Texte und Beschriftungen in jeder Sprache, das Formular nutzt die Schrift deines Themes. Farben, Eckenradius, Logo in der Mail und ein eigener Menütext gehören zu Pro. Im Free-Plan steht unter dem Formular eine kleine Zeile „Powered by Maiko“. Mit Pro fällt sie weg."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Gibt es einen Auftragsverarbeitungsvertrag (AVV), und wer sind die Unterauftragsverarbeiter?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Der AVV nach Art. 28 DSGVO gilt für alle Pläne, auch für Free. Du akzeptierst ihn in den Einstellungen der App, den vollständigen Text findest du unter widerruf.app/avv.html. Unterauftragsverarbeiter sind Fly.io für App-Server und Datenbank in Frankfurt und Mailjet für den Mailversand in Frankreich. Alle Daten werden in der EU verarbeitet."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Wurde Maiko für das Recht in meinem Land geprüft?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Maiko setzt die Funktionen um, die die Richtlinie (EU) 2023/2673 verlangt. Die EU-Länder übernehmen sie fast wortgleich, etwa mit § 356a BGB in Deutschland, § 13a FAGG in Österreich und Artikel 138a ZVPot-1 in Slowenien. Wir sind Softwareentwickler und haben kein eigenes Rechtsgutachten für jedes Land eingeholt. Die rechtliche Bewertung deines Shops, deiner Widerrufsbelehrung und deiner Rechtstexte liegt bei dir oder deinem Anwalt."
             }
         }
     ]
@@ -881,7 +968,7 @@
       transition: max-height .3s ease;
     }
 
-    .faq-item.open .faq-a { max-height: 200px; }
+    .faq-item.open .faq-a { max-height: 900px; }
 
     .faq-a p {
       padding-bottom: 20px;
@@ -1430,6 +1517,50 @@
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kann ich bestimmte Produkte vom Widerruf ausschließen?</button>
           <div class="faq-a"><p>Ja. Du kannst im Pro-Plan Produkt-Tags festlegen, z.B. "E-Book" oder "Maßanfertigung". Produkte mit diesen Tags werden im Widerrufsformular automatisch ausgeblendet. Auch ganze Kollektionen lassen sich ausschließen. Die Widerrufsfrist im Formular zählt ab Lieferung: im Free-Plan 20 Tage, mit Pro legst du sie selbst fest (ab 14 Tagen oder ohne Begrenzung).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Deckt der Free-Plan alles ab, was der Widerrufsbutton verlangt?</button>
+          <div class="faq-a"><p>Ja. Alles, was die Richtlinie (EU) 2023/2673 und § 356a BGB verlangen, ist im Free-Plan enthalten: ein gut sichtbarer Widerrufslink im Shop, ein Formular ohne Kundenlogin, auch für Gastbestellungen, die Auswahl einzelner Artikel und Mengen, ein zweiter Schritt mit dem Button „Widerruf bestätigen“ und sofort eine Eingangsbestätigung per E-Mail mit dem Inhalt der Erklärung sowie Datum und Uhrzeit des Eingangs. Formular und Mail gibt es in allen 24 EU-Sprachen. Pro ergänzt Komfort wie automatische Shopify-Retouren, Produktausschlüsse, eigene Farben und Logo und das Entfernen des Maiko-Hinweises.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ist das Formular während der ganzen Widerrufsfrist erreichbar, auch vor der Lieferung?</button>
+          <div class="faq-a"><p>Ja. Das Formular ist dauerhaft im Shop erreichbar, und Maiko lehnt nie einen Widerruf wegen der Zeit ab. Widerrufe vor der Lieferung und bei Bestellungen ohne Zustelldatum werden angenommen. Kennt Shopify ein bestätigtes Zustelldatum und kommt der Widerruf nach der Frist (20 Tage ab Lieferung im Free-Plan, eigene Frist mit Pro), wird er trotzdem angenommen und für dich nur als „Frist möglicherweise abgelaufen“ markiert. Du entscheidest, wie du damit umgehst. So passt es auch zu Ländern mit längeren Fristen.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Geht ein Widerruf auch ohne Bestellnummer?</button>
+          <div class="faq-a"><p>Das Formular fragt nach Name, E-Mail und Bestellnummer. Lässt sich die Nummer keiner Bestellung zuordnen, etwa weil sie falsch eingetippt wurde oder der Kunde nur das Kaufdatum kennt, wird der Widerruf trotzdem angenommen. Der Kunde beschreibt die Artikel dann in einem Freitextfeld. Diese Einstellung ist bei neuen Installationen an und lässt sich in den Einstellungen abschalten.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Muss der Kunde einen Grund angeben?</button>
+          <div class="faq-a"><p>Nein. Rechtlich ist kein Grund nötig, deshalb ist die Abfrage standardmäßig ausgeblendet. Du kannst sie im Formular-Editor einschalten. Sie bleibt dann freiwillig.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Was steht in der Bestätigungsmail, und welche Zeitzone gilt?</button>
+          <div class="faq-a"><p>Der Kunde bekommt die Mail direkt nach dem Absenden, in der Sprache, die er im Shop nutzt. Sie enthält Name, Bestellnummer, die widerrufenen Artikel mit Menge oder die eigene Beschreibung des Kunden sowie Datum und Uhrzeit des Eingangs. Den Zeitpunkt setzt unser Server beim Speichern der Erklärung, nicht das Gerät des Kunden. Datum und Uhrzeit stehen in mitteleuropäischer Zeit (Europe/Berlin). Der CSV-Export enthält zusätzlich die Zeitzone und den UTC-Zeitstempel. Wenn du die Mail selbst sehen willst, installiere die App und schick einen Testwiderruf an deine eigene Adresse.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ist der Free-Plan wirklich kostenlos, und gibt es Grenzen?</button>
+          <div class="faq-a"><p>Der Free-Plan ist ohne zeitliche Begrenzung kostenlos. Es gibt keine Höchstzahl an Widerrufen, weder pro Monat noch insgesamt. Einzige Grenze ist der Spamschutz: Mehr als 10 Absendungen von derselben E-Mail-Adresse innerhalb von 10 Minuten werden blockiert.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Wie lange werden Widerrufe gespeichert, und was enthält der CSV-Export?</button>
+          <div class="faq-a"><p>Widerrufe werden standardmäßig 365 Tage gespeichert. Du kannst in jedem Plan eine eigene Frist zwischen 1 und 3.650 Tagen einstellen, ältere Einträge werden dann automatisch gelöscht. Der CSV-Export enthält Widerrufs-ID, Datum, Uhrzeit, Zeitzone, UTC-Zeitstempel (ISO 8601), Bestellnummer, Kundenname, E-Mail, Grund und Status. Die widerrufenen Artikel und den Freitext des Kunden siehst du in der Detailansicht jedes Widerrufs und in der Bestätigungsmail.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Was passiert mit den Daten, wenn ich die App deinstalliere?</button>
+          <div class="faq-a"><p>Mit der Deinstallation endet der Zugang zum Dashboard. Shopify fordert uns 48 Stunden danach auf, die Shopdaten zu löschen, und wir löschen dann alle Widerrufe und Einstellungen, spätestens innerhalb von 30 Tagen. Exportiere vorher die CSV-Datei, wenn du die Einträge brauchst.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Wo erscheint das Formular, und was kann ich im Free-Plan anpassen?</button>
+          <div class="faq-a"><p>Das Onboarding legt eine Widerrufsseite an und verlinkt sie im Menü, im Footer oder als schwebenden Button, je nachdem, was du wählst. Du kannst die Seite auch selbst aus deinem bestehenden Footer verlinken. Im Free-Plan bearbeitest du alle Texte und Beschriftungen in jeder Sprache, das Formular nutzt die Schrift deines Themes. Farben, Eckenradius, Logo in der Mail und ein eigener Menütext gehören zu Pro. Im Free-Plan steht unter dem Formular eine kleine Zeile „Powered by Maiko“. Mit Pro fällt sie weg.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Gibt es einen Auftragsverarbeitungsvertrag (AVV), und wer sind die Unterauftragsverarbeiter?</button>
+          <div class="faq-a"><p>Ja. Der AVV nach Art. 28 DSGVO gilt für alle Pläne, auch für Free. Du akzeptierst ihn in den Einstellungen der App, den vollständigen Text findest du unter widerruf.app/avv.html. Unterauftragsverarbeiter sind Fly.io für App-Server und Datenbank in Frankfurt und Mailjet für den Mailversand in Frankreich. Alle Daten werden in der EU verarbeitet.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Wurde Maiko für das Recht in meinem Land geprüft?</button>
+          <div class="faq-a"><p>Maiko setzt die Funktionen um, die die Richtlinie (EU) 2023/2673 verlangt. Die EU-Länder übernehmen sie fast wortgleich, etwa mit § 356a BGB in Deutschland, § 13a FAGG in Österreich und Artikel 138a ZVPot-1 in Slowenien. Wir sind Softwareentwickler und haben kein eigenes Rechtsgutachten für jedes Land eingeholt. Die rechtliche Bewertung deines Shops, deiner Widerrufsbelehrung und deiner Rechtstexte liegt bei dir oder deinem Anwalt.</p></div>
         </div>
       </div>
     </div>
