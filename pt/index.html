@@ -150,14 +150,101 @@
                 "@type": "Answer",
                 "text": "O plano Free é grátis para sempre e inclui o formulário, os e-mails de confirmação nas 24 línguas da UE e o painel de controlo. O plano Pro custa $12/mês ou $120/ano (17% de poupança) e acrescenta, entre outras coisas, Shopify Returns automático, exclusão de produtos, um prazo de retratação próprio e um domínio de envio próprio."
             }
-        }
-    ,
+        },
         {
             "@type": "Question",
             "name": "Posso excluir certos produtos do direito de retratação?",
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Sim. Com o plano Pro pode definir tags de produto (p. ex. e-book, sob medida). Produtos com essas tags são automaticamente excluídos da retratação. Também pode excluir coleções inteiras. O prazo de retratação no formulário conta a partir da entrega: 20 dias no plano Free, ajustável com Pro (a partir de 14 dias ou sem limite)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "O plano Free cobre tudo o que o botão de retratação da UE exige?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sim. Tudo o que a Diretiva (UE) 2023/2673 exige está incluído no plano Free: uma ligação de retratação claramente identificada na loja, um formulário que funciona sem início de sessão do cliente e também para encomendas como convidado, a seleção de artigos e quantidades individuais, um segundo passo com o botão «Confirmar retratação» e um e-mail de confirmação imediato com o conteúdo da declaração e a data e hora de receção. O formulário e o e-mail estão disponíveis nas 24 línguas da UE. O Pro acrescenta comodidades como Shopify Returns automático, exclusão de produtos, cores e logótipo próprios e a remoção da menção Maiko."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "O formulário está disponível durante todo o prazo de retratação, também antes da entrega?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sim. O formulário está sempre disponível na loja e o Maiko nunca rejeita uma retratação por causa do tempo. São aceites retratações antes da entrega e em encomendas sem data de entrega registada. Se a Shopify tiver uma data de entrega confirmada e a retratação chegar depois do prazo (20 dias após a entrega no plano Free, o seu próprio prazo com o Pro), é aceite na mesma e apenas assinalada para si como «Prazo possivelmente expirado». Cabe-lhe a si decidir como a tratar. Assim ficam também cobertas as regras nacionais com prazos mais longos."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Os clientes podem exercer a retratação sem número de encomenda?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "O formulário pede nome, e-mail e número de encomenda. Se o número não corresponder a nenhuma encomenda, por exemplo porque o cliente o escreveu mal ou só sabe a data da compra, a retratação é aceite na mesma. O cliente descreve então os artigos num campo de texto livre. Esta definição está ativa por predefinição nas novas instalações e pode ser desativada nas definições."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "O cliente tem de indicar um motivo?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. A lei não exige qualquer motivo, por isso a secção de motivos está oculta por predefinição. Pode ativá-la no editor do formulário. Nesse caso continua a ser opcional."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "O que contém o e-mail de confirmação e que fuso horário é usado?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "O cliente recebe o e-mail logo após o envio, na língua que usou na loja, por exemplo em português. Contém o nome, o número de encomenda, os artigos objeto da retratação com as quantidades ou a descrição feita pelo próprio cliente, e a data e hora de receção. A hora é definida pelo nosso servidor no momento em que a declaração é guardada, não pelo dispositivo do cliente. A data e a hora são apresentadas na hora da Europa Central (Europe/Berlin, a mesma de Liubliana ou Viena). A exportação CSV contém ainda o fuso horário e o carimbo de data/hora UTC. Para ver o e-mail, instale a app e envie uma retratação de teste com o seu próprio endereço de e-mail."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "O plano Free é mesmo gratuito, e há limites?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "O plano Free é gratuito sem limite de tempo. Não há limite ao número de retratações, nem por mês nem no total. A única restrição é a proteção contra spam: mais de 10 envios a partir do mesmo endereço de e-mail em 10 minutos são bloqueados."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Durante quanto tempo são guardadas as retratações, e o que contém a exportação CSV?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Por predefinição, as retratações são guardadas durante 365 dias. Em qualquer plano pode definir o seu próprio período entre 1 e 3650 dias, sendo as entradas mais antigas eliminadas automaticamente. A exportação CSV contém o ID da retratação, data, hora, fuso horário, carimbo de data/hora UTC (ISO 8601), número de encomenda, nome do cliente, e-mail, motivo, estado, os artigos objeto da retratação com as quantidades, a descrição dos artigos feita pelo próprio cliente e os detalhes do motivo."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "O que acontece aos dados quando desinstalo a app?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Com a desinstalação termina o acesso ao painel de controlo. A Shopify pede-nos que eliminemos os dados da loja 48 horas após a desinstalação, e nessa altura eliminamos todas as retratações e definições, o mais tardar no prazo de 30 dias. Exporte o ficheiro CSV antes de desinstalar se precisar dos registos."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Onde aparece o formulário, e o que posso personalizar no plano Free?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "O onboarding cria uma página de retratação e coloca uma ligação para ela no seu menu, no rodapé ou como botão flutuante, conforme a sua escolha. Também pode adicionar a ligação à página no seu rodapé existente. No plano Free edita todos os textos e etiquetas em cada língua, e o formulário usa o tipo de letra do seu tema. As cores, o raio dos cantos, o logótipo nos e-mails e um texto de menu próprio fazem parte do Pro. No plano Free aparece uma pequena linha «Powered by Maiko» por baixo do formulário. O Pro remove-a."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Existe um acordo de tratamento de dados (DPA), e quem são os subcontratantes?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sim. O DPA nos termos do art. 28.º do RGPD aplica-se a todos os planos, incluindo o Free. Aceita-o nas definições da app, e o texto completo está em widerruf.app/dpa.html. Subcontratantes: Fly.io para o servidor da aplicação e a base de dados em Frankfurt, na Alemanha, e Mailjet para o envio de e-mails em França. Todo o tratamento é feito na UE."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "O Maiko foi verificado à luz da lei do meu país?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "O Maiko implementa as funções exigidas pela Diretiva (UE) 2023/2673, que cada país da UE transpõe com uma redação quase idêntica, por exemplo o § 356a BGB na Alemanha, o § 13a FAGG na Áustria e o artigo 138a ZVPot-1 na Eslovénia. Somos programadores de software e não obtivemos um parecer jurídico separado para cada país. A avaliação jurídica da sua loja, da sua política de retratação e dos seus textos legais cabe a si ou ao seu advogado."
             }
         }
     ]
@@ -882,7 +969,7 @@
       transition: max-height .3s ease;
     }
 
-    .faq-item.open .faq-a { max-height: 200px; }
+    .faq-item.open .faq-a { max-height: 900px; }
 
     .faq-a p {
       padding-bottom: 20px;
@@ -1431,6 +1518,50 @@
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Posso excluir certos produtos do direito de retratação?</button>
           <div class="faq-a"><p>Sim. Com o plano Pro pode definir tags de produto, p. ex. "e-book" ou "sob medida". Produtos com essas tags são automaticamente ocultados no formulário de retratação. Também pode excluir coleções inteiras. O prazo de retratação no formulário conta a partir da entrega: 20 dias no plano Free, ajustável com Pro (a partir de 14 dias ou sem limite).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">O plano Free cobre tudo o que o botão de retratação da UE exige?</button>
+          <div class="faq-a"><p>Sim. Tudo o que a Diretiva (UE) 2023/2673 exige está incluído no plano Free: uma ligação de retratação claramente identificada na loja, um formulário que funciona sem início de sessão do cliente e também para encomendas como convidado, a seleção de artigos e quantidades individuais, um segundo passo com o botão «Confirmar retratação» e um e-mail de confirmação imediato com o conteúdo da declaração e a data e hora de receção. O formulário e o e-mail estão disponíveis nas 24 línguas da UE. O Pro acrescenta comodidades como Shopify Returns automático, exclusão de produtos, cores e logótipo próprios e a remoção da menção Maiko.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">O formulário está disponível durante todo o prazo de retratação, também antes da entrega?</button>
+          <div class="faq-a"><p>Sim. O formulário está sempre disponível na loja e o Maiko nunca rejeita uma retratação por causa do tempo. São aceites retratações antes da entrega e em encomendas sem data de entrega registada. Se a Shopify tiver uma data de entrega confirmada e a retratação chegar depois do prazo (20 dias após a entrega no plano Free, o seu próprio prazo com o Pro), é aceite na mesma e apenas assinalada para si como «Prazo possivelmente expirado». Cabe-lhe a si decidir como a tratar. Assim ficam também cobertas as regras nacionais com prazos mais longos.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Os clientes podem exercer a retratação sem número de encomenda?</button>
+          <div class="faq-a"><p>O formulário pede nome, e-mail e número de encomenda. Se o número não corresponder a nenhuma encomenda, por exemplo porque o cliente o escreveu mal ou só sabe a data da compra, a retratação é aceite na mesma. O cliente descreve então os artigos num campo de texto livre. Esta definição está ativa por predefinição nas novas instalações e pode ser desativada nas definições.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">O cliente tem de indicar um motivo?</button>
+          <div class="faq-a"><p>Não. A lei não exige qualquer motivo, por isso a secção de motivos está oculta por predefinição. Pode ativá-la no editor do formulário. Nesse caso continua a ser opcional.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">O que contém o e-mail de confirmação e que fuso horário é usado?</button>
+          <div class="faq-a"><p>O cliente recebe o e-mail logo após o envio, na língua que usou na loja, por exemplo em português. Contém o nome, o número de encomenda, os artigos objeto da retratação com as quantidades ou a descrição feita pelo próprio cliente, e a data e hora de receção. A hora é definida pelo nosso servidor no momento em que a declaração é guardada, não pelo dispositivo do cliente. A data e a hora são apresentadas na hora da Europa Central (Europe/Berlin, a mesma de Liubliana ou Viena). A exportação CSV contém ainda o fuso horário e o carimbo de data/hora UTC. Para ver o e-mail, instale a app e envie uma retratação de teste com o seu próprio endereço de e-mail.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">O plano Free é mesmo gratuito, e há limites?</button>
+          <div class="faq-a"><p>O plano Free é gratuito sem limite de tempo. Não há limite ao número de retratações, nem por mês nem no total. A única restrição é a proteção contra spam: mais de 10 envios a partir do mesmo endereço de e-mail em 10 minutos são bloqueados.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Durante quanto tempo são guardadas as retratações, e o que contém a exportação CSV?</button>
+          <div class="faq-a"><p>Por predefinição, as retratações são guardadas durante 365 dias. Em qualquer plano pode definir o seu próprio período entre 1 e 3650 dias, sendo as entradas mais antigas eliminadas automaticamente. A exportação CSV contém o ID da retratação, data, hora, fuso horário, carimbo de data/hora UTC (ISO 8601), número de encomenda, nome do cliente, e-mail, motivo, estado, os artigos objeto da retratação com as quantidades, a descrição dos artigos feita pelo próprio cliente e os detalhes do motivo.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">O que acontece aos dados quando desinstalo a app?</button>
+          <div class="faq-a"><p>Com a desinstalação termina o acesso ao painel de controlo. A Shopify pede-nos que eliminemos os dados da loja 48 horas após a desinstalação, e nessa altura eliminamos todas as retratações e definições, o mais tardar no prazo de 30 dias. Exporte o ficheiro CSV antes de desinstalar se precisar dos registos.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Onde aparece o formulário, e o que posso personalizar no plano Free?</button>
+          <div class="faq-a"><p>O onboarding cria uma página de retratação e coloca uma ligação para ela no seu menu, no rodapé ou como botão flutuante, conforme a sua escolha. Também pode adicionar a ligação à página no seu rodapé existente. No plano Free edita todos os textos e etiquetas em cada língua, e o formulário usa o tipo de letra do seu tema. As cores, o raio dos cantos, o logótipo nos e-mails e um texto de menu próprio fazem parte do Pro. No plano Free aparece uma pequena linha «Powered by Maiko» por baixo do formulário. O Pro remove-a.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Existe um acordo de tratamento de dados (DPA), e quem são os subcontratantes?</button>
+          <div class="faq-a"><p>Sim. O DPA nos termos do art. 28.º do RGPD aplica-se a todos os planos, incluindo o Free. Aceita-o nas definições da app, e o texto completo está em widerruf.app/dpa.html. Subcontratantes: Fly.io para o servidor da aplicação e a base de dados em Frankfurt, na Alemanha, e Mailjet para o envio de e-mails em França. Todo o tratamento é feito na UE.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">O Maiko foi verificado à luz da lei do meu país?</button>
+          <div class="faq-a"><p>O Maiko implementa as funções exigidas pela Diretiva (UE) 2023/2673, que cada país da UE transpõe com uma redação quase idêntica, por exemplo o § 356a BGB na Alemanha, o § 13a FAGG na Áustria e o artigo 138a ZVPot-1 na Eslovénia. Somos programadores de software e não obtivemos um parecer jurídico separado para cada país. A avaliação jurídica da sua loja, da sua política de retratação e dos seus textos legais cabe a si ou ao seu advogado.</p></div>
         </div>
       </div>
     </div>

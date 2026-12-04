@@ -150,14 +150,101 @@
                 "@type": "Answer",
                 "text": "Planul Free este gratuit pentru totdeauna și include formularul, e-mailurile de confirmare în toate cele 24 limbi UE și panoul de control. Planul Pro costă $12/lună sau $120/an (17% economie) și adaugă, printre altele, Shopify Returns automat, excluderea produselor, un termen de retragere propriu și un domeniu de expeditor propriu."
             }
-        }
-    ,
+        },
         {
             "@type": "Question",
             "name": "Pot exclude anumite produse din dreptul de retragere?",
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Da. Cu planul Pro puteți defini etichete de produs (de ex. e-book, la comandă). Produsele cu aceste etichete sunt excluse automat din retragere. Puteți exclude și colecții întregi. Termenul de retragere din formular se calculează de la livrare: 20 de zile în planul Free, cu Pro îl stabiliți singur (de la 14 zile sau fără limită)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Acoperă planul Free tot ce cere butonul de retragere UE?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Da. Tot ce cere Directiva (UE) 2023/2673 este inclus în planul Free: un link de retragere clar marcat în magazin, un formular care funcționează fără autentificarea clientului și pentru comenzile plasate ca vizitator, selectarea articolelor individuale și a cantităților, un al doilea pas cu butonul „Confirmă retragerea” și un e-mail de confirmare imediat cu conținutul declarației și data și ora primirii. Formularul și e-mailul sunt disponibile în toate cele 24 de limbi UE. Pro adaugă funcții comode, precum Shopify Returns automat, excluderea produselor, culorile și logoul tău și eliminarea mențiunii Maiko."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Este formularul disponibil pe toată durata termenului de retragere, și înainte de livrare?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Da. Formularul este disponibil permanent în magazin și Maiko nu respinge niciodată o retragere din cauza timpului. Retragerile înainte de livrare și pentru comenzile fără dată de livrare înregistrată sunt acceptate. Dacă Shopify are o dată de livrare confirmată și retragerea sosește după termen (20 de zile de la livrare în planul Free, propriul tău termen cu Pro), ea este totuși acceptată și doar marcată pentru tine ca „Termen posibil depășit”. Tu decizi cum procedezi. Astfel sunt acoperite și regulile naționale cu termene mai lungi."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Se pot retrage clienții fără număr de comandă?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Formularul cere numele, e-mailul și numărul comenzii. Dacă numărul nu poate fi asociat unei comenzi, de exemplu pentru că clientul l-a tastat greșit sau știe doar data cumpărării, retragerea este totuși acceptată. Clientul descrie atunci articolele într-un câmp de text liber. Această setare este activată implicit la instalările noi și poate fi dezactivată din setări."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Trebuie clientul să indice un motiv?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nu. Legea nu cere un motiv, de aceea secțiunea de motive este ascunsă implicit. O poți activa în editorul formularului. Atunci rămâne opțională."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ce conține e-mailul de confirmare și ce fus orar se folosește?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Clientul primește e-mailul imediat după trimitere, în limba pe care a folosit-o în magazin, de exemplu în română. Conține numele, numărul comenzii, articolele retrase cu cantitățile sau descrierea proprie a clientului, precum și data și ora primirii. Ora este stabilită de serverul nostru în momentul în care declarația este salvată, nu de dispozitivul clientului. Data și ora sunt afișate în ora Europei Centrale (Europe/Berlin, aceeași ca la Ljubljana sau Viena). Exportul CSV conține în plus fusul orar și marcajul de timp UTC. Ca să vezi e-mailul tu însuți, instalează aplicația și trimite o retragere de test cu propria ta adresă de e-mail."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Este planul Free cu adevărat gratuit și are limite?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Planul Free este gratuit fără limită de timp. Nu există o limită a numărului de retrageri, nici pe lună, nici în total. Singura restricție este protecția antispam: mai mult de 10 trimiteri de la aceeași adresă de e-mail în 10 minute sunt blocate."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Cât timp sunt păstrate retragerile și ce conține exportul CSV?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Retragerile sunt păstrate implicit 365 de zile. În orice plan poți seta propria perioadă între 1 și 3.650 de zile, intrările mai vechi fiind apoi șterse automat. Exportul CSV conține ID-ul retragerii, data, ora, fusul orar, marcajul de timp UTC (ISO 8601), numărul comenzii, numele clientului, e-mailul, motivul, statusul, articolele retrase cu cantitățile, descrierea proprie a articolelor făcută de client și detaliile motivului."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ce se întâmplă cu datele când dezinstalez aplicația?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La dezinstalare se încheie accesul la panoul de control. Shopify ne cere să ștergem datele magazinului la 48 de ore după dezinstalare, iar atunci ștergem toate retragerile și setările, cel târziu în 30 de zile. Exportă fișierul CSV înainte de dezinstalare dacă ai nevoie de înregistrări."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Unde apare formularul și ce pot personaliza în planul Free?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Onboarding-ul creează o pagină de retragere și pune un link către ea în meniu, în subsol sau ca buton plutitor, cum alegi. Poți adăuga și singur un link către pagină în subsolul existent. În planul Free poți edita toate textele și etichetele în fiecare limbă, iar formularul folosește fontul temei tale. Culorile, raza colțurilor, logoul din e-mailuri și un text propriu în meniu fac parte din Pro. În planul Free apare sub formular un mic rând „Powered by Maiko”. Pro îl elimină."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Există un acord de prelucrare a datelor (DPA) și cine sunt subprocesatorii?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Da. DPA-ul conform art. 28 din GDPR se aplică tuturor planurilor, inclusiv Free. Îl accepți în setările aplicației, textul complet se află la widerruf.app/dpa.html. Subprocesatori: Fly.io pentru serverul aplicației și baza de date din Frankfurt, Germania, și Mailjet pentru trimiterea e-mailurilor în Franța. Toată prelucrarea are loc în UE."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "A fost verificat Maiko conform legii din țara mea?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Maiko implementează funcțiile cerute de Directiva (UE) 2023/2673, pe care fiecare țară UE o transpune cu o formulare aproape identică, de exemplu § 356a BGB în Germania, § 13a FAGG în Austria și articolul 138a ZVPot-1 în Slovenia. Suntem dezvoltatori de software și nu am obținut o opinie juridică separată pentru fiecare țară. Evaluarea juridică a magazinului tău, a politicii tale de retragere și a textelor tale juridice rămâne în sarcina ta sau a avocatului tău."
             }
         }
     ]
@@ -882,7 +969,7 @@
       transition: max-height .3s ease;
     }
 
-    .faq-item.open .faq-a { max-height: 200px; }
+    .faq-item.open .faq-a { max-height: 900px; }
 
     .faq-a p {
       padding-bottom: 20px;
@@ -1431,6 +1518,50 @@
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Pot exclude anumite produse din dreptul de retragere?</button>
           <div class="faq-a"><p>Da. Cu planul Pro puteți defini etichete de produs, de ex. "e-book" sau "la comandă". Produsele cu aceste etichete sunt ascunse automat din formularul de retragere. Puteți exclude și colecții întregi. Termenul de retragere din formular se calculează de la livrare: 20 de zile în planul Free, cu Pro îl stabiliți singur (de la 14 zile sau fără limită).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Acoperă planul Free tot ce cere butonul de retragere UE?</button>
+          <div class="faq-a"><p>Da. Tot ce cere Directiva (UE) 2023/2673 este inclus în planul Free: un link de retragere clar marcat în magazin, un formular care funcționează fără autentificarea clientului și pentru comenzile plasate ca vizitator, selectarea articolelor individuale și a cantităților, un al doilea pas cu butonul „Confirmă retragerea” și un e-mail de confirmare imediat cu conținutul declarației și data și ora primirii. Formularul și e-mailul sunt disponibile în toate cele 24 de limbi UE. Pro adaugă funcții comode, precum Shopify Returns automat, excluderea produselor, culorile și logoul tău și eliminarea mențiunii Maiko.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Este formularul disponibil pe toată durata termenului de retragere, și înainte de livrare?</button>
+          <div class="faq-a"><p>Da. Formularul este disponibil permanent în magazin și Maiko nu respinge niciodată o retragere din cauza timpului. Retragerile înainte de livrare și pentru comenzile fără dată de livrare înregistrată sunt acceptate. Dacă Shopify are o dată de livrare confirmată și retragerea sosește după termen (20 de zile de la livrare în planul Free, propriul tău termen cu Pro), ea este totuși acceptată și doar marcată pentru tine ca „Termen posibil depășit”. Tu decizi cum procedezi. Astfel sunt acoperite și regulile naționale cu termene mai lungi.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Se pot retrage clienții fără număr de comandă?</button>
+          <div class="faq-a"><p>Formularul cere numele, e-mailul și numărul comenzii. Dacă numărul nu poate fi asociat unei comenzi, de exemplu pentru că clientul l-a tastat greșit sau știe doar data cumpărării, retragerea este totuși acceptată. Clientul descrie atunci articolele într-un câmp de text liber. Această setare este activată implicit la instalările noi și poate fi dezactivată din setări.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Trebuie clientul să indice un motiv?</button>
+          <div class="faq-a"><p>Nu. Legea nu cere un motiv, de aceea secțiunea de motive este ascunsă implicit. O poți activa în editorul formularului. Atunci rămâne opțională.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ce conține e-mailul de confirmare și ce fus orar se folosește?</button>
+          <div class="faq-a"><p>Clientul primește e-mailul imediat după trimitere, în limba pe care a folosit-o în magazin, de exemplu în română. Conține numele, numărul comenzii, articolele retrase cu cantitățile sau descrierea proprie a clientului, precum și data și ora primirii. Ora este stabilită de serverul nostru în momentul în care declarația este salvată, nu de dispozitivul clientului. Data și ora sunt afișate în ora Europei Centrale (Europe/Berlin, aceeași ca la Ljubljana sau Viena). Exportul CSV conține în plus fusul orar și marcajul de timp UTC. Ca să vezi e-mailul tu însuți, instalează aplicația și trimite o retragere de test cu propria ta adresă de e-mail.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Este planul Free cu adevărat gratuit și are limite?</button>
+          <div class="faq-a"><p>Planul Free este gratuit fără limită de timp. Nu există o limită a numărului de retrageri, nici pe lună, nici în total. Singura restricție este protecția antispam: mai mult de 10 trimiteri de la aceeași adresă de e-mail în 10 minute sunt blocate.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Cât timp sunt păstrate retragerile și ce conține exportul CSV?</button>
+          <div class="faq-a"><p>Retragerile sunt păstrate implicit 365 de zile. În orice plan poți seta propria perioadă între 1 și 3.650 de zile, intrările mai vechi fiind apoi șterse automat. Exportul CSV conține ID-ul retragerii, data, ora, fusul orar, marcajul de timp UTC (ISO 8601), numărul comenzii, numele clientului, e-mailul, motivul, statusul, articolele retrase cu cantitățile, descrierea proprie a articolelor făcută de client și detaliile motivului.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ce se întâmplă cu datele când dezinstalez aplicația?</button>
+          <div class="faq-a"><p>La dezinstalare se încheie accesul la panoul de control. Shopify ne cere să ștergem datele magazinului la 48 de ore după dezinstalare, iar atunci ștergem toate retragerile și setările, cel târziu în 30 de zile. Exportă fișierul CSV înainte de dezinstalare dacă ai nevoie de înregistrări.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Unde apare formularul și ce pot personaliza în planul Free?</button>
+          <div class="faq-a"><p>Onboarding-ul creează o pagină de retragere și pune un link către ea în meniu, în subsol sau ca buton plutitor, cum alegi. Poți adăuga și singur un link către pagină în subsolul existent. În planul Free poți edita toate textele și etichetele în fiecare limbă, iar formularul folosește fontul temei tale. Culorile, raza colțurilor, logoul din e-mailuri și un text propriu în meniu fac parte din Pro. În planul Free apare sub formular un mic rând „Powered by Maiko”. Pro îl elimină.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Există un acord de prelucrare a datelor (DPA) și cine sunt subprocesatorii?</button>
+          <div class="faq-a"><p>Da. DPA-ul conform art. 28 din GDPR se aplică tuturor planurilor, inclusiv Free. Îl accepți în setările aplicației, textul complet se află la widerruf.app/dpa.html. Subprocesatori: Fly.io pentru serverul aplicației și baza de date din Frankfurt, Germania, și Mailjet pentru trimiterea e-mailurilor în Franța. Toată prelucrarea are loc în UE.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">A fost verificat Maiko conform legii din țara mea?</button>
+          <div class="faq-a"><p>Maiko implementează funcțiile cerute de Directiva (UE) 2023/2673, pe care fiecare țară UE o transpune cu o formulare aproape identică, de exemplu § 356a BGB în Germania, § 13a FAGG în Austria și articolul 138a ZVPot-1 în Slovenia. Suntem dezvoltatori de software și nu am obținut o opinie juridică separată pentru fiecare țară. Evaluarea juridică a magazinului tău, a politicii tale de retragere și a textelor tale juridice rămâne în sarcina ta sau a avocatului tău.</p></div>
         </div>
       </div>
     </div>

@@ -150,14 +150,101 @@
                 "@type": "Answer",
                 "text": "Free pakett on igavesti tasuta ja sisaldab vormi, kinnitusmeile kõigis 24 EL-i keeles ning juhtpaneeli. Pro pakett maksab $12/kuus või $120/aastas (17% sääst) ja lisab muu hulgas automaatsed Shopify Returns, toodete välistamise, oma taganemistähtaja ja oma saatja domeeni."
             }
-        }
-    ,
+        },
         {
             "@type": "Question",
             "name": "Kas ma saan teatud tooteid taganemisõigusest välistada?",
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Jah. Pro paketiga saate määrata tootesildid (nt e-raamat, eritellimusel). Nende siltidega tooted välistatakse automaatselt taganemisest. Välistada saate ka terveid kollektsioone. Taganemistähtaeg vormis arvestatakse kättetoimetamisest: Free paketis 20 päeva, Pro paketiga määrate selle ise (alates 14 päevast või piiranguta)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kas Free pakett katab kõik, mida EL-i taganemisnupp nõuab?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Jah. Kõik, mida nõuab direktiiv (EL) 2023/2673, on Free paketis olemas: selgelt tähistatud taganemislink poes, vorm, mis töötab ilma kliendi sisselogimiseta ja ka külalistellimuste puhul, üksikute toodete ja koguste valik, teine samm nupuga „Kinnita taganemine“ ning kohene kinnitusmeil avalduse sisu ning kättesaamise kuupäeva ja kellaajaga. Vorm ja meil on saadaval kõigis 24 EL-i keeles. Pro lisab mugavusfunktsioone, nagu automaatsed Shopify Returns, toodete välistamine, oma värvid ja logo ning Maiko märgistuse eemaldamine."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kas vorm on kättesaadav kogu taganemisperioodi jooksul, ka enne kättetoimetamist?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Jah. Vorm on poes alati kättesaadav ja Maiko ei lükka taganemist kunagi aja tõttu tagasi. Vastu võetakse ka taganemised enne kättetoimetamist ja tellimuste puhul, millel puudub registreeritud kättetoimetamise kuupäev. Kui Shopifyl on kinnitatud kättetoimetamise kuupäev ja taganemine saabub pärast tähtaega (Free paketis 20 päeva kättetoimetamisest, Pro paketiga teie oma tähtaeg), võetakse see ikkagi vastu ja märgitakse teie jaoks ainult kui „Tähtaeg võib olla möödunud“. Teie otsustate, kuidas sellega toimida. Nii on kaetud ka pikemate tähtaegadega riiklikud reeglid."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kas kliendid saavad taganeda ilma tellimuse numbrita?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Vorm küsib nime, e-posti aadressi ja tellimuse numbrit. Kui numbrit ei õnnestu ühegi tellimusega siduda, näiteks kuna klient sisestas selle valesti või teab ainult ostukuupäeva, võetakse taganemine ikkagi vastu. Klient kirjeldab siis tooteid vabatekstiväljal. See seade on uutel paigaldustel vaikimisi sees ja selle saab seadetes välja lülitada."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kas klient peab põhjuse märkima?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ei. Seadus põhjust ei nõua, seetõttu on põhjuse jaotis vaikimisi peidetud. Saate selle vormiredaktoris sisse lülitada. Siis jääb see vabatahtlikuks."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Mida kinnitusmeil sisaldab ja millist ajavööndit kasutatakse?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Klient saab meili kohe pärast saatmist, keeles, mida ta poes kasutas, näiteks eesti keeles. See sisaldab nime, tellimuse numbrit, tooteid, millest taganetakse, koos kogustega või kliendi enda kirjeldust ning kättesaamise kuupäeva ja kellaaega. Kellaaja määrab meie server avalduse salvestamise hetkel, mitte kliendi seade. Kuupäev ja kellaaeg on esitatud Kesk-Euroopa ajas (Europe/Berlin, sama mis Ljubljanas või Viinis). CSV-eksport sisaldab lisaks ajavööndit ja UTC ajatemplit. Et meili ise näha, paigaldage rakendus ja saatke testtaganemine oma e-posti aadressiga."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kas Free pakett on tõesti tasuta ja kas on piiranguid?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Free pakett on tasuta ilma ajalise piiranguta. Taganemiste arv ei ole piiratud, ei kuus ega kokku. Ainus piirang on rämpspostikaitse: rohkem kui 10 saatmist samalt e-posti aadressilt 10 minuti jooksul blokeeritakse."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kui kaua taganemisi säilitatakse ja mida sisaldab CSV-eksport?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Taganemisi säilitatakse vaikimisi 365 päeva. Igas paketis saate määrata oma perioodi vahemikus 1 kuni 3 650 päeva, vanemad kirjed kustutatakse siis automaatselt. CSV-eksport sisaldab taganemise ID-d, kuupäeva, kellaaega, ajavööndit, UTC ajatemplit (ISO 8601), tellimuse numbrit, kliendi nime, e-posti aadressi, põhjust, olekut, tooteid, millest taganeti, koos kogustega, kliendi enda kirjeldust toodete kohta ja põhjuse täpsustust."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Mis juhtub andmetega, kui ma rakenduse eemaldan?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Eemaldamisega lõpeb juurdepääs juhtpaneelile. Shopify palub meil 48 tundi pärast eemaldamist poe andmed kustutada ja siis kustutame kõik taganemised ja seaded, hiljemalt 30 päeva jooksul. Kui vajate kirjeid, eksportige CSV-fail enne eemaldamist."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kus vorm kuvatakse ja mida saan Free paketis kohandada?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Onboarding loob taganemislehe ja lisab sellele lingi menüüsse, jalusesse või hõljuva nupuna, vastavalt teie valikule. Võite lehele ka ise olemasolevast jalusest lingi lisada. Free paketis saate muuta kõiki tekste ja silte igas keeles, vorm kasutab teie teema fonti. Värvid, nurkade raadius, logo meilides ja oma menüütekst kuuluvad Pro paketti. Free paketis kuvatakse vormi all väike rida „Powered by Maiko“. Pro eemaldab selle."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kas on olemas andmetöötlusleping (DPA) ja kes on alamtöötlejad?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Jah. IKÜM artikli 28 kohane DPA kehtib kõigile pakettidele, ka Free paketile. Nõustute sellega rakenduse seadetes, täielik tekst on aadressil widerruf.app/dpa.html. Alamtöötlejad: Fly.io rakendusserveri ja andmebaasi jaoks Frankfurdis Saksamaal ning Mailjet e-kirjade saatmiseks Prantsusmaal. Kogu töötlemine toimub EL-is."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kas Maikot on kontrollitud minu riigi õiguse järgi?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Maiko rakendab funktsioone, mida nõuab direktiiv (EL) 2023/2673. Kõik EL-i riigid võtavad selle üle peaaegu sama sõnastusega, näiteks § 356a BGB Saksamaal, § 13a FAGG Austrias ja artikkel 138a ZVPot-1 Sloveenias. Oleme tarkvaraarendajad ega ole tellinud iga riigi kohta eraldi õiguslikku arvamust. Teie poe, taganemistingimuste ja õigustekstide õiguslik hindamine jääb teile või teie juristile."
             }
         }
     ]
@@ -882,7 +969,7 @@
       transition: max-height .3s ease;
     }
 
-    .faq-item.open .faq-a { max-height: 200px; }
+    .faq-item.open .faq-a { max-height: 900px; }
 
     .faq-a p {
       padding-bottom: 20px;
@@ -1431,6 +1518,50 @@
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kas ma saan teatud tooteid taganemisõigusest välistada?</button>
           <div class="faq-a"><p>Jah. Pro paketiga saate määrata tootesildid, nt "e-raamat" või "eritellimusel". Nende siltidega tooted peidetakse taganemisvormis automaatselt. Välistada saate ka terveid kollektsioone. Taganemistähtaeg vormis arvestatakse kättetoimetamisest: Free paketis 20 päeva, Pro paketiga määrate selle ise (alates 14 päevast või piiranguta).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kas Free pakett katab kõik, mida EL-i taganemisnupp nõuab?</button>
+          <div class="faq-a"><p>Jah. Kõik, mida nõuab direktiiv (EL) 2023/2673, on Free paketis olemas: selgelt tähistatud taganemislink poes, vorm, mis töötab ilma kliendi sisselogimiseta ja ka külalistellimuste puhul, üksikute toodete ja koguste valik, teine samm nupuga „Kinnita taganemine“ ning kohene kinnitusmeil avalduse sisu ning kättesaamise kuupäeva ja kellaajaga. Vorm ja meil on saadaval kõigis 24 EL-i keeles. Pro lisab mugavusfunktsioone, nagu automaatsed Shopify Returns, toodete välistamine, oma värvid ja logo ning Maiko märgistuse eemaldamine.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kas vorm on kättesaadav kogu taganemisperioodi jooksul, ka enne kättetoimetamist?</button>
+          <div class="faq-a"><p>Jah. Vorm on poes alati kättesaadav ja Maiko ei lükka taganemist kunagi aja tõttu tagasi. Vastu võetakse ka taganemised enne kättetoimetamist ja tellimuste puhul, millel puudub registreeritud kättetoimetamise kuupäev. Kui Shopifyl on kinnitatud kättetoimetamise kuupäev ja taganemine saabub pärast tähtaega (Free paketis 20 päeva kättetoimetamisest, Pro paketiga teie oma tähtaeg), võetakse see ikkagi vastu ja märgitakse teie jaoks ainult kui „Tähtaeg võib olla möödunud“. Teie otsustate, kuidas sellega toimida. Nii on kaetud ka pikemate tähtaegadega riiklikud reeglid.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kas kliendid saavad taganeda ilma tellimuse numbrita?</button>
+          <div class="faq-a"><p>Vorm küsib nime, e-posti aadressi ja tellimuse numbrit. Kui numbrit ei õnnestu ühegi tellimusega siduda, näiteks kuna klient sisestas selle valesti või teab ainult ostukuupäeva, võetakse taganemine ikkagi vastu. Klient kirjeldab siis tooteid vabatekstiväljal. See seade on uutel paigaldustel vaikimisi sees ja selle saab seadetes välja lülitada.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kas klient peab põhjuse märkima?</button>
+          <div class="faq-a"><p>Ei. Seadus põhjust ei nõua, seetõttu on põhjuse jaotis vaikimisi peidetud. Saate selle vormiredaktoris sisse lülitada. Siis jääb see vabatahtlikuks.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Mida kinnitusmeil sisaldab ja millist ajavööndit kasutatakse?</button>
+          <div class="faq-a"><p>Klient saab meili kohe pärast saatmist, keeles, mida ta poes kasutas, näiteks eesti keeles. See sisaldab nime, tellimuse numbrit, tooteid, millest taganetakse, koos kogustega või kliendi enda kirjeldust ning kättesaamise kuupäeva ja kellaaega. Kellaaja määrab meie server avalduse salvestamise hetkel, mitte kliendi seade. Kuupäev ja kellaaeg on esitatud Kesk-Euroopa ajas (Europe/Berlin, sama mis Ljubljanas või Viinis). CSV-eksport sisaldab lisaks ajavööndit ja UTC ajatemplit. Et meili ise näha, paigaldage rakendus ja saatke testtaganemine oma e-posti aadressiga.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kas Free pakett on tõesti tasuta ja kas on piiranguid?</button>
+          <div class="faq-a"><p>Free pakett on tasuta ilma ajalise piiranguta. Taganemiste arv ei ole piiratud, ei kuus ega kokku. Ainus piirang on rämpspostikaitse: rohkem kui 10 saatmist samalt e-posti aadressilt 10 minuti jooksul blokeeritakse.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kui kaua taganemisi säilitatakse ja mida sisaldab CSV-eksport?</button>
+          <div class="faq-a"><p>Taganemisi säilitatakse vaikimisi 365 päeva. Igas paketis saate määrata oma perioodi vahemikus 1 kuni 3 650 päeva, vanemad kirjed kustutatakse siis automaatselt. CSV-eksport sisaldab taganemise ID-d, kuupäeva, kellaaega, ajavööndit, UTC ajatemplit (ISO 8601), tellimuse numbrit, kliendi nime, e-posti aadressi, põhjust, olekut, tooteid, millest taganeti, koos kogustega, kliendi enda kirjeldust toodete kohta ja põhjuse täpsustust.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Mis juhtub andmetega, kui ma rakenduse eemaldan?</button>
+          <div class="faq-a"><p>Eemaldamisega lõpeb juurdepääs juhtpaneelile. Shopify palub meil 48 tundi pärast eemaldamist poe andmed kustutada ja siis kustutame kõik taganemised ja seaded, hiljemalt 30 päeva jooksul. Kui vajate kirjeid, eksportige CSV-fail enne eemaldamist.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kus vorm kuvatakse ja mida saan Free paketis kohandada?</button>
+          <div class="faq-a"><p>Onboarding loob taganemislehe ja lisab sellele lingi menüüsse, jalusesse või hõljuva nupuna, vastavalt teie valikule. Võite lehele ka ise olemasolevast jalusest lingi lisada. Free paketis saate muuta kõiki tekste ja silte igas keeles, vorm kasutab teie teema fonti. Värvid, nurkade raadius, logo meilides ja oma menüütekst kuuluvad Pro paketti. Free paketis kuvatakse vormi all väike rida „Powered by Maiko“. Pro eemaldab selle.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kas on olemas andmetöötlusleping (DPA) ja kes on alamtöötlejad?</button>
+          <div class="faq-a"><p>Jah. IKÜM artikli 28 kohane DPA kehtib kõigile pakettidele, ka Free paketile. Nõustute sellega rakenduse seadetes, täielik tekst on aadressil widerruf.app/dpa.html. Alamtöötlejad: Fly.io rakendusserveri ja andmebaasi jaoks Frankfurdis Saksamaal ning Mailjet e-kirjade saatmiseks Prantsusmaal. Kogu töötlemine toimub EL-is.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kas Maikot on kontrollitud minu riigi õiguse järgi?</button>
+          <div class="faq-a"><p>Maiko rakendab funktsioone, mida nõuab direktiiv (EL) 2023/2673. Kõik EL-i riigid võtavad selle üle peaaegu sama sõnastusega, näiteks § 356a BGB Saksamaal, § 13a FAGG Austrias ja artikkel 138a ZVPot-1 Sloveenias. Oleme tarkvaraarendajad ega ole tellinud iga riigi kohta eraldi õiguslikku arvamust. Teie poe, taganemistingimuste ja õigustekstide õiguslik hindamine jääb teile või teie juristile.</p></div>
         </div>
       </div>
     </div>

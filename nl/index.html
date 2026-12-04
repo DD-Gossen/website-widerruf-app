@@ -150,14 +150,101 @@
                 "@type": "Answer",
                 "text": "Het Free-plan is altijd gratis en bevat het formulier, bevestigingsmails in alle 24 EU-talen en het dashboard. Het Pro-plan kost $12/maand of $120/jaar (17% besparing) en biedt onder meer automatische Shopify Returns, producten uitsluiten, een eigen herroepingstermijn en een eigen afzenderdomein."
             }
-        }
-    ,
+        },
         {
             "@type": "Question",
             "name": "Kan ik bepaalde producten uitsluiten van herroeping?",
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Ja. Met het Pro-abonnement kun je product-tags instellen (bijv. e-book, maatwerk). Producten met deze tags worden automatisch uitgesloten van herroeping. Ook hele collecties kun je uitsluiten. De herroepingstermijn in het formulier telt vanaf de levering: 20 dagen in het Free-plan, met Pro stel je hem zelf in (vanaf 14 dagen of onbeperkt)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Dekt het Free-plan alles wat de EU-herroepingsknop vereist?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Alles wat Richtlijn (EU) 2023/2673 vereist, zit in het Free-plan: een duidelijk aangeduide herroepingslink in de winkel, een formulier dat werkt zonder klantlogin en ook bij gastbestellingen, de keuze van afzonderlijke artikelen en aantallen, een tweede stap met de knop “Herroeping bevestigen” en direct een bevestigingsmail met de inhoud van de verklaring en de datum en tijd van ontvangst. Formulier en mail zijn beschikbaar in alle 24 EU-talen. Pro voegt gemak toe, zoals automatische Shopify Returns, producten uitsluiten, eigen kleuren en logo en het verwijderen van de Maiko-vermelding."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is het formulier de hele herroepingstermijn bereikbaar, ook vóór de levering?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Het formulier is altijd bereikbaar in de winkel en Maiko wijst een herroeping nooit af vanwege de tijd. Herroepingen vóór de levering en bij bestellingen zonder geregistreerde leverdatum worden aangenomen. Als Shopify een bevestigde leverdatum heeft en de herroeping na de termijn binnenkomt (20 dagen na levering in het Free-plan, je eigen termijn met Pro), wordt ze toch aangenomen en alleen voor jou gemarkeerd als “Termijn mogelijk verstreken”. Jij beslist hoe je ermee omgaat. Zo zijn ook nationale regels met langere termijnen gedekt."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kunnen klanten herroepen zonder bestelnummer?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Het formulier vraagt naar naam, e-mail en bestelnummer. Als het nummer niet aan een bestelling te koppelen is, bijvoorbeeld omdat de klant het verkeerd heeft ingetypt of alleen de aankoopdatum weet, wordt de herroeping toch aangenomen. De klant beschrijft de artikelen dan in een vrij tekstveld. Deze instelling staat bij nieuwe installaties standaard aan en kan in de instellingen worden uitgezet."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Moet de klant een reden opgeven?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nee. De wet vereist geen reden, daarom is het onderdeel met redenen standaard verborgen. Je kunt het in de formuliereditor aanzetten. Het blijft dan vrijwillig."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Wat staat er in de bevestigingsmail, en welke tijdzone wordt gebruikt?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "De klant krijgt de mail direct na het verzenden, in de taal die hij in de winkel gebruikte, bijvoorbeeld Nederlands. De mail bevat de naam, het bestelnummer, de herroepen artikelen met aantallen of de eigen beschrijving van de klant, en de datum en tijd van ontvangst. Het tijdstip wordt door onze server vastgelegd op het moment dat de verklaring wordt opgeslagen, niet door het apparaat van de klant. Datum en tijd staan in Midden-Europese Tijd (Europe/Berlin, dezelfde als in Ljubljana of Wenen). De CSV-export bevat daarnaast de tijdzone en de UTC-tijdstempel. Wil je de mail zelf zien, installeer dan de app en verstuur een testherroeping met je eigen e-mailadres."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is het Free-plan echt gratis, en zijn er limieten?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Het Free-plan is gratis zonder tijdslimiet. Er is geen limiet op het aantal herroepingen, niet per maand en niet in totaal. De enige beperking is de spambescherming: meer dan 10 verzendingen vanaf hetzelfde e-mailadres binnen 10 minuten worden geblokkeerd."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Hoe lang worden herroepingen bewaard, en wat bevat de CSV-export?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Herroepingen worden standaard 365 dagen bewaard. In elk plan kun je zelf een periode tussen 1 en 3.650 dagen instellen, oudere items worden dan automatisch verwijderd. De CSV-export bevat herroepings-ID, datum, tijd, tijdzone, UTC-tijdstempel (ISO 8601), bestelnummer, klantnaam, e-mail, reden, status, de herroepen artikelen met aantallen, de eigen beschrijving van de artikelen door de klant en de toelichting bij de reden."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Wat gebeurt er met de gegevens als ik de app verwijder?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Met het verwijderen eindigt de toegang tot het dashboard. Shopify vraagt ons 48 uur na het verwijderen de winkelgegevens te wissen, en dan wissen we alle herroepingen en instellingen, uiterlijk binnen 30 dagen. Exporteer het CSV-bestand vóór het verwijderen als je de gegevens nodig hebt."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Waar verschijnt het formulier, en wat kan ik in het Free-plan aanpassen?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "De onboarding maakt een herroepingspagina aan en linkt die in je menu, je footer of als zwevende knop, wat je maar kiest. Je kunt de pagina ook zelf vanuit je bestaande footer linken. In het Free-plan bewerk je alle teksten en labels in elke taal, en het formulier gebruikt het lettertype van je thema. Kleuren, hoekradius, logo in de mails en een eigen menutekst horen bij Pro. In het Free-plan staat onder het formulier een kleine regel “Powered by Maiko”. Met Pro verdwijnt die."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is er een verwerkersovereenkomst (DPA), en wie zijn de subverwerkers?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. De verwerkersovereenkomst volgens art. 28 AVG geldt voor alle plannen, ook voor Free. Je accepteert ze in de instellingen van de app, de volledige tekst staat op widerruf.app/dpa.html. Subverwerkers: Fly.io voor de applicatieserver en database in Frankfurt, Duitsland, en Mailjet voor de verzending van e-mails in Frankrijk. Alle verwerking vindt plaats in de EU."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is Maiko getoetst aan het recht in mijn land?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Maiko voert de functies uit die Richtlijn (EU) 2023/2673 vereist. Elk EU-land zet die richtlijn met vrijwel dezelfde bewoording om, bijvoorbeeld § 356a BGB in Duitsland, § 13a FAGG in Oostenrijk en artikel 138a ZVPot-1 in Slovenië. Wij zijn softwareontwikkelaars en hebben niet per land een apart juridisch advies laten opstellen. De juridische beoordeling van je winkel, je herroepingsbeleid en je juridische teksten ligt bij jou of je advocaat."
             }
         }
     ]
@@ -882,7 +969,7 @@
       transition: max-height .3s ease;
     }
 
-    .faq-item.open .faq-a { max-height: 200px; }
+    .faq-item.open .faq-a { max-height: 900px; }
 
     .faq-a p {
       padding-bottom: 20px;
@@ -1431,6 +1518,50 @@
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kan ik bepaalde producten uitsluiten van herroeping?</button>
           <div class="faq-a"><p>Ja. Met het Pro-abonnement kun je product-tags instellen, bijv. "e-book" of "maatwerk". Producten met deze tags worden automatisch verborgen in het herroepingsformulier. Ook hele collecties kun je uitsluiten. De herroepingstermijn in het formulier telt vanaf de levering: 20 dagen in het Free-plan, met Pro stel je hem zelf in (vanaf 14 dagen of onbeperkt).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Dekt het Free-plan alles wat de EU-herroepingsknop vereist?</button>
+          <div class="faq-a"><p>Ja. Alles wat Richtlijn (EU) 2023/2673 vereist, zit in het Free-plan: een duidelijk aangeduide herroepingslink in de winkel, een formulier dat werkt zonder klantlogin en ook bij gastbestellingen, de keuze van afzonderlijke artikelen en aantallen, een tweede stap met de knop “Herroeping bevestigen” en direct een bevestigingsmail met de inhoud van de verklaring en de datum en tijd van ontvangst. Formulier en mail zijn beschikbaar in alle 24 EU-talen. Pro voegt gemak toe, zoals automatische Shopify Returns, producten uitsluiten, eigen kleuren en logo en het verwijderen van de Maiko-vermelding.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Is het formulier de hele herroepingstermijn bereikbaar, ook vóór de levering?</button>
+          <div class="faq-a"><p>Ja. Het formulier is altijd bereikbaar in de winkel en Maiko wijst een herroeping nooit af vanwege de tijd. Herroepingen vóór de levering en bij bestellingen zonder geregistreerde leverdatum worden aangenomen. Als Shopify een bevestigde leverdatum heeft en de herroeping na de termijn binnenkomt (20 dagen na levering in het Free-plan, je eigen termijn met Pro), wordt ze toch aangenomen en alleen voor jou gemarkeerd als “Termijn mogelijk verstreken”. Jij beslist hoe je ermee omgaat. Zo zijn ook nationale regels met langere termijnen gedekt.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kunnen klanten herroepen zonder bestelnummer?</button>
+          <div class="faq-a"><p>Het formulier vraagt naar naam, e-mail en bestelnummer. Als het nummer niet aan een bestelling te koppelen is, bijvoorbeeld omdat de klant het verkeerd heeft ingetypt of alleen de aankoopdatum weet, wordt de herroeping toch aangenomen. De klant beschrijft de artikelen dan in een vrij tekstveld. Deze instelling staat bij nieuwe installaties standaard aan en kan in de instellingen worden uitgezet.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Moet de klant een reden opgeven?</button>
+          <div class="faq-a"><p>Nee. De wet vereist geen reden, daarom is het onderdeel met redenen standaard verborgen. Je kunt het in de formuliereditor aanzetten. Het blijft dan vrijwillig.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Wat staat er in de bevestigingsmail, en welke tijdzone wordt gebruikt?</button>
+          <div class="faq-a"><p>De klant krijgt de mail direct na het verzenden, in de taal die hij in de winkel gebruikte, bijvoorbeeld Nederlands. De mail bevat de naam, het bestelnummer, de herroepen artikelen met aantallen of de eigen beschrijving van de klant, en de datum en tijd van ontvangst. Het tijdstip wordt door onze server vastgelegd op het moment dat de verklaring wordt opgeslagen, niet door het apparaat van de klant. Datum en tijd staan in Midden-Europese Tijd (Europe/Berlin, dezelfde als in Ljubljana of Wenen). De CSV-export bevat daarnaast de tijdzone en de UTC-tijdstempel. Wil je de mail zelf zien, installeer dan de app en verstuur een testherroeping met je eigen e-mailadres.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Is het Free-plan echt gratis, en zijn er limieten?</button>
+          <div class="faq-a"><p>Het Free-plan is gratis zonder tijdslimiet. Er is geen limiet op het aantal herroepingen, niet per maand en niet in totaal. De enige beperking is de spambescherming: meer dan 10 verzendingen vanaf hetzelfde e-mailadres binnen 10 minuten worden geblokkeerd.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Hoe lang worden herroepingen bewaard, en wat bevat de CSV-export?</button>
+          <div class="faq-a"><p>Herroepingen worden standaard 365 dagen bewaard. In elk plan kun je zelf een periode tussen 1 en 3.650 dagen instellen, oudere items worden dan automatisch verwijderd. De CSV-export bevat herroepings-ID, datum, tijd, tijdzone, UTC-tijdstempel (ISO 8601), bestelnummer, klantnaam, e-mail, reden, status, de herroepen artikelen met aantallen, de eigen beschrijving van de artikelen door de klant en de toelichting bij de reden.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Wat gebeurt er met de gegevens als ik de app verwijder?</button>
+          <div class="faq-a"><p>Met het verwijderen eindigt de toegang tot het dashboard. Shopify vraagt ons 48 uur na het verwijderen de winkelgegevens te wissen, en dan wissen we alle herroepingen en instellingen, uiterlijk binnen 30 dagen. Exporteer het CSV-bestand vóór het verwijderen als je de gegevens nodig hebt.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Waar verschijnt het formulier, en wat kan ik in het Free-plan aanpassen?</button>
+          <div class="faq-a"><p>De onboarding maakt een herroepingspagina aan en linkt die in je menu, je footer of als zwevende knop, wat je maar kiest. Je kunt de pagina ook zelf vanuit je bestaande footer linken. In het Free-plan bewerk je alle teksten en labels in elke taal, en het formulier gebruikt het lettertype van je thema. Kleuren, hoekradius, logo in de mails en een eigen menutekst horen bij Pro. In het Free-plan staat onder het formulier een kleine regel “Powered by Maiko”. Met Pro verdwijnt die.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Is er een verwerkersovereenkomst (DPA), en wie zijn de subverwerkers?</button>
+          <div class="faq-a"><p>Ja. De verwerkersovereenkomst volgens art. 28 AVG geldt voor alle plannen, ook voor Free. Je accepteert ze in de instellingen van de app, de volledige tekst staat op widerruf.app/dpa.html. Subverwerkers: Fly.io voor de applicatieserver en database in Frankfurt, Duitsland, en Mailjet voor de verzending van e-mails in Frankrijk. Alle verwerking vindt plaats in de EU.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Is Maiko getoetst aan het recht in mijn land?</button>
+          <div class="faq-a"><p>Maiko voert de functies uit die Richtlijn (EU) 2023/2673 vereist. Elk EU-land zet die richtlijn met vrijwel dezelfde bewoording om, bijvoorbeeld § 356a BGB in Duitsland, § 13a FAGG in Oostenrijk en artikel 138a ZVPot-1 in Slovenië. Wij zijn softwareontwikkelaars en hebben niet per land een apart juridisch advies laten opstellen. De juridische beoordeling van je winkel, je herroepingsbeleid en je juridische teksten ligt bij jou of je advocaat.</p></div>
         </div>
       </div>
     </div>

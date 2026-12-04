@@ -150,14 +150,101 @@
                 "@type": "Answer",
                 "text": "Plan Free jest na zawsze za darmo i obejmuje formularz, e-maile potwierdzające we wszystkich 24 językach UE oraz panel. Plan Pro kosztuje $12/miesiąc lub $120/rok (17% oszczędności) i dodaje m.in. automatyczne Shopify Returns, wykluczanie produktów, własny termin odstąpienia i własną domenę nadawcy."
             }
-        }
-    ,
+        },
         {
             "@type": "Question",
             "name": "Czy mogę wykluczyć określone produkty z prawa do odstąpienia?",
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Tak. W planie Pro możesz zdefiniować tagi produktowe (np. e-book, na zamówienie). Produkty z tymi tagami są automatycznie wykluczane z odstąpienia. Możesz też wykluczyć całe kolekcje. Termin odstąpienia w formularzu liczy się od dostawy: 20 dni w planie Free, w planie Pro ustalasz go sam (od 14 dni lub bez limitu)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Czy plan Free obejmuje wszystko, czego wymaga unijny przycisk odstąpienia?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tak. Wszystko, czego wymaga dyrektywa (UE) 2023/2673, jest zawarte w planie Free: wyraźnie oznaczony link do odstąpienia w sklepie, formularz działający bez logowania klienta, także przy zamówieniach gości, wybór pojedynczych produktów i ilości, drugi krok z przyciskiem „Potwierdź odstąpienie” oraz natychmiastowy e-mail z potwierdzeniem, zawierający treść oświadczenia oraz datę i godzinę wpływu. Formularz i e-mail są dostępne we wszystkich 24 językach UE. Pro dodaje wygodne funkcje, takie jak automatyczne Shopify Returns, wykluczanie produktów, własne kolory i logo oraz usunięcie oznaczenia Maiko."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Czy formularz jest dostępny przez cały termin odstąpienia, także przed dostawą?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tak. Formularz jest stale dostępny w sklepie, a Maiko nigdy nie odrzuca odstąpienia z powodu czasu. Odstąpienia przed dostawą i przy zamówieniach bez zapisanej daty dostawy są przyjmowane. Jeśli Shopify zna potwierdzoną datę dostawy, a odstąpienie wpłynie po terminie (20 dni od dostawy w planie Free, twój własny termin w planie Pro), i tak zostanie przyjęte, a jedynie oznaczone dla ciebie jako „Termin mógł upłynąć”. Ty decydujesz, co z nim zrobić. Dzięki temu uwzględnione są też krajowe przepisy z dłuższymi terminami."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Czy klienci mogą odstąpić od umowy bez numeru zamówienia?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Formularz pyta o imię i nazwisko, e-mail i numer zamówienia. Jeśli numeru nie da się przypisać do żadnego zamówienia, na przykład dlatego, że klient wpisał go błędnie albo zna tylko datę zakupu, odstąpienie i tak zostanie przyjęte. Klient opisuje wtedy produkty w polu tekstowym. To ustawienie jest domyślnie włączone przy nowych instalacjach i można je wyłączyć w ustawieniach."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Czy klient musi podać powód?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie. Prawo nie wymaga podania powodu, dlatego sekcja z powodami jest domyślnie ukryta. Możesz ją włączyć w edytorze formularza. Podanie powodu pozostaje wtedy dobrowolne."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Co zawiera e-mail z potwierdzeniem i jaka strefa czasowa jest używana?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Klient otrzymuje e-mail od razu po wysłaniu, w języku, którego używał w sklepie, na przykład po polsku. Zawiera imię i nazwisko, numer zamówienia, produkty objęte odstąpieniem wraz z ilościami lub własny opis klienta oraz datę i godzinę wpływu. Czas ustala nasz serwer w chwili zapisania oświadczenia, a nie urządzenie klienta. Data i godzina są podawane w czasie środkowoeuropejskim (Europe/Berlin, tak samo jak w Lublanie czy Wiedniu). Eksport CSV zawiera dodatkowo strefę czasową i znacznik czasu UTC. Aby samodzielnie zobaczyć e-mail, zainstaluj aplikację i wyślij testowe odstąpienie z własnym adresem e-mail."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Czy plan Free jest naprawdę bezpłatny i czy ma limity?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Plan Free jest bezpłatny bez ograniczenia czasowego. Liczba odstąpień nie jest ograniczona, ani miesięcznie, ani łącznie. Jedynym ograniczeniem jest ochrona przed spamem: ponad 10 zgłoszeń z tego samego adresu e-mail w ciągu 10 minut jest blokowanych."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Jak długo przechowywane są odstąpienia i co zawiera eksport CSV?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Odstąpienia są domyślnie przechowywane przez 365 dni. W każdym planie możesz ustawić własny okres od 1 do 3650 dni, starsze wpisy są wtedy automatycznie usuwane. Eksport CSV zawiera ID odstąpienia, datę, godzinę, strefę czasową, znacznik czasu UTC (ISO 8601), numer zamówienia, imię i nazwisko klienta, e-mail, powód, status, produkty objęte odstąpieniem wraz z ilościami, własny opis produktów podany przez klienta oraz szczegóły powodu."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Co się dzieje z danymi, gdy odinstaluję aplikację?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Po odinstalowaniu kończy się dostęp do panelu. Shopify 48 godzin po odinstalowaniu prosi nas o usunięcie danych sklepu, a wtedy usuwamy wszystkie odstąpienia i ustawienia, najpóźniej w ciągu 30 dni. Jeśli potrzebujesz tych wpisów, przed odinstalowaniem wyeksportuj plik CSV."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Gdzie pojawia się formularz i co mogę dostosować w planie Free?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Onboarding tworzy stronę odstąpienia i dodaje do niej link w menu, w stopce lub jako pływający przycisk, zależnie od twojego wyboru. Link do strony możesz też samodzielnie dodać w istniejącej stopce. W planie Free edytujesz wszystkie teksty i etykiety w każdym języku, a formularz używa czcionki twojego motywu. Kolory, zaokrąglenie narożników, logo w e-mailach i własny tekst w menu należą do planu Pro. W planie Free pod formularzem widoczny jest mały wiersz „Powered by Maiko”. Pro go usuwa."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Czy jest umowa powierzenia przetwarzania danych (DPA) i kim są podmioty podprzetwarzające?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tak. DPA zgodna z art. 28 RODO obowiązuje we wszystkich planach, także w Free. Akceptujesz ją w ustawieniach aplikacji, pełny tekst znajduje się pod adresem widerruf.app/dpa.html. Podmioty podprzetwarzające: Fly.io dla serwera aplikacji i bazy danych we Frankfurcie w Niemczech oraz Mailjet dla wysyłki e-maili we Francji. Całe przetwarzanie odbywa się w UE."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Czy Maiko zostało sprawdzone pod kątem prawa w moim kraju?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Maiko realizuje funkcje wymagane przez dyrektywę (UE) 2023/2673, którą każdy kraj UE wdraża niemal w tym samym brzmieniu, na przykład § 356a BGB w Niemczech, § 13a FAGG w Austrii i art. 138a ZVPot-1 w Słowenii. Jesteśmy programistami i nie zlecaliśmy osobnej opinii prawnej dla każdego kraju. Ocena prawna twojego sklepu, twojej informacji o odstąpieniu i twoich tekstów prawnych należy do ciebie lub twojego prawnika."
             }
         }
     ]
@@ -882,7 +969,7 @@
       transition: max-height .3s ease;
     }
 
-    .faq-item.open .faq-a { max-height: 200px; }
+    .faq-item.open .faq-a { max-height: 900px; }
 
     .faq-a p {
       padding-bottom: 20px;
@@ -1431,6 +1518,50 @@
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Czy mogę wykluczyć określone produkty z prawa do odstąpienia?</button>
           <div class="faq-a"><p>Tak. W planie Pro możesz zdefiniować tagi produktowe, np. "e-book" lub "na zamówienie". Produkty z tymi tagami są automatycznie ukrywane w formularzu odstąpienia. Możesz też wykluczyć całe kolekcje. Termin odstąpienia w formularzu liczy się od dostawy: 20 dni w planie Free, w planie Pro ustalasz go sam (od 14 dni lub bez limitu).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Czy plan Free obejmuje wszystko, czego wymaga unijny przycisk odstąpienia?</button>
+          <div class="faq-a"><p>Tak. Wszystko, czego wymaga dyrektywa (UE) 2023/2673, jest zawarte w planie Free: wyraźnie oznaczony link do odstąpienia w sklepie, formularz działający bez logowania klienta, także przy zamówieniach gości, wybór pojedynczych produktów i ilości, drugi krok z przyciskiem „Potwierdź odstąpienie” oraz natychmiastowy e-mail z potwierdzeniem, zawierający treść oświadczenia oraz datę i godzinę wpływu. Formularz i e-mail są dostępne we wszystkich 24 językach UE. Pro dodaje wygodne funkcje, takie jak automatyczne Shopify Returns, wykluczanie produktów, własne kolory i logo oraz usunięcie oznaczenia Maiko.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Czy formularz jest dostępny przez cały termin odstąpienia, także przed dostawą?</button>
+          <div class="faq-a"><p>Tak. Formularz jest stale dostępny w sklepie, a Maiko nigdy nie odrzuca odstąpienia z powodu czasu. Odstąpienia przed dostawą i przy zamówieniach bez zapisanej daty dostawy są przyjmowane. Jeśli Shopify zna potwierdzoną datę dostawy, a odstąpienie wpłynie po terminie (20 dni od dostawy w planie Free, twój własny termin w planie Pro), i tak zostanie przyjęte, a jedynie oznaczone dla ciebie jako „Termin mógł upłynąć”. Ty decydujesz, co z nim zrobić. Dzięki temu uwzględnione są też krajowe przepisy z dłuższymi terminami.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Czy klienci mogą odstąpić od umowy bez numeru zamówienia?</button>
+          <div class="faq-a"><p>Formularz pyta o imię i nazwisko, e-mail i numer zamówienia. Jeśli numeru nie da się przypisać do żadnego zamówienia, na przykład dlatego, że klient wpisał go błędnie albo zna tylko datę zakupu, odstąpienie i tak zostanie przyjęte. Klient opisuje wtedy produkty w polu tekstowym. To ustawienie jest domyślnie włączone przy nowych instalacjach i można je wyłączyć w ustawieniach.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Czy klient musi podać powód?</button>
+          <div class="faq-a"><p>Nie. Prawo nie wymaga podania powodu, dlatego sekcja z powodami jest domyślnie ukryta. Możesz ją włączyć w edytorze formularza. Podanie powodu pozostaje wtedy dobrowolne.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Co zawiera e-mail z potwierdzeniem i jaka strefa czasowa jest używana?</button>
+          <div class="faq-a"><p>Klient otrzymuje e-mail od razu po wysłaniu, w języku, którego używał w sklepie, na przykład po polsku. Zawiera imię i nazwisko, numer zamówienia, produkty objęte odstąpieniem wraz z ilościami lub własny opis klienta oraz datę i godzinę wpływu. Czas ustala nasz serwer w chwili zapisania oświadczenia, a nie urządzenie klienta. Data i godzina są podawane w czasie środkowoeuropejskim (Europe/Berlin, tak samo jak w Lublanie czy Wiedniu). Eksport CSV zawiera dodatkowo strefę czasową i znacznik czasu UTC. Aby samodzielnie zobaczyć e-mail, zainstaluj aplikację i wyślij testowe odstąpienie z własnym adresem e-mail.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Czy plan Free jest naprawdę bezpłatny i czy ma limity?</button>
+          <div class="faq-a"><p>Plan Free jest bezpłatny bez ograniczenia czasowego. Liczba odstąpień nie jest ograniczona, ani miesięcznie, ani łącznie. Jedynym ograniczeniem jest ochrona przed spamem: ponad 10 zgłoszeń z tego samego adresu e-mail w ciągu 10 minut jest blokowanych.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Jak długo przechowywane są odstąpienia i co zawiera eksport CSV?</button>
+          <div class="faq-a"><p>Odstąpienia są domyślnie przechowywane przez 365 dni. W każdym planie możesz ustawić własny okres od 1 do 3650 dni, starsze wpisy są wtedy automatycznie usuwane. Eksport CSV zawiera ID odstąpienia, datę, godzinę, strefę czasową, znacznik czasu UTC (ISO 8601), numer zamówienia, imię i nazwisko klienta, e-mail, powód, status, produkty objęte odstąpieniem wraz z ilościami, własny opis produktów podany przez klienta oraz szczegóły powodu.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Co się dzieje z danymi, gdy odinstaluję aplikację?</button>
+          <div class="faq-a"><p>Po odinstalowaniu kończy się dostęp do panelu. Shopify 48 godzin po odinstalowaniu prosi nas o usunięcie danych sklepu, a wtedy usuwamy wszystkie odstąpienia i ustawienia, najpóźniej w ciągu 30 dni. Jeśli potrzebujesz tych wpisów, przed odinstalowaniem wyeksportuj plik CSV.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Gdzie pojawia się formularz i co mogę dostosować w planie Free?</button>
+          <div class="faq-a"><p>Onboarding tworzy stronę odstąpienia i dodaje do niej link w menu, w stopce lub jako pływający przycisk, zależnie od twojego wyboru. Link do strony możesz też samodzielnie dodać w istniejącej stopce. W planie Free edytujesz wszystkie teksty i etykiety w każdym języku, a formularz używa czcionki twojego motywu. Kolory, zaokrąglenie narożników, logo w e-mailach i własny tekst w menu należą do planu Pro. W planie Free pod formularzem widoczny jest mały wiersz „Powered by Maiko”. Pro go usuwa.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Czy jest umowa powierzenia przetwarzania danych (DPA) i kim są podmioty podprzetwarzające?</button>
+          <div class="faq-a"><p>Tak. DPA zgodna z art. 28 RODO obowiązuje we wszystkich planach, także w Free. Akceptujesz ją w ustawieniach aplikacji, pełny tekst znajduje się pod adresem widerruf.app/dpa.html. Podmioty podprzetwarzające: Fly.io dla serwera aplikacji i bazy danych we Frankfurcie w Niemczech oraz Mailjet dla wysyłki e-maili we Francji. Całe przetwarzanie odbywa się w UE.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Czy Maiko zostało sprawdzone pod kątem prawa w moim kraju?</button>
+          <div class="faq-a"><p>Maiko realizuje funkcje wymagane przez dyrektywę (UE) 2023/2673, którą każdy kraj UE wdraża niemal w tym samym brzmieniu, na przykład § 356a BGB w Niemczech, § 13a FAGG w Austrii i art. 138a ZVPot-1 w Słowenii. Jesteśmy programistami i nie zlecaliśmy osobnej opinii prawnej dla każdego kraju. Ocena prawna twojego sklepu, twojej informacji o odstąpieniu i twoich tekstów prawnych należy do ciebie lub twojego prawnika.</p></div>
         </div>
       </div>
     </div>

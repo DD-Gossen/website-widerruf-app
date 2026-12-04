@@ -150,14 +150,101 @@
                 "@type": "Answer",
                 "text": "Tarif Free je navždy zadarmo a obsahuje formulár, potvrdzovacie e-maily vo všetkých 24 jazykoch EÚ a prehľad. Tarif Pro stojí $12/mesiac alebo $120/rok (17% úspora) a pridáva okrem iného automatické Shopify Returns, vylúčenie produktov, vlastnú lehotu na odstúpenie a vlastnú doménu odosielateľa."
             }
-        }
-    ,
+        },
         {
             "@type": "Question",
             "name": "Môžem vylúčiť určité produkty z práva na odstúpenie?",
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Áno. V tarife Pro môžete definovať produktové značky (napr. e-book, na mieru). Produkty s týmito značkami sú automaticky vylúčené z odstúpenia. Vylúčiť môžete aj celé kolekcie. Lehota na odstúpenie vo formulári sa počíta od doručenia: v tarife Free 20 dní, s tarifom Pro si ju nastavíte sami (od 14 dní alebo bez obmedzenia)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Pokrýva tarif Free všetko, čo vyžaduje tlačidlo na odstúpenie podľa EÚ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Áno. Všetko, čo vyžaduje smernica (EÚ) 2023/2673, je súčasťou tarifu Free: dobre viditeľný odkaz na odstúpenie v obchode, formulár bez prihlásenia zákazníka, aj pre objednávky hostí, výber jednotlivých položiek a množstiev, druhý krok s tlačidlom „Potvrdiť odstúpenie“ a okamžitý potvrdzovací e-mail s obsahom vyhlásenia a dátumom a časom prijatia. Formulár aj e-mail sú dostupné vo všetkých 24 jazykoch EÚ. Pro pridáva pohodlie, napríklad automatické Shopify Returns, vylúčenie produktov, vlastné farby a logo a odstránenie označenia Maiko."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Je formulár dostupný počas celej lehoty na odstúpenie, aj pred doručením?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Áno. Formulár je v obchode trvalo dostupný a Maiko nikdy neodmietne odstúpenie kvôli času. Odstúpenia pred doručením a pri objednávkach bez zaznamenaného dátumu doručenia sa prijímajú. Ak má Shopify potvrdený dátum doručenia a odstúpenie príde po lehote (20 dní od doručenia v tarife Free, vlastná lehota v tarife Pro), aj tak sa prijme a pre vás sa len označí ako „Lehota možno uplynula“. Ako s ním naložíte, rozhodnete vy. Tým sú pokryté aj národné pravidlá s dlhšími lehotami."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Môžu zákazníci odstúpiť bez čísla objednávky?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Formulár sa pýta na meno, e-mail a číslo objednávky. Ak číslo nemožno priradiť k žiadnej objednávke, napríklad preto, že ho zákazník zadal nesprávne alebo pozná len dátum nákupu, odstúpenie sa aj tak prijme. Zákazník potom opíše položky v textovom poli. Toto nastavenie je pri nových inštaláciách predvolene zapnuté a v nastaveniach ho možno vypnúť."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Musí zákazník uviesť dôvod?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie. Zákon dôvod nevyžaduje, preto je sekcia s dôvodom predvolene skrytá. V editore formulára ju môžete zapnúť. Uvedenie dôvodu potom zostáva nepovinné."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Čo obsahuje potvrdzovací e-mail a aké časové pásmo sa používa?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Zákazník dostane e-mail hneď po odoslaní, v jazyku, ktorý v obchode používal, napríklad v slovenčine. Obsahuje meno, číslo objednávky, položky, od ktorých odstupuje, s množstvom alebo vlastný opis zákazníka a dátum a čas prijatia. Čas nastavuje náš server v okamihu uloženia vyhlásenia, nie zariadenie zákazníka. Dátum a čas sú uvedené v stredoeurópskom čase (Europe/Berlin, rovnako ako v Ľubľane alebo vo Viedni). Export CSV navyše obsahuje časové pásmo a časovú pečiatku UTC. Ak chcete e-mail vidieť sami, nainštalujte aplikáciu a odošlite testovacie odstúpenie s vlastnou e-mailovou adresou."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Je tarif Free naozaj zadarmo a má nejaké obmedzenia?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tarif Free je zadarmo bez časového obmedzenia. Počet odstúpení nie je obmedzený, ani za mesiac, ani celkovo. Jediným obmedzením je ochrana proti spamu: viac ako 10 odoslaní z rovnakej e-mailovej adresy počas 10 minút sa zablokuje."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ako dlho sa odstúpenia uchovávajú a čo obsahuje export CSV?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Odstúpenia sa predvolene uchovávajú 365 dní. V každom tarife si môžete nastaviť vlastnú dobu od 1 do 3 650 dní, staršie záznamy sa potom automaticky vymažú. Export CSV obsahuje ID odstúpenia, dátum, čas, časové pásmo, časovú pečiatku UTC (ISO 8601), číslo objednávky, meno zákazníka, e-mail, dôvod, stav, položky, od ktorých zákazník odstúpil, s množstvom, vlastný opis položiek od zákazníka a podrobnosti k dôvodu."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Čo sa stane s údajmi, keď aplikáciu odinštalujem?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Odinštalovaním končí prístup k prehľadu. Shopify nás 48 hodín po odinštalovaní vyzve na vymazanie údajov obchodu a my potom vymažeme všetky odstúpenia a nastavenia, najneskôr do 30 dní. Ak záznamy potrebujete, pred odinštalovaním exportujte súbor CSV."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kde sa formulár zobrazí a čo si môžem v tarife Free prispôsobiť?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sprievodca nastavením vytvorí stránku na odstúpenie a umiestni na ňu odkaz do menu, do päty alebo ako plávajúce tlačidlo, podľa vašej voľby. Odkaz na stránku môžete aj sami pridať do existujúcej päty. V tarife Free upravíte všetky texty a popisky v každom jazyku, formulár používa písmo vašej témy. Farby, zaoblenie rohov, logo v e-mailoch a vlastný text v menu sú súčasťou Pro. V tarife Free sa pod formulárom zobrazuje malý riadok „Powered by Maiko“. Pro ho odstráni."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Existuje zmluva o spracúvaní osobných údajov (DPA) a kto sú ďalší sprostredkovatelia?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Áno. DPA podľa čl. 28 GDPR platí pre všetky tarify, aj pre Free. Prijímate ju v nastaveniach aplikácie, úplné znenie nájdete na widerruf.app/dpa.html. Ďalší sprostredkovatelia: Fly.io pre aplikačný server a databázu vo Frankfurte v Nemecku a Mailjet na odosielanie e-mailov vo Francúzsku. Všetko spracúvanie prebieha v EÚ."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Bol Maiko overený podľa práva v mojej krajine?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Maiko implementuje funkcie, ktoré vyžaduje smernica (EÚ) 2023/2673. Všetky krajiny EÚ ju preberajú takmer rovnakým znením, napríklad § 356a BGB v Nemecku, § 13a FAGG v Rakúsku a článok 138a ZVPot-1 v Slovinsku. Sme vývojári softvéru a nenechali sme pre každú krajinu vypracovať samostatný právny posudok. Právne posúdenie vášho obchodu, vášho poučenia o odstúpení a vašich právnych textov zostáva na vás alebo vašom advokátovi."
             }
         }
     ]
@@ -882,7 +969,7 @@
       transition: max-height .3s ease;
     }
 
-    .faq-item.open .faq-a { max-height: 200px; }
+    .faq-item.open .faq-a { max-height: 900px; }
 
     .faq-a p {
       padding-bottom: 20px;
@@ -1431,6 +1518,50 @@
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Môžem vylúčiť určité produkty z práva na odstúpenie?</button>
           <div class="faq-a"><p>Áno. V tarife Pro môžete definovať produktové značky, napr. "e-book" alebo "na mieru". Produkty s týmito značkami sú automaticky skryté vo formulári na odstúpenie. Vylúčiť môžete aj celé kolekcie. Lehota na odstúpenie vo formulári sa počíta od doručenia: v tarife Free 20 dní, s tarifom Pro si ju nastavíte sami (od 14 dní alebo bez obmedzenia).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Pokrýva tarif Free všetko, čo vyžaduje tlačidlo na odstúpenie podľa EÚ?</button>
+          <div class="faq-a"><p>Áno. Všetko, čo vyžaduje smernica (EÚ) 2023/2673, je súčasťou tarifu Free: dobre viditeľný odkaz na odstúpenie v obchode, formulár bez prihlásenia zákazníka, aj pre objednávky hostí, výber jednotlivých položiek a množstiev, druhý krok s tlačidlom „Potvrdiť odstúpenie“ a okamžitý potvrdzovací e-mail s obsahom vyhlásenia a dátumom a časom prijatia. Formulár aj e-mail sú dostupné vo všetkých 24 jazykoch EÚ. Pro pridáva pohodlie, napríklad automatické Shopify Returns, vylúčenie produktov, vlastné farby a logo a odstránenie označenia Maiko.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Je formulár dostupný počas celej lehoty na odstúpenie, aj pred doručením?</button>
+          <div class="faq-a"><p>Áno. Formulár je v obchode trvalo dostupný a Maiko nikdy neodmietne odstúpenie kvôli času. Odstúpenia pred doručením a pri objednávkach bez zaznamenaného dátumu doručenia sa prijímajú. Ak má Shopify potvrdený dátum doručenia a odstúpenie príde po lehote (20 dní od doručenia v tarife Free, vlastná lehota v tarife Pro), aj tak sa prijme a pre vás sa len označí ako „Lehota možno uplynula“. Ako s ním naložíte, rozhodnete vy. Tým sú pokryté aj národné pravidlá s dlhšími lehotami.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Môžu zákazníci odstúpiť bez čísla objednávky?</button>
+          <div class="faq-a"><p>Formulár sa pýta na meno, e-mail a číslo objednávky. Ak číslo nemožno priradiť k žiadnej objednávke, napríklad preto, že ho zákazník zadal nesprávne alebo pozná len dátum nákupu, odstúpenie sa aj tak prijme. Zákazník potom opíše položky v textovom poli. Toto nastavenie je pri nových inštaláciách predvolene zapnuté a v nastaveniach ho možno vypnúť.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Musí zákazník uviesť dôvod?</button>
+          <div class="faq-a"><p>Nie. Zákon dôvod nevyžaduje, preto je sekcia s dôvodom predvolene skrytá. V editore formulára ju môžete zapnúť. Uvedenie dôvodu potom zostáva nepovinné.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Čo obsahuje potvrdzovací e-mail a aké časové pásmo sa používa?</button>
+          <div class="faq-a"><p>Zákazník dostane e-mail hneď po odoslaní, v jazyku, ktorý v obchode používal, napríklad v slovenčine. Obsahuje meno, číslo objednávky, položky, od ktorých odstupuje, s množstvom alebo vlastný opis zákazníka a dátum a čas prijatia. Čas nastavuje náš server v okamihu uloženia vyhlásenia, nie zariadenie zákazníka. Dátum a čas sú uvedené v stredoeurópskom čase (Europe/Berlin, rovnako ako v Ľubľane alebo vo Viedni). Export CSV navyše obsahuje časové pásmo a časovú pečiatku UTC. Ak chcete e-mail vidieť sami, nainštalujte aplikáciu a odošlite testovacie odstúpenie s vlastnou e-mailovou adresou.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Je tarif Free naozaj zadarmo a má nejaké obmedzenia?</button>
+          <div class="faq-a"><p>Tarif Free je zadarmo bez časového obmedzenia. Počet odstúpení nie je obmedzený, ani za mesiac, ani celkovo. Jediným obmedzením je ochrana proti spamu: viac ako 10 odoslaní z rovnakej e-mailovej adresy počas 10 minút sa zablokuje.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ako dlho sa odstúpenia uchovávajú a čo obsahuje export CSV?</button>
+          <div class="faq-a"><p>Odstúpenia sa predvolene uchovávajú 365 dní. V každom tarife si môžete nastaviť vlastnú dobu od 1 do 3 650 dní, staršie záznamy sa potom automaticky vymažú. Export CSV obsahuje ID odstúpenia, dátum, čas, časové pásmo, časovú pečiatku UTC (ISO 8601), číslo objednávky, meno zákazníka, e-mail, dôvod, stav, položky, od ktorých zákazník odstúpil, s množstvom, vlastný opis položiek od zákazníka a podrobnosti k dôvodu.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Čo sa stane s údajmi, keď aplikáciu odinštalujem?</button>
+          <div class="faq-a"><p>Odinštalovaním končí prístup k prehľadu. Shopify nás 48 hodín po odinštalovaní vyzve na vymazanie údajov obchodu a my potom vymažeme všetky odstúpenia a nastavenia, najneskôr do 30 dní. Ak záznamy potrebujete, pred odinštalovaním exportujte súbor CSV.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kde sa formulár zobrazí a čo si môžem v tarife Free prispôsobiť?</button>
+          <div class="faq-a"><p>Sprievodca nastavením vytvorí stránku na odstúpenie a umiestni na ňu odkaz do menu, do päty alebo ako plávajúce tlačidlo, podľa vašej voľby. Odkaz na stránku môžete aj sami pridať do existujúcej päty. V tarife Free upravíte všetky texty a popisky v každom jazyku, formulár používa písmo vašej témy. Farby, zaoblenie rohov, logo v e-mailoch a vlastný text v menu sú súčasťou Pro. V tarife Free sa pod formulárom zobrazuje malý riadok „Powered by Maiko“. Pro ho odstráni.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Existuje zmluva o spracúvaní osobných údajov (DPA) a kto sú ďalší sprostredkovatelia?</button>
+          <div class="faq-a"><p>Áno. DPA podľa čl. 28 GDPR platí pre všetky tarify, aj pre Free. Prijímate ju v nastaveniach aplikácie, úplné znenie nájdete na widerruf.app/dpa.html. Ďalší sprostredkovatelia: Fly.io pre aplikačný server a databázu vo Frankfurte v Nemecku a Mailjet na odosielanie e-mailov vo Francúzsku. Všetko spracúvanie prebieha v EÚ.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Bol Maiko overený podľa práva v mojej krajine?</button>
+          <div class="faq-a"><p>Maiko implementuje funkcie, ktoré vyžaduje smernica (EÚ) 2023/2673. Všetky krajiny EÚ ju preberajú takmer rovnakým znením, napríklad § 356a BGB v Nemecku, § 13a FAGG v Rakúsku a článok 138a ZVPot-1 v Slovinsku. Sme vývojári softvéru a nenechali sme pre každú krajinu vypracovať samostatný právny posudok. Právne posúdenie vášho obchodu, vášho poučenia o odstúpení a vašich právnych textov zostáva na vás alebo vašom advokátovi.</p></div>
         </div>
       </div>
     </div>

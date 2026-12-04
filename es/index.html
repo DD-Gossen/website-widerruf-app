@@ -150,14 +150,101 @@
                 "@type": "Answer",
                 "text": "El plan Free es gratis para siempre e incluye el formulario, los e-mails de confirmación en los 24 idiomas de la UE y el panel de control. El plan Pro cuesta $12/mes o $120/año (17% de ahorro) y añade, entre otras cosas, Shopify Returns automático, exclusión de productos, un plazo de desistimiento propio y un dominio de envío propio."
             }
-        }
-    ,
+        },
         {
             "@type": "Question",
             "name": "¿Puedo excluir ciertos productos del derecho de desistimiento?",
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Sí. Con el plan Pro puedes definir etiquetas de producto (p. ej. e-book, hecho a medida). Los productos con estas etiquetas se excluyen automáticamente del desistimiento. También puedes excluir colecciones enteras. El plazo de desistimiento del formulario se cuenta desde la entrega: 20 días en el plan Free, ajustable con Pro (desde 14 días o sin límite)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Cubre el plan Free todo lo que exige el botón de desistimiento de la UE?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí. Todo lo que exige la Directiva (UE) 2023/2673 está incluido en el plan Free: un enlace de desistimiento claramente identificado en la tienda, un formulario que funciona sin inicio de sesión del cliente y también para pedidos como invitado, la selección de artículos y cantidades concretos, un segundo paso con el botón «Confirmar desistimiento» y un e-mail de confirmación inmediato con el contenido de la declaración y la fecha y hora de recepción. El formulario y el e-mail están disponibles en los 24 idiomas de la UE. Pro añade comodidades como Shopify Returns automático, exclusión de productos, tus propios colores y logo y la eliminación de la marca Maiko."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Está disponible el formulario durante todo el plazo de desistimiento, también antes de la entrega?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí. El formulario está siempre disponible en la tienda y Maiko nunca rechaza un desistimiento por motivos de plazo. Se aceptan desistimientos antes de la entrega y en pedidos sin fecha de entrega registrada. Si Shopify tiene una fecha de entrega confirmada y el desistimiento llega después del plazo (20 días desde la entrega en el plan Free, tu propio plazo con Pro), se acepta igualmente y solo se marca para ti como «Plazo posiblemente vencido». Tú decides cómo gestionarlo. Así también se cubren las normas nacionales con plazos más largos."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Pueden los clientes desistir sin número de pedido?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "El formulario pide nombre, e-mail y número de pedido. Si el número no se puede asignar a ningún pedido, por ejemplo porque el cliente lo escribió mal o solo conoce la fecha de compra, el desistimiento se acepta igualmente. El cliente describe entonces los artículos en un campo de texto libre. Esta opción está activada por defecto en las nuevas instalaciones y se puede desactivar en los ajustes."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Tiene el cliente que indicar un motivo?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. La ley no exige ningún motivo, por eso la sección de motivos está oculta por defecto. Puedes activarla en el editor del formulario. En ese caso sigue siendo opcional."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Qué contiene el e-mail de confirmación y qué zona horaria se usa?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "El cliente recibe el e-mail justo después del envío, en el idioma que usó en la tienda, por ejemplo en español. Contiene el nombre, el número de pedido, los artículos desistidos con sus cantidades o la descripción propia del cliente, y la fecha y hora de recepción. La hora la fija nuestro servidor en el momento en que se guarda la declaración, no el dispositivo del cliente. La fecha y la hora se muestran en hora de Europa Central (Europe/Berlin, la misma que en Liubliana o Viena). La exportación CSV contiene además la zona horaria y la marca de tiempo UTC. Para ver el e-mail tú mismo, instala la app y envía un desistimiento de prueba con tu propia dirección de e-mail."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿El plan Free es realmente gratis y tiene límites?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "El plan Free es gratis sin límite de tiempo. No hay límite en el número de desistimientos, ni al mes ni en total. La única restricción es la protección contra spam: se bloquean más de 10 envíos desde la misma dirección de e-mail en 10 minutos."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Cuánto tiempo se guardan los desistimientos y qué contiene la exportación CSV?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Por defecto, los desistimientos se guardan 365 días. En cualquier plan puedes fijar tu propio periodo entre 1 y 3650 días, y las entradas más antiguas se eliminan automáticamente. La exportación CSV contiene ID del desistimiento, fecha, hora, zona horaria, marca de tiempo UTC (ISO 8601), número de pedido, nombre del cliente, e-mail, motivo, estado, los artículos desistidos con sus cantidades, la descripción propia de los artículos hecha por el cliente y los detalles del motivo."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Qué pasa con los datos si desinstalo la app?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Al desinstalar, termina el acceso al panel de control. Shopify nos pide borrar los datos de la tienda 48 horas después de la desinstalación, y entonces borramos todos los desistimientos y ajustes, como muy tarde en 30 días. Exporta el archivo CSV antes de desinstalar si necesitas los registros."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Dónde aparece el formulario y qué puedo personalizar en el plan Free?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "El onboarding crea una página de desistimiento y la enlaza en tu menú, en el pie de página o como botón flotante, según elijas. También puedes enlazar la página tú mismo desde tu pie de página actual. En el plan Free puedes editar todos los textos y etiquetas en cada idioma, y el formulario usa la fuente de tu tema. Los colores, el radio de las esquinas, el logo en los e-mails y un texto de menú propio forman parte de Pro. En el plan Free aparece una pequeña línea «Powered by Maiko» debajo del formulario. Pro la elimina."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Hay un contrato de encargo del tratamiento (DPA) y quiénes son los subencargados?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí. El DPA según el art. 28 del RGPD se aplica a todos los planes, también al Free. Lo aceptas en los ajustes de la app, el texto completo está en widerruf.app/dpa.html. Subencargados: Fly.io para el servidor de la aplicación y la base de datos en Fráncfort, Alemania, y Mailjet para el envío de e-mails en Francia. Todo el tratamiento se realiza en la UE."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Se ha comprobado Maiko según la ley de mi país?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Maiko implementa las funciones que exige la Directiva (UE) 2023/2673, que cada país de la UE transpone con una redacción casi idéntica, por ejemplo el § 356a BGB en Alemania, el § 13a FAGG en Austria y el artículo 138a ZVPot-1 en Eslovenia. Somos desarrolladores de software y no hemos encargado un dictamen jurídico propio para cada país. La valoración jurídica de tu tienda, tu política de desistimiento y tus textos legales corresponde a ti o a tu abogado."
             }
         }
     ]
@@ -882,7 +969,7 @@
       transition: max-height .3s ease;
     }
 
-    .faq-item.open .faq-a { max-height: 200px; }
+    .faq-item.open .faq-a { max-height: 900px; }
 
     .faq-a p {
       padding-bottom: 20px;
@@ -1431,6 +1518,50 @@
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Puedo excluir ciertos productos del derecho de desistimiento?</button>
           <div class="faq-a"><p>Sí. Con el plan Pro puedes definir etiquetas de producto, p. ej. "e-book" o "hecho a medida". Los productos con estas etiquetas se ocultan automáticamente en el formulario de desistimiento. También puedes excluir colecciones enteras. El plazo de desistimiento del formulario se cuenta desde la entrega: 20 días en el plan Free, ajustable con Pro (desde 14 días o sin límite).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Cubre el plan Free todo lo que exige el botón de desistimiento de la UE?</button>
+          <div class="faq-a"><p>Sí. Todo lo que exige la Directiva (UE) 2023/2673 está incluido en el plan Free: un enlace de desistimiento claramente identificado en la tienda, un formulario que funciona sin inicio de sesión del cliente y también para pedidos como invitado, la selección de artículos y cantidades concretos, un segundo paso con el botón «Confirmar desistimiento» y un e-mail de confirmación inmediato con el contenido de la declaración y la fecha y hora de recepción. El formulario y el e-mail están disponibles en los 24 idiomas de la UE. Pro añade comodidades como Shopify Returns automático, exclusión de productos, tus propios colores y logo y la eliminación de la marca Maiko.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Está disponible el formulario durante todo el plazo de desistimiento, también antes de la entrega?</button>
+          <div class="faq-a"><p>Sí. El formulario está siempre disponible en la tienda y Maiko nunca rechaza un desistimiento por motivos de plazo. Se aceptan desistimientos antes de la entrega y en pedidos sin fecha de entrega registrada. Si Shopify tiene una fecha de entrega confirmada y el desistimiento llega después del plazo (20 días desde la entrega en el plan Free, tu propio plazo con Pro), se acepta igualmente y solo se marca para ti como «Plazo posiblemente vencido». Tú decides cómo gestionarlo. Así también se cubren las normas nacionales con plazos más largos.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Pueden los clientes desistir sin número de pedido?</button>
+          <div class="faq-a"><p>El formulario pide nombre, e-mail y número de pedido. Si el número no se puede asignar a ningún pedido, por ejemplo porque el cliente lo escribió mal o solo conoce la fecha de compra, el desistimiento se acepta igualmente. El cliente describe entonces los artículos en un campo de texto libre. Esta opción está activada por defecto en las nuevas instalaciones y se puede desactivar en los ajustes.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Tiene el cliente que indicar un motivo?</button>
+          <div class="faq-a"><p>No. La ley no exige ningún motivo, por eso la sección de motivos está oculta por defecto. Puedes activarla en el editor del formulario. En ese caso sigue siendo opcional.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Qué contiene el e-mail de confirmación y qué zona horaria se usa?</button>
+          <div class="faq-a"><p>El cliente recibe el e-mail justo después del envío, en el idioma que usó en la tienda, por ejemplo en español. Contiene el nombre, el número de pedido, los artículos desistidos con sus cantidades o la descripción propia del cliente, y la fecha y hora de recepción. La hora la fija nuestro servidor en el momento en que se guarda la declaración, no el dispositivo del cliente. La fecha y la hora se muestran en hora de Europa Central (Europe/Berlin, la misma que en Liubliana o Viena). La exportación CSV contiene además la zona horaria y la marca de tiempo UTC. Para ver el e-mail tú mismo, instala la app y envía un desistimiento de prueba con tu propia dirección de e-mail.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿El plan Free es realmente gratis y tiene límites?</button>
+          <div class="faq-a"><p>El plan Free es gratis sin límite de tiempo. No hay límite en el número de desistimientos, ni al mes ni en total. La única restricción es la protección contra spam: se bloquean más de 10 envíos desde la misma dirección de e-mail en 10 minutos.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Cuánto tiempo se guardan los desistimientos y qué contiene la exportación CSV?</button>
+          <div class="faq-a"><p>Por defecto, los desistimientos se guardan 365 días. En cualquier plan puedes fijar tu propio periodo entre 1 y 3650 días, y las entradas más antiguas se eliminan automáticamente. La exportación CSV contiene ID del desistimiento, fecha, hora, zona horaria, marca de tiempo UTC (ISO 8601), número de pedido, nombre del cliente, e-mail, motivo, estado, los artículos desistidos con sus cantidades, la descripción propia de los artículos hecha por el cliente y los detalles del motivo.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Qué pasa con los datos si desinstalo la app?</button>
+          <div class="faq-a"><p>Al desinstalar, termina el acceso al panel de control. Shopify nos pide borrar los datos de la tienda 48 horas después de la desinstalación, y entonces borramos todos los desistimientos y ajustes, como muy tarde en 30 días. Exporta el archivo CSV antes de desinstalar si necesitas los registros.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Dónde aparece el formulario y qué puedo personalizar en el plan Free?</button>
+          <div class="faq-a"><p>El onboarding crea una página de desistimiento y la enlaza en tu menú, en el pie de página o como botón flotante, según elijas. También puedes enlazar la página tú mismo desde tu pie de página actual. En el plan Free puedes editar todos los textos y etiquetas en cada idioma, y el formulario usa la fuente de tu tema. Los colores, el radio de las esquinas, el logo en los e-mails y un texto de menú propio forman parte de Pro. En el plan Free aparece una pequeña línea «Powered by Maiko» debajo del formulario. Pro la elimina.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Hay un contrato de encargo del tratamiento (DPA) y quiénes son los subencargados?</button>
+          <div class="faq-a"><p>Sí. El DPA según el art. 28 del RGPD se aplica a todos los planes, también al Free. Lo aceptas en los ajustes de la app, el texto completo está en widerruf.app/dpa.html. Subencargados: Fly.io para el servidor de la aplicación y la base de datos en Fráncfort, Alemania, y Mailjet para el envío de e-mails en Francia. Todo el tratamiento se realiza en la UE.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Se ha comprobado Maiko según la ley de mi país?</button>
+          <div class="faq-a"><p>Maiko implementa las funciones que exige la Directiva (UE) 2023/2673, que cada país de la UE transpone con una redacción casi idéntica, por ejemplo el § 356a BGB en Alemania, el § 13a FAGG en Austria y el artículo 138a ZVPot-1 en Eslovenia. Somos desarrolladores de software y no hemos encargado un dictamen jurídico propio para cada país. La valoración jurídica de tu tienda, tu política de desistimiento y tus textos legales corresponde a ti o a tu abogado.</p></div>
         </div>
       </div>
     </div>

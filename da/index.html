@@ -150,14 +150,101 @@
                 "@type": "Answer",
                 "text": "Free-planen er gratis for altid og omfatter formularen, bekræftelsesmails på alle 24 EU-sprog og dashboardet. Pro-planen koster $12/måned eller $120/år (17% besparelse) og giver blandt andet automatiske Shopify Returns, udelukkelse af produkter, din egen fortrydelsesfrist og eget afsenderdomæne."
             }
-        }
-    ,
+        },
         {
             "@type": "Question",
             "name": "Kan jeg udelukke bestemte produkter fra fortrydelsesretten?",
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Ja. Med Pro-planen kan du definere produkt-tags (f.eks. e-bog, specialfremstillet). Produkter med disse tags udelukkes automatisk fra fortrydelsesretten. Du kan også udelukke hele kollektioner. Fortrydelsesfristen i formularen regnes fra levering: 20 dage i Free-planen, med Pro fastsætter du den selv (fra 14 dage eller uden begrænsning)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Dækker Free-planen alt, hvad EU's fortrydelsesknap kræver?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Alt, hvad direktiv (EU) 2023/2673 kræver, er med i Free-planen: et tydeligt mærket fortrydelseslink i butikken, en formular, der virker uden kundelogin og ved gæstebestillinger, valg af enkelte varer og antal, et andet trin med knappen »Bekræft fortrydelse« og en øjeblikkelig bekræftelsesmail med indholdet af erklæringen samt dato og klokkeslæt for modtagelsen. Formular og mail findes på alle 24 EU-sprog. Pro tilføjer bekvemmelighed som automatiske Shopify Returns, udelukkelse af produkter, egne farver og logo og fjernelse af Maiko-mærket."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Er formularen tilgængelig i hele fortrydelsesperioden, også før levering?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Formularen er altid tilgængelig i butikken, og Maiko afviser aldrig en fortrydelse på grund af tiden. Fortrydelser før levering og ved ordrer uden registreret leveringsdato bliver modtaget. Hvis Shopify har en bekræftet leveringsdato, og fortrydelsen kommer efter fristen (20 dage fra levering i Free-planen, din egen frist med Pro), bliver den alligevel modtaget og kun markeret for dig som »Fristen er muligvis udløbet«. Du bestemmer selv, hvordan du håndterer den. Det dækker også nationale regler med længere frister."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kan kunder fortryde uden ordrenummer?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Formularen spørger om navn, e-mail og ordrenummer. Hvis nummeret ikke kan knyttes til en ordre, for eksempel fordi kunden har tastet forkert eller kun kender købsdatoen, bliver fortrydelsen alligevel modtaget. Kunden beskriver så varerne i et fritekstfelt. Indstillingen er slået til som standard ved nye installationer og kan slås fra i indstillingerne."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Skal kunden angive en grund?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nej. Loven kræver ingen grund, derfor er afsnittet med grunde skjult som standard. Du kan slå det til i formulareditoren. Det er så stadig frivilligt."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Hvad står der i bekræftelsesmailen, og hvilken tidszone bruges?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Kunden får mailen lige efter afsendelsen, på det sprog, kunden brugte i butikken, for eksempel dansk. Den indeholder navn, ordrenummer, de fortrudte varer med antal eller kundens egen beskrivelse af varerne samt dato og klokkeslæt for modtagelsen. Tidspunktet sættes af vores server i det øjeblik, erklæringen gemmes, ikke af kundens enhed. Dato og klokkeslæt vises i centraleuropæisk tid (Europe/Berlin, samme som Ljubljana eller Wien). CSV-eksporten indeholder desuden tidszonen og UTC-tidsstemplet. Vil du selv se mailen, så installer appen og send en testfortrydelse med din egen e-mailadresse."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Er Free-planen virkelig gratis, og er der begrænsninger?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Free-planen er gratis uden tidsbegrænsning. Der er ingen grænse for antallet af fortrydelser, hverken pr. måned eller i alt. Den eneste begrænsning er spambeskyttelsen: mere end 10 indsendelser fra samme e-mailadresse inden for 10 minutter blokeres."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Hvor længe gemmes fortrydelser, og hvad indeholder CSV-eksporten?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Fortrydelser gemmes som standard i 365 dage. I alle planer kan du selv vælge en periode mellem 1 og 3.650 dage, ældre poster slettes så automatisk. CSV-eksporten indeholder fortrydelses-ID, dato, klokkeslæt, tidszone, UTC-tidsstempel (ISO 8601), ordrenummer, kundenavn, e-mail, grund, status, de fortrudte varer med antal, kundens egen beskrivelse af varerne og uddybningen af grunden."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Hvad sker der med dataene, når jeg afinstallerer appen?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Når du afinstallerer, slutter adgangen til dashboardet. Shopify beder os 48 timer efter afinstallationen om at slette butikkens data, og så sletter vi alle fortrydelser og indstillinger, senest inden for 30 dage. Eksporter CSV-filen før afinstallationen, hvis du har brug for posterne."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Hvor vises formularen, og hvad kan jeg tilpasse i Free-planen?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Onboardingen opretter en fortrydelsesside og linker til den i din menu, din footer eller som en svævende knap, alt efter hvad du vælger. Du kan også selv linke til siden fra din eksisterende footer. I Free-planen kan du redigere alle tekster og etiketter på alle sprog, og formularen bruger dit temas skrifttype. Farver, hjørneradius, logo i mails og en egen menutekst hører til Pro. I Free-planen står der en lille linje »Powered by Maiko« under formularen. Med Pro forsvinder den."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Findes der en databehandleraftale (DPA), og hvem er underdatabehandlerne?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Databehandleraftalen efter art. 28 i databeskyttelsesforordningen (GDPR) gælder for alle planer, også Free. Du accepterer den i appens indstillinger, den fulde tekst findes på widerruf.app/dpa.html. Underdatabehandlere: Fly.io til applikationsserver og database i Frankfurt, Tyskland, og Mailjet til afsendelse af mails i Frankrig. Al behandling foregår i EU."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Er Maiko blevet tjekket i forhold til lovgivningen i mit land?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Maiko implementerer de funktioner, som direktiv (EU) 2023/2673 kræver. Alle EU-lande gennemfører direktivet med næsten samme ordlyd, for eksempel § 356a BGB i Tyskland, § 13a FAGG i Østrig og artikel 138a ZVPot-1 i Slovenien. Vi er softwareudviklere og har ikke indhentet en separat juridisk vurdering for hvert land. Den juridiske vurdering af din butik, dine fortrydelsesvilkår og dine juridiske tekster ligger hos dig eller din advokat."
             }
         }
     ]
@@ -882,7 +969,7 @@
       transition: max-height .3s ease;
     }
 
-    .faq-item.open .faq-a { max-height: 200px; }
+    .faq-item.open .faq-a { max-height: 900px; }
 
     .faq-a p {
       padding-bottom: 20px;
@@ -1431,6 +1518,50 @@
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kan jeg udelukke bestemte produkter fra fortrydelsesretten?</button>
           <div class="faq-a"><p>Ja. Med Pro-planen kan du definere produkt-tags, f.eks. "e-bog" eller "specialfremstillet". Produkter med disse tags skjules automatisk i fortrydelsesformularen. Du kan også udelukke hele kollektioner. Fortrydelsesfristen i formularen regnes fra levering: 20 dage i Free-planen, med Pro fastsætter du den selv (fra 14 dage eller uden begrænsning).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Dækker Free-planen alt, hvad EU's fortrydelsesknap kræver?</button>
+          <div class="faq-a"><p>Ja. Alt, hvad direktiv (EU) 2023/2673 kræver, er med i Free-planen: et tydeligt mærket fortrydelseslink i butikken, en formular, der virker uden kundelogin og ved gæstebestillinger, valg af enkelte varer og antal, et andet trin med knappen »Bekræft fortrydelse« og en øjeblikkelig bekræftelsesmail med indholdet af erklæringen samt dato og klokkeslæt for modtagelsen. Formular og mail findes på alle 24 EU-sprog. Pro tilføjer bekvemmelighed som automatiske Shopify Returns, udelukkelse af produkter, egne farver og logo og fjernelse af Maiko-mærket.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Er formularen tilgængelig i hele fortrydelsesperioden, også før levering?</button>
+          <div class="faq-a"><p>Ja. Formularen er altid tilgængelig i butikken, og Maiko afviser aldrig en fortrydelse på grund af tiden. Fortrydelser før levering og ved ordrer uden registreret leveringsdato bliver modtaget. Hvis Shopify har en bekræftet leveringsdato, og fortrydelsen kommer efter fristen (20 dage fra levering i Free-planen, din egen frist med Pro), bliver den alligevel modtaget og kun markeret for dig som »Fristen er muligvis udløbet«. Du bestemmer selv, hvordan du håndterer den. Det dækker også nationale regler med længere frister.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kan kunder fortryde uden ordrenummer?</button>
+          <div class="faq-a"><p>Formularen spørger om navn, e-mail og ordrenummer. Hvis nummeret ikke kan knyttes til en ordre, for eksempel fordi kunden har tastet forkert eller kun kender købsdatoen, bliver fortrydelsen alligevel modtaget. Kunden beskriver så varerne i et fritekstfelt. Indstillingen er slået til som standard ved nye installationer og kan slås fra i indstillingerne.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Skal kunden angive en grund?</button>
+          <div class="faq-a"><p>Nej. Loven kræver ingen grund, derfor er afsnittet med grunde skjult som standard. Du kan slå det til i formulareditoren. Det er så stadig frivilligt.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Hvad står der i bekræftelsesmailen, og hvilken tidszone bruges?</button>
+          <div class="faq-a"><p>Kunden får mailen lige efter afsendelsen, på det sprog, kunden brugte i butikken, for eksempel dansk. Den indeholder navn, ordrenummer, de fortrudte varer med antal eller kundens egen beskrivelse af varerne samt dato og klokkeslæt for modtagelsen. Tidspunktet sættes af vores server i det øjeblik, erklæringen gemmes, ikke af kundens enhed. Dato og klokkeslæt vises i centraleuropæisk tid (Europe/Berlin, samme som Ljubljana eller Wien). CSV-eksporten indeholder desuden tidszonen og UTC-tidsstemplet. Vil du selv se mailen, så installer appen og send en testfortrydelse med din egen e-mailadresse.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Er Free-planen virkelig gratis, og er der begrænsninger?</button>
+          <div class="faq-a"><p>Free-planen er gratis uden tidsbegrænsning. Der er ingen grænse for antallet af fortrydelser, hverken pr. måned eller i alt. Den eneste begrænsning er spambeskyttelsen: mere end 10 indsendelser fra samme e-mailadresse inden for 10 minutter blokeres.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Hvor længe gemmes fortrydelser, og hvad indeholder CSV-eksporten?</button>
+          <div class="faq-a"><p>Fortrydelser gemmes som standard i 365 dage. I alle planer kan du selv vælge en periode mellem 1 og 3.650 dage, ældre poster slettes så automatisk. CSV-eksporten indeholder fortrydelses-ID, dato, klokkeslæt, tidszone, UTC-tidsstempel (ISO 8601), ordrenummer, kundenavn, e-mail, grund, status, de fortrudte varer med antal, kundens egen beskrivelse af varerne og uddybningen af grunden.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Hvad sker der med dataene, når jeg afinstallerer appen?</button>
+          <div class="faq-a"><p>Når du afinstallerer, slutter adgangen til dashboardet. Shopify beder os 48 timer efter afinstallationen om at slette butikkens data, og så sletter vi alle fortrydelser og indstillinger, senest inden for 30 dage. Eksporter CSV-filen før afinstallationen, hvis du har brug for posterne.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Hvor vises formularen, og hvad kan jeg tilpasse i Free-planen?</button>
+          <div class="faq-a"><p>Onboardingen opretter en fortrydelsesside og linker til den i din menu, din footer eller som en svævende knap, alt efter hvad du vælger. Du kan også selv linke til siden fra din eksisterende footer. I Free-planen kan du redigere alle tekster og etiketter på alle sprog, og formularen bruger dit temas skrifttype. Farver, hjørneradius, logo i mails og en egen menutekst hører til Pro. I Free-planen står der en lille linje »Powered by Maiko« under formularen. Med Pro forsvinder den.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Findes der en databehandleraftale (DPA), og hvem er underdatabehandlerne?</button>
+          <div class="faq-a"><p>Ja. Databehandleraftalen efter art. 28 i databeskyttelsesforordningen (GDPR) gælder for alle planer, også Free. Du accepterer den i appens indstillinger, den fulde tekst findes på widerruf.app/dpa.html. Underdatabehandlere: Fly.io til applikationsserver og database i Frankfurt, Tyskland, og Mailjet til afsendelse af mails i Frankrig. Al behandling foregår i EU.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Er Maiko blevet tjekket i forhold til lovgivningen i mit land?</button>
+          <div class="faq-a"><p>Maiko implementerer de funktioner, som direktiv (EU) 2023/2673 kræver. Alle EU-lande gennemfører direktivet med næsten samme ordlyd, for eksempel § 356a BGB i Tyskland, § 13a FAGG i Østrig og artikel 138a ZVPot-1 i Slovenien. Vi er softwareudviklere og har ikke indhentet en separat juridisk vurdering for hvert land. Den juridiske vurdering af din butik, dine fortrydelsesvilkår og dine juridiske tekster ligger hos dig eller din advokat.</p></div>
         </div>
       </div>
     </div>

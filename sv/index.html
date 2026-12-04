@@ -150,14 +150,101 @@
                 "@type": "Answer",
                 "text": "Free-planen är gratis för alltid och innehåller formuläret, bekräftelsemail på alla 24 EU-språk och instrumentpanelen. Pro-planen kostar $12/månad eller $120/år (17% besparing) och ger bland annat automatiska Shopify Returns, uteslutning av produkter, egen ångerfrist och egen avsändardomän."
             }
-        }
-    ,
+        },
         {
             "@type": "Question",
             "name": "Kan jag utesluta vissa produkter från ångerrätten?",
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Ja. Med Pro-planen kan du definiera produkttaggar (t.ex. e-bok, specialtillverkad). Produkter med dessa taggar utesluts automatiskt från ångerrätten. Du kan också utesluta hela kollektioner. Ångerfristen i formuläret räknas från leverans: 20 dagar i Free-planen, med Pro bestämmer du den själv (från 14 dagar eller utan gräns)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Täcker Free-planen allt som EU:s ångerknapp kräver?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Allt som direktiv (EU) 2023/2673 kräver ingår i Free-planen: en tydligt märkt ångerlänk i butiken, ett formulär som fungerar utan kundinloggning och för gästbeställningar, val av enskilda artiklar och antal, ett andra steg med knappen ”Bekräfta ångerrätt” och ett omedelbart bekräftelsemail med innehållet i meddelandet samt datum och tid för mottagandet. Formulär och mail finns på alla 24 EU-språk. Pro lägger till bekvämlighet som automatiska Shopify Returns, uteslutning av produkter, egna färger och egen logotyp samt borttagning av Maiko-märkningen."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Är formuläret tillgängligt under hela ångerfristen, även före leverans?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Formuläret är alltid tillgängligt i butiken och Maiko avvisar aldrig ett ångrande på grund av tiden. Ångranden före leverans och för beställningar utan registrerat leveransdatum tas emot. Om Shopify har ett bekräftat leveransdatum och ångrandet kommer in efter fristen (20 dagar från leverans i Free-planen, din egen frist med Pro), tas det ändå emot och markeras bara för dig med ”Fristen kan ha gått ut”. Du bestämmer själv hur du hanterar det. Det täcker också nationella regler med längre frister."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kan kunder ångra köpet utan ordernummer?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Formuläret frågar efter namn, e-post och ordernummer. Om numret inte kan kopplas till någon order, till exempel för att kunden skrev fel eller bara känner till köpdatumet, tas ångrandet ändå emot. Kunden beskriver då artiklarna i ett fritextfält. Inställningen är på som standard för nya installationer och kan stängas av i inställningarna."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Måste kunden ange ett skäl?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nej. Lagen kräver inget skäl, därför är avsnittet med skäl dolt som standard. Du kan slå på det i formulärredigeraren. Det är då fortfarande frivilligt."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Vad står i bekräftelsemailet, och vilken tidszon används?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Kunden får mailet direkt efter att ha skickat formuläret, på det språk kunden använde i butiken, till exempel svenska. Det innehåller namn, ordernummer, de ångrade artiklarna med antal eller kundens egen beskrivning samt datum och tid för mottagandet. Tiden sätts av vår server när meddelandet sparas, inte av kundens enhet. Datum och tid visas i centraleuropeisk tid (Europe/Berlin, samma som i Ljubljana eller Wien). CSV-exporten innehåller dessutom tidszonen och UTC-tidsstämpeln. Vill du se mailet själv, installera appen och skicka ett testångrande med din egen e-postadress."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Är Free-planen verkligen gratis, och finns det några gränser?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Free-planen är gratis utan tidsgräns. Det finns ingen gräns för antalet ångranden, varken per månad eller totalt. Den enda begränsningen är spamskyddet: fler än 10 inskick från samma e-postadress inom 10 minuter blockeras."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Hur länge sparas ångranden, och vad innehåller CSV-exporten?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ångranden sparas som standard i 365 dagar. I alla planer kan du själv ställa in en period mellan 1 och 3 650 dagar, äldre poster raderas då automatiskt. CSV-exporten innehåller ångrande-ID, datum, tid, tidszon, UTC-tidsstämpel (ISO 8601), ordernummer, kundnamn, e-post, skäl, status, de ångrade artiklarna med antal, kundens egen beskrivning av artiklarna och detaljerna kring skälet."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Vad händer med uppgifterna när jag avinstallerar appen?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "När du avinstallerar upphör åtkomsten till instrumentpanelen. Shopify ber oss radera butikens uppgifter 48 timmar efter avinstallationen, och då raderar vi alla ångranden och inställningar, senast inom 30 dagar. Exportera CSV-filen före avinstallationen om du behöver posterna."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Var visas formuläret, och vad kan jag anpassa i Free-planen?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Onboardingen skapar en ångersida och länkar den i din meny, din sidfot eller som en flytande knapp, det du väljer. Du kan också själv länka sidan från din befintliga sidfot. I Free-planen redigerar du alla texter och etiketter på alla språk, och formuläret använder ditt temas typsnitt. Färger, hörnradie, logotyp i mailen och en egen menytext ingår i Pro. I Free-planen visas en liten rad ”Powered by Maiko” under formuläret. Med Pro försvinner den."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Finns det ett personuppgiftsbiträdesavtal (DPA), och vilka är underbiträdena?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Personuppgiftsbiträdesavtalet enligt artikel 28 i dataskyddsförordningen (GDPR) gäller för alla planer, även Free. Du godkänner det i appens inställningar, hela texten finns på widerruf.app/dpa.html. Underbiträden: Fly.io för applikationsserver och databas i Frankfurt, Tyskland, och Mailjet för utskick av mail i Frankrike. All behandling sker inom EU."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Har Maiko kontrollerats mot lagen i mitt land?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Maiko genomför de funktioner som direktiv (EU) 2023/2673 kräver. Alla EU-länder införlivar direktivet med nästan samma lydelse, till exempel § 356a BGB i Tyskland, § 13a FAGG i Österrike och artikel 138a ZVPot-1 i Slovenien. Vi är mjukvaruutvecklare och har inte inhämtat något separat juridiskt utlåtande för varje land. Den juridiska bedömningen av din butik, dina ångervillkor och dina juridiska texter ligger hos dig eller din advokat."
             }
         }
     ]
@@ -882,7 +969,7 @@
       transition: max-height .3s ease;
     }
 
-    .faq-item.open .faq-a { max-height: 200px; }
+    .faq-item.open .faq-a { max-height: 900px; }
 
     .faq-a p {
       padding-bottom: 20px;
@@ -1431,6 +1518,50 @@
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kan jag utesluta vissa produkter från ångerrätten?</button>
           <div class="faq-a"><p>Ja. Med Pro-planen kan du definiera produkttaggar, t.ex. "e-bok" eller "specialtillverkad". Produkter med dessa taggar döljs automatiskt i ångerformuläret. Du kan också utesluta hela kollektioner. Ångerfristen i formuläret räknas från leverans: 20 dagar i Free-planen, med Pro bestämmer du den själv (från 14 dagar eller utan gräns).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Täcker Free-planen allt som EU:s ångerknapp kräver?</button>
+          <div class="faq-a"><p>Ja. Allt som direktiv (EU) 2023/2673 kräver ingår i Free-planen: en tydligt märkt ångerlänk i butiken, ett formulär som fungerar utan kundinloggning och för gästbeställningar, val av enskilda artiklar och antal, ett andra steg med knappen ”Bekräfta ångerrätt” och ett omedelbart bekräftelsemail med innehållet i meddelandet samt datum och tid för mottagandet. Formulär och mail finns på alla 24 EU-språk. Pro lägger till bekvämlighet som automatiska Shopify Returns, uteslutning av produkter, egna färger och egen logotyp samt borttagning av Maiko-märkningen.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Är formuläret tillgängligt under hela ångerfristen, även före leverans?</button>
+          <div class="faq-a"><p>Ja. Formuläret är alltid tillgängligt i butiken och Maiko avvisar aldrig ett ångrande på grund av tiden. Ångranden före leverans och för beställningar utan registrerat leveransdatum tas emot. Om Shopify har ett bekräftat leveransdatum och ångrandet kommer in efter fristen (20 dagar från leverans i Free-planen, din egen frist med Pro), tas det ändå emot och markeras bara för dig med ”Fristen kan ha gått ut”. Du bestämmer själv hur du hanterar det. Det täcker också nationella regler med längre frister.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kan kunder ångra köpet utan ordernummer?</button>
+          <div class="faq-a"><p>Formuläret frågar efter namn, e-post och ordernummer. Om numret inte kan kopplas till någon order, till exempel för att kunden skrev fel eller bara känner till köpdatumet, tas ångrandet ändå emot. Kunden beskriver då artiklarna i ett fritextfält. Inställningen är på som standard för nya installationer och kan stängas av i inställningarna.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Måste kunden ange ett skäl?</button>
+          <div class="faq-a"><p>Nej. Lagen kräver inget skäl, därför är avsnittet med skäl dolt som standard. Du kan slå på det i formulärredigeraren. Det är då fortfarande frivilligt.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Vad står i bekräftelsemailet, och vilken tidszon används?</button>
+          <div class="faq-a"><p>Kunden får mailet direkt efter att ha skickat formuläret, på det språk kunden använde i butiken, till exempel svenska. Det innehåller namn, ordernummer, de ångrade artiklarna med antal eller kundens egen beskrivning samt datum och tid för mottagandet. Tiden sätts av vår server när meddelandet sparas, inte av kundens enhet. Datum och tid visas i centraleuropeisk tid (Europe/Berlin, samma som i Ljubljana eller Wien). CSV-exporten innehåller dessutom tidszonen och UTC-tidsstämpeln. Vill du se mailet själv, installera appen och skicka ett testångrande med din egen e-postadress.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Är Free-planen verkligen gratis, och finns det några gränser?</button>
+          <div class="faq-a"><p>Free-planen är gratis utan tidsgräns. Det finns ingen gräns för antalet ångranden, varken per månad eller totalt. Den enda begränsningen är spamskyddet: fler än 10 inskick från samma e-postadress inom 10 minuter blockeras.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Hur länge sparas ångranden, och vad innehåller CSV-exporten?</button>
+          <div class="faq-a"><p>Ångranden sparas som standard i 365 dagar. I alla planer kan du själv ställa in en period mellan 1 och 3 650 dagar, äldre poster raderas då automatiskt. CSV-exporten innehåller ångrande-ID, datum, tid, tidszon, UTC-tidsstämpel (ISO 8601), ordernummer, kundnamn, e-post, skäl, status, de ångrade artiklarna med antal, kundens egen beskrivning av artiklarna och detaljerna kring skälet.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Vad händer med uppgifterna när jag avinstallerar appen?</button>
+          <div class="faq-a"><p>När du avinstallerar upphör åtkomsten till instrumentpanelen. Shopify ber oss radera butikens uppgifter 48 timmar efter avinstallationen, och då raderar vi alla ångranden och inställningar, senast inom 30 dagar. Exportera CSV-filen före avinstallationen om du behöver posterna.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Var visas formuläret, och vad kan jag anpassa i Free-planen?</button>
+          <div class="faq-a"><p>Onboardingen skapar en ångersida och länkar den i din meny, din sidfot eller som en flytande knapp, det du väljer. Du kan också själv länka sidan från din befintliga sidfot. I Free-planen redigerar du alla texter och etiketter på alla språk, och formuläret använder ditt temas typsnitt. Färger, hörnradie, logotyp i mailen och en egen menytext ingår i Pro. I Free-planen visas en liten rad ”Powered by Maiko” under formuläret. Med Pro försvinner den.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Finns det ett personuppgiftsbiträdesavtal (DPA), och vilka är underbiträdena?</button>
+          <div class="faq-a"><p>Ja. Personuppgiftsbiträdesavtalet enligt artikel 28 i dataskyddsförordningen (GDPR) gäller för alla planer, även Free. Du godkänner det i appens inställningar, hela texten finns på widerruf.app/dpa.html. Underbiträden: Fly.io för applikationsserver och databas i Frankfurt, Tyskland, och Mailjet för utskick av mail i Frankrike. All behandling sker inom EU.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Har Maiko kontrollerats mot lagen i mitt land?</button>
+          <div class="faq-a"><p>Maiko genomför de funktioner som direktiv (EU) 2023/2673 kräver. Alla EU-länder införlivar direktivet med nästan samma lydelse, till exempel § 356a BGB i Tyskland, § 13a FAGG i Österrike och artikel 138a ZVPot-1 i Slovenien. Vi är mjukvaruutvecklare och har inte inhämtat något separat juridiskt utlåtande för varje land. Den juridiska bedömningen av din butik, dina ångervillkor och dina juridiska texter ligger hos dig eller din advokat.</p></div>
         </div>
       </div>
     </div>

@@ -150,14 +150,101 @@
                 "@type": "Answer",
                 "text": "Free planas yra visam laikui nemokamas ir apima formą, patvirtinimo el. laiškus visomis 24 ES kalbomis ir valdymo skydelį. Pro planas kainuoja $12/mėn. arba $120/metus (17% sutaupymas) ir, be kita ko, prideda automatinius Shopify Returns, produktų pašalinimą, savą atsisakymo terminą ir savą siuntėjo domeną."
             }
-        }
-    ,
+        },
         {
             "@type": "Question",
             "name": "Ar galiu pašalinti tam tikrus produktus iš atsisakymo teisės?",
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Taip. Su Pro planu galite nustatyti produktų žymas (pvz., e-knyga, pagal užsakymą). Produktai su šiomis žymomis automatiškai pašalinami iš atsisakymo. Taip pat galite pašalinti ištisas kolekcijas. Atsisakymo terminas formoje skaičiuojamas nuo pristatymo: Free plane 20 dienų, su Pro jį nustatote patys (nuo 14 dienų arba be apribojimo)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ar Free planas apima viską, ko reikalauja ES atsisakymo mygtukas?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Taip. Viskas, ko reikalauja Direktyva (ES) 2023/2673, įtraukta į Free planą: aiškiai pažymėta atsisakymo nuoroda parduotuvėje, forma, veikianti be kliento prisijungimo ir svečio užsakymams, atskirų prekių ir kiekių pasirinkimas, antras žingsnis su mygtuku „Patvirtinti atsisakymą“ ir iš karto siunčiamas patvirtinimo el. laiškas su pareiškimo turiniu bei gavimo data ir laiku. Forma ir el. laiškas prieinami visomis 24 ES kalbomis. Pro prideda patogumų, pvz., automatinius Shopify Returns, produktų pašalinimą, savas spalvas ir logotipą bei Maiko žymos pašalinimą."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ar forma pasiekiama visą atsisakymo laikotarpį, taip pat ir prieš pristatymą?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Taip. Forma parduotuvėje pasiekiama visada, ir Maiko niekada neatmeta atsisakymo dėl laiko. Priimami atsisakymai prieš pristatymą ir užsakymams be užregistruotos pristatymo datos. Jei Shopify turi patvirtintą pristatymo datą, o atsisakymas gaunamas pasibaigus terminui (Free plane 20 dienų nuo pristatymo, su Pro jūsų nustatytas terminas), jis vis tiek priimamas ir jums tik pažymimas kaip „Terminas galbūt pasibaigęs“. Jūs sprendžiate, kaip su juo elgtis. Taip apimamos ir nacionalinės taisyklės su ilgesniais terminais."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ar klientai gali atsisakyti be užsakymo numerio?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Forma prašo vardo, el. pašto ir užsakymo numerio. Jei numerio nepavyksta susieti su užsakymu, pavyzdžiui, nes klientas jį įvedė klaidingai arba žino tik pirkimo datą, atsisakymas vis tiek priimamas. Tada klientas aprašo prekes laisvo teksto lauke. Šis nustatymas naujuose įdiegimuose įjungtas pagal numatytuosius nustatymus, o jį galima išjungti nustatymuose."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ar klientas turi nurodyti priežastį?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ne. Įstatymas priežasties nereikalauja, todėl priežasties skiltis pagal numatytuosius nustatymus paslėpta. Galite ją įjungti formos redaktoriuje. Tada ji lieka neprivaloma."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ką apima patvirtinimo el. laiškas ir kokia laiko juosta naudojama?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Klientas gauna el. laišką iškart po pateikimo ta kalba, kuria naudojosi parduotuvėje, pavyzdžiui, lietuvių kalba. Jame nurodomas vardas, užsakymo numeris, prekės, kurių atsisakoma, su kiekiais arba paties kliento aprašymas, taip pat gavimo data ir laikas. Laiką nustato mūsų serveris tuo metu, kai pareiškimas išsaugomas, o ne kliento įrenginys. Data ir laikas rodomi Vidurio Europos laiku (Europe/Berlin, tas pats kaip Liublianoje ar Vienoje). CSV eksporte papildomai yra laiko juosta ir UTC laiko žyma. Jei norite el. laišką pamatyti patys, įdiekite programėlę ir pateikite bandomąjį atsisakymą su savo el. pašto adresu."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ar Free planas tikrai nemokamas ir ar yra apribojimų?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Free planas nemokamas be laiko apribojimo. Atsisakymų skaičius neribojamas nei per mėnesį, nei iš viso. Vienintelis apribojimas yra apsauga nuo šlamšto: daugiau nei 10 pateikimų iš to paties el. pašto adreso per 10 minučių blokuojami."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kiek laiko saugomi atsisakymai ir ką apima CSV eksportas?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Atsisakymai pagal numatytuosius nustatymus saugomi 365 dienas. Kiekviename plane galite nustatyti savo laikotarpį nuo 1 iki 3 650 dienų, senesni įrašai tada ištrinami automatiškai. CSV eksportą sudaro atsisakymo ID, data, laikas, laiko juosta, UTC laiko žyma (ISO 8601), užsakymo numeris, kliento vardas, el. paštas, priežastis, būsena, prekės, kurių atsisakyta, su kiekiais, paties kliento prekių aprašymas ir priežasties detalės."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kas nutinka duomenims, kai pašalinu programėlę?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pašalinus programėlę, prieiga prie valdymo skydelio baigiasi. Praėjus 48 valandoms po pašalinimo Shopify paprašo mūsų ištrinti parduotuvės duomenis, ir tada ištriname visus atsisakymus bei nustatymus, ne vėliau kaip per 30 dienų. Jei jums reikia įrašų, prieš pašalindami eksportuokite CSV failą."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kur rodoma forma ir ką galiu pritaikyti Free plane?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Onboarding sukuria atsisakymo puslapį ir pateikia nuorodą į jį meniu, poraštėje arba kaip slankųjį mygtuką, kaip pasirinksite. Nuorodą į puslapį galite patys įdėti ir į esamą poraštę. Free plane redaguojate visus tekstus ir užrašus kiekviena kalba, o forma naudoja jūsų temos šriftą. Spalvos, kampų suapvalinimas, logotipas el. laiškuose ir savas meniu užrašas priklauso Pro. Free plane po forma rodoma maža eilutė „Powered by Maiko“. Pro ją pašalina."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ar yra duomenų tvarkymo sutartis (DPA) ir kas yra subduomenų tvarkytojai?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Taip. DPA pagal BDAR 28 straipsnį taikoma visiems planams, įskaitant Free. Ją priimate programėlės nustatymuose, visas tekstas pateiktas adresu widerruf.app/dpa.html. Subduomenų tvarkytojai: Fly.io programos serveriui ir duomenų bazei Frankfurte, Vokietijoje, ir Mailjet el. laiškų siuntimui Prancūzijoje. Visi duomenys tvarkomi ES."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ar Maiko patikrinta pagal mano šalies teisę?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Maiko įgyvendina funkcijas, kurių reikalauja Direktyva (ES) 2023/2673. Kiekviena ES šalis ją perkelia beveik tokia pačia formuluote, pavyzdžiui, § 356a BGB Vokietijoje, § 13a FAGG Austrijoje ir ZVPot-1 138a straipsnis Slovėnijoje. Esame programinės įrangos kūrėjai ir neužsakėme atskiros teisinės išvados kiekvienai šaliai. Teisinis jūsų parduotuvės, atsisakymo sąlygų ir teisinių tekstų vertinimas lieka jums arba jūsų teisininkui."
             }
         }
     ]
@@ -882,7 +969,7 @@
       transition: max-height .3s ease;
     }
 
-    .faq-item.open .faq-a { max-height: 200px; }
+    .faq-item.open .faq-a { max-height: 900px; }
 
     .faq-a p {
       padding-bottom: 20px;
@@ -1431,6 +1518,50 @@
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ar galiu pašalinti tam tikrus produktus iš atsisakymo teisės?</button>
           <div class="faq-a"><p>Taip. Su Pro planu galite nustatyti produktų žymas, pvz., "e-knyga" ar "pagal užsakymą". Produktai su šiomis žymomis automatiškai paslepiami atsisakymo formoje. Taip pat galite pašalinti ištisas kolekcijas. Atsisakymo terminas formoje skaičiuojamas nuo pristatymo: Free plane 20 dienų, su Pro jį nustatote patys (nuo 14 dienų arba be apribojimo).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ar Free planas apima viską, ko reikalauja ES atsisakymo mygtukas?</button>
+          <div class="faq-a"><p>Taip. Viskas, ko reikalauja Direktyva (ES) 2023/2673, įtraukta į Free planą: aiškiai pažymėta atsisakymo nuoroda parduotuvėje, forma, veikianti be kliento prisijungimo ir svečio užsakymams, atskirų prekių ir kiekių pasirinkimas, antras žingsnis su mygtuku „Patvirtinti atsisakymą“ ir iš karto siunčiamas patvirtinimo el. laiškas su pareiškimo turiniu bei gavimo data ir laiku. Forma ir el. laiškas prieinami visomis 24 ES kalbomis. Pro prideda patogumų, pvz., automatinius Shopify Returns, produktų pašalinimą, savas spalvas ir logotipą bei Maiko žymos pašalinimą.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ar forma pasiekiama visą atsisakymo laikotarpį, taip pat ir prieš pristatymą?</button>
+          <div class="faq-a"><p>Taip. Forma parduotuvėje pasiekiama visada, ir Maiko niekada neatmeta atsisakymo dėl laiko. Priimami atsisakymai prieš pristatymą ir užsakymams be užregistruotos pristatymo datos. Jei Shopify turi patvirtintą pristatymo datą, o atsisakymas gaunamas pasibaigus terminui (Free plane 20 dienų nuo pristatymo, su Pro jūsų nustatytas terminas), jis vis tiek priimamas ir jums tik pažymimas kaip „Terminas galbūt pasibaigęs“. Jūs sprendžiate, kaip su juo elgtis. Taip apimamos ir nacionalinės taisyklės su ilgesniais terminais.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ar klientai gali atsisakyti be užsakymo numerio?</button>
+          <div class="faq-a"><p>Forma prašo vardo, el. pašto ir užsakymo numerio. Jei numerio nepavyksta susieti su užsakymu, pavyzdžiui, nes klientas jį įvedė klaidingai arba žino tik pirkimo datą, atsisakymas vis tiek priimamas. Tada klientas aprašo prekes laisvo teksto lauke. Šis nustatymas naujuose įdiegimuose įjungtas pagal numatytuosius nustatymus, o jį galima išjungti nustatymuose.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ar klientas turi nurodyti priežastį?</button>
+          <div class="faq-a"><p>Ne. Įstatymas priežasties nereikalauja, todėl priežasties skiltis pagal numatytuosius nustatymus paslėpta. Galite ją įjungti formos redaktoriuje. Tada ji lieka neprivaloma.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ką apima patvirtinimo el. laiškas ir kokia laiko juosta naudojama?</button>
+          <div class="faq-a"><p>Klientas gauna el. laišką iškart po pateikimo ta kalba, kuria naudojosi parduotuvėje, pavyzdžiui, lietuvių kalba. Jame nurodomas vardas, užsakymo numeris, prekės, kurių atsisakoma, su kiekiais arba paties kliento aprašymas, taip pat gavimo data ir laikas. Laiką nustato mūsų serveris tuo metu, kai pareiškimas išsaugomas, o ne kliento įrenginys. Data ir laikas rodomi Vidurio Europos laiku (Europe/Berlin, tas pats kaip Liublianoje ar Vienoje). CSV eksporte papildomai yra laiko juosta ir UTC laiko žyma. Jei norite el. laišką pamatyti patys, įdiekite programėlę ir pateikite bandomąjį atsisakymą su savo el. pašto adresu.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ar Free planas tikrai nemokamas ir ar yra apribojimų?</button>
+          <div class="faq-a"><p>Free planas nemokamas be laiko apribojimo. Atsisakymų skaičius neribojamas nei per mėnesį, nei iš viso. Vienintelis apribojimas yra apsauga nuo šlamšto: daugiau nei 10 pateikimų iš to paties el. pašto adreso per 10 minučių blokuojami.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kiek laiko saugomi atsisakymai ir ką apima CSV eksportas?</button>
+          <div class="faq-a"><p>Atsisakymai pagal numatytuosius nustatymus saugomi 365 dienas. Kiekviename plane galite nustatyti savo laikotarpį nuo 1 iki 3 650 dienų, senesni įrašai tada ištrinami automatiškai. CSV eksportą sudaro atsisakymo ID, data, laikas, laiko juosta, UTC laiko žyma (ISO 8601), užsakymo numeris, kliento vardas, el. paštas, priežastis, būsena, prekės, kurių atsisakyta, su kiekiais, paties kliento prekių aprašymas ir priežasties detalės.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kas nutinka duomenims, kai pašalinu programėlę?</button>
+          <div class="faq-a"><p>Pašalinus programėlę, prieiga prie valdymo skydelio baigiasi. Praėjus 48 valandoms po pašalinimo Shopify paprašo mūsų ištrinti parduotuvės duomenis, ir tada ištriname visus atsisakymus bei nustatymus, ne vėliau kaip per 30 dienų. Jei jums reikia įrašų, prieš pašalindami eksportuokite CSV failą.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kur rodoma forma ir ką galiu pritaikyti Free plane?</button>
+          <div class="faq-a"><p>Onboarding sukuria atsisakymo puslapį ir pateikia nuorodą į jį meniu, poraštėje arba kaip slankųjį mygtuką, kaip pasirinksite. Nuorodą į puslapį galite patys įdėti ir į esamą poraštę. Free plane redaguojate visus tekstus ir užrašus kiekviena kalba, o forma naudoja jūsų temos šriftą. Spalvos, kampų suapvalinimas, logotipas el. laiškuose ir savas meniu užrašas priklauso Pro. Free plane po forma rodoma maža eilutė „Powered by Maiko“. Pro ją pašalina.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ar yra duomenų tvarkymo sutartis (DPA) ir kas yra subduomenų tvarkytojai?</button>
+          <div class="faq-a"><p>Taip. DPA pagal BDAR 28 straipsnį taikoma visiems planams, įskaitant Free. Ją priimate programėlės nustatymuose, visas tekstas pateiktas adresu widerruf.app/dpa.html. Subduomenų tvarkytojai: Fly.io programos serveriui ir duomenų bazei Frankfurte, Vokietijoje, ir Mailjet el. laiškų siuntimui Prancūzijoje. Visi duomenys tvarkomi ES.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ar Maiko patikrinta pagal mano šalies teisę?</button>
+          <div class="faq-a"><p>Maiko įgyvendina funkcijas, kurių reikalauja Direktyva (ES) 2023/2673. Kiekviena ES šalis ją perkelia beveik tokia pačia formuluote, pavyzdžiui, § 356a BGB Vokietijoje, § 13a FAGG Austrijoje ir ZVPot-1 138a straipsnis Slovėnijoje. Esame programinės įrangos kūrėjai ir neužsakėme atskiros teisinės išvados kiekvienai šaliai. Teisinis jūsų parduotuvės, atsisakymo sąlygų ir teisinių tekstų vertinimas lieka jums arba jūsų teisininkui.</p></div>
         </div>
       </div>
     </div>

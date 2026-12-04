@@ -150,14 +150,101 @@
                 "@type": "Answer",
                 "text": "Plan Free je zauvijek besplatan i uključuje obrazac, potvrdne e-poruke na svih 24 EU jezika i nadzornu ploču. Plan Pro košta $12/mjesec ili $120/godinu (17% uštede) i dodaje, između ostalog, automatski Shopify Returns, isključivanje proizvoda, vlastiti rok za odustajanje i vlastitu domenu pošiljatelja."
             }
-        }
-    ,
+        },
         {
             "@type": "Question",
             "name": "Mogu li isključiti određene proizvode iz prava na odustajanje?",
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Da. S Pro planom možete definirati oznake proizvoda (npr. e-knjiga, po mjeri). Proizvodi s tim oznakama automatski se isključuju iz odustajanja. Možete isključiti i cijele kolekcije. Rok za odustajanje u obrascu računa se od dostave: 20 dana u planu Free, s planom Pro sami ga određujete (od 14 dana ili bez ograničenja)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Pokriva li plan Free sve što zahtijeva EU gumb za odustajanje?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Da. Sve što zahtijeva Direktiva (EU) 2023/2673 uključeno je u plan Free: jasno označena poveznica za odustajanje u trgovini, obrazac koji radi bez prijave kupca i za narudžbe gostiju, odabir pojedinačnih artikala i količina, drugi korak s gumbom „Potvrdi odustajanje“ te trenutačna potvrda e-poštom sa sadržajem izjave te datumom i vremenom primitka. Obrazac i e-poruka dostupni su na svih 24 jezika EU-a. Pro dodaje praktične mogućnosti kao što su automatski Shopify Returns, isključivanje proizvoda, vlastite boje i logotip te uklanjanje oznake Maiko."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Je li obrazac dostupan tijekom cijelog roka za odustajanje, i prije dostave?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Da. Obrazac je u trgovini trajno dostupan i Maiko nikada ne odbija odustajanje zbog vremena. Prihvaćaju se odustajanja prije dostave i kod narudžbi bez zabilježenog datuma dostave. Ako Shopify ima potvrđeni datum dostave, a odustajanje stigne nakon roka (20 dana od dostave u planu Free, vaš vlastiti rok s planom Pro), ono se ipak prihvaća i samo se za vas označava kao „Rok je možda istekao“. Sami odlučujete kako ćete postupiti. Time su obuhvaćena i nacionalna pravila s duljim rokovima."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Mogu li kupci odustati bez broja narudžbe?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Obrazac traži ime, e-adresu i broj narudžbe. Ako se broj ne može povezati ni s jednom narudžbom, na primjer zato što ga je kupac pogrešno upisao ili zna samo datum kupnje, odustajanje se ipak prihvaća. Kupac tada opisuje artikle u polju za slobodan tekst. Ta je postavka kod novih instalacija zadano uključena i može se isključiti u postavkama."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Mora li kupac navesti razlog?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ne. Zakon ne zahtijeva razlog, zato je odjeljak s razlogom zadano skriven. Možete ga uključiti u uređivaču obrasca. Tada ostaje neobavezan."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Što sadrži potvrdna e-poruka i koja se vremenska zona koristi?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Kupac dobiva e-poruku odmah nakon slanja, na jeziku koji je koristio u trgovini, na primjer na hrvatskom. Sadrži ime, broj narudžbe, artikle od kojih se odustaje s količinama ili kupčev vlastiti opis te datum i vrijeme primitka. Vrijeme postavlja naš poslužitelj u trenutku spremanja izjave, a ne uređaj kupca. Datum i vrijeme prikazani su po srednjoeuropskom vremenu (Europe/Berlin, isto kao u Ljubljani ili Beču). CSV izvoz dodatno sadrži vremensku zonu i UTC vremensku oznaku. Ako želite sami vidjeti e-poruku, instalirajte aplikaciju i pošaljite probno odustajanje sa svojom e-adresom."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Je li plan Free stvarno besplatan i postoje li ograničenja?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Plan Free besplatan je bez vremenskog ograničenja. Broj odustajanja nije ograničen ni mjesečno ni ukupno. Jedino ograničenje je zaštita od neželjene pošte: više od 10 slanja s iste e-adrese unutar 10 minuta se blokira."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Koliko se dugo čuvaju odustajanja i što sadrži CSV izvoz?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Odustajanja se zadano čuvaju 365 dana. U svakom planu možete postaviti vlastito razdoblje između 1 i 3.650 dana, a starije stavke tada se automatski brišu. CSV izvoz sadrži ID odustajanja, datum, vrijeme, vremensku zonu, UTC vremensku oznaku (ISO 8601), broj narudžbe, ime kupca, e-adresu, razlog, status, artikle od kojih se odustaje s količinama, kupčev vlastiti opis artikala i pojedinosti o razlogu."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Što se događa s podacima kada deinstaliram aplikaciju?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Deinstalacijom prestaje pristup nadzornoj ploči. Shopify od nas 48 sati nakon deinstalacije traži da izbrišemo podatke trgovine, a tada brišemo sva odustajanja i postavke, najkasnije u roku od 30 dana. Ako vam trebaju zapisi, prije deinstalacije izvezite CSV datoteku."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Gdje se prikazuje obrazac i što mogu prilagoditi u planu Free?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Onboarding kreira stranicu za odustajanje i povezuje je u izborniku, podnožju ili kao plutajući gumb, ovisno o vašem odabiru. Stranicu možete i sami povezati iz postojećeg podnožja. U planu Free uređujete sve tekstove i oznake na svakom jeziku, a obrazac koristi font vaše teme. Boje, zaobljenost kutova, logotip u e-porukama i vlastiti tekst u izborniku dio su plana Pro. U planu Free ispod obrasca prikazuje se mali redak „Powered by Maiko“. Pro ga uklanja."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Postoji li ugovor o obradi podataka (DPA) i tko su podizvršitelji obrade?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Da. DPA prema čl. 28. OUZP-a vrijedi za sve planove, uključujući Free. Prihvaćate ga u postavkama aplikacije, a cijeli tekst nalazi se na widerruf.app/dpa.html. Podizvršitelji obrade: Fly.io za poslužitelj aplikacije i bazu podataka u Frankfurtu u Njemačkoj te Mailjet za slanje e-pošte u Francuskoj. Sva obrada odvija se u EU-u."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Je li Maiko provjeren prema pravu moje zemlje?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Maiko provodi funkcije koje zahtijeva Direktiva (EU) 2023/2673, koju svaka država EU-a prenosi gotovo istim tekstom, na primjer § 356a BGB u Njemačkoj, § 13a FAGG u Austriji i članak 138a ZVPot-1 u Sloveniji. Mi smo programeri softvera i nismo pribavili zasebno pravno mišljenje za svaku zemlju. Pravna procjena vaše trgovine, vaših informacija o odustajanju i vaših pravnih tekstova ostaje na vama ili vašem odvjetniku."
             }
         }
     ]
@@ -882,7 +969,7 @@
       transition: max-height .3s ease;
     }
 
-    .faq-item.open .faq-a { max-height: 200px; }
+    .faq-item.open .faq-a { max-height: 900px; }
 
     .faq-a p {
       padding-bottom: 20px;
@@ -1431,6 +1518,50 @@
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Mogu li isključiti određene proizvode iz prava na odustajanje?</button>
           <div class="faq-a"><p>Da. S Pro planom možete definirati oznake proizvoda, npr. "e-knjiga" ili "po mjeri". Proizvodi s tim oznakama automatski se skrivaju u obrascu za odustajanje. Možete isključiti i cijele kolekcije. Rok za odustajanje u obrascu računa se od dostave: 20 dana u planu Free, s planom Pro sami ga određujete (od 14 dana ili bez ograničenja).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Pokriva li plan Free sve što zahtijeva EU gumb za odustajanje?</button>
+          <div class="faq-a"><p>Da. Sve što zahtijeva Direktiva (EU) 2023/2673 uključeno je u plan Free: jasno označena poveznica za odustajanje u trgovini, obrazac koji radi bez prijave kupca i za narudžbe gostiju, odabir pojedinačnih artikala i količina, drugi korak s gumbom „Potvrdi odustajanje“ te trenutačna potvrda e-poštom sa sadržajem izjave te datumom i vremenom primitka. Obrazac i e-poruka dostupni su na svih 24 jezika EU-a. Pro dodaje praktične mogućnosti kao što su automatski Shopify Returns, isključivanje proizvoda, vlastite boje i logotip te uklanjanje oznake Maiko.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Je li obrazac dostupan tijekom cijelog roka za odustajanje, i prije dostave?</button>
+          <div class="faq-a"><p>Da. Obrazac je u trgovini trajno dostupan i Maiko nikada ne odbija odustajanje zbog vremena. Prihvaćaju se odustajanja prije dostave i kod narudžbi bez zabilježenog datuma dostave. Ako Shopify ima potvrđeni datum dostave, a odustajanje stigne nakon roka (20 dana od dostave u planu Free, vaš vlastiti rok s planom Pro), ono se ipak prihvaća i samo se za vas označava kao „Rok je možda istekao“. Sami odlučujete kako ćete postupiti. Time su obuhvaćena i nacionalna pravila s duljim rokovima.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Mogu li kupci odustati bez broja narudžbe?</button>
+          <div class="faq-a"><p>Obrazac traži ime, e-adresu i broj narudžbe. Ako se broj ne može povezati ni s jednom narudžbom, na primjer zato što ga je kupac pogrešno upisao ili zna samo datum kupnje, odustajanje se ipak prihvaća. Kupac tada opisuje artikle u polju za slobodan tekst. Ta je postavka kod novih instalacija zadano uključena i može se isključiti u postavkama.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Mora li kupac navesti razlog?</button>
+          <div class="faq-a"><p>Ne. Zakon ne zahtijeva razlog, zato je odjeljak s razlogom zadano skriven. Možete ga uključiti u uređivaču obrasca. Tada ostaje neobavezan.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Što sadrži potvrdna e-poruka i koja se vremenska zona koristi?</button>
+          <div class="faq-a"><p>Kupac dobiva e-poruku odmah nakon slanja, na jeziku koji je koristio u trgovini, na primjer na hrvatskom. Sadrži ime, broj narudžbe, artikle od kojih se odustaje s količinama ili kupčev vlastiti opis te datum i vrijeme primitka. Vrijeme postavlja naš poslužitelj u trenutku spremanja izjave, a ne uređaj kupca. Datum i vrijeme prikazani su po srednjoeuropskom vremenu (Europe/Berlin, isto kao u Ljubljani ili Beču). CSV izvoz dodatno sadrži vremensku zonu i UTC vremensku oznaku. Ako želite sami vidjeti e-poruku, instalirajte aplikaciju i pošaljite probno odustajanje sa svojom e-adresom.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Je li plan Free stvarno besplatan i postoje li ograničenja?</button>
+          <div class="faq-a"><p>Plan Free besplatan je bez vremenskog ograničenja. Broj odustajanja nije ograničen ni mjesečno ni ukupno. Jedino ograničenje je zaštita od neželjene pošte: više od 10 slanja s iste e-adrese unutar 10 minuta se blokira.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Koliko se dugo čuvaju odustajanja i što sadrži CSV izvoz?</button>
+          <div class="faq-a"><p>Odustajanja se zadano čuvaju 365 dana. U svakom planu možete postaviti vlastito razdoblje između 1 i 3.650 dana, a starije stavke tada se automatski brišu. CSV izvoz sadrži ID odustajanja, datum, vrijeme, vremensku zonu, UTC vremensku oznaku (ISO 8601), broj narudžbe, ime kupca, e-adresu, razlog, status, artikle od kojih se odustaje s količinama, kupčev vlastiti opis artikala i pojedinosti o razlogu.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Što se događa s podacima kada deinstaliram aplikaciju?</button>
+          <div class="faq-a"><p>Deinstalacijom prestaje pristup nadzornoj ploči. Shopify od nas 48 sati nakon deinstalacije traži da izbrišemo podatke trgovine, a tada brišemo sva odustajanja i postavke, najkasnije u roku od 30 dana. Ako vam trebaju zapisi, prije deinstalacije izvezite CSV datoteku.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Gdje se prikazuje obrazac i što mogu prilagoditi u planu Free?</button>
+          <div class="faq-a"><p>Onboarding kreira stranicu za odustajanje i povezuje je u izborniku, podnožju ili kao plutajući gumb, ovisno o vašem odabiru. Stranicu možete i sami povezati iz postojećeg podnožja. U planu Free uređujete sve tekstove i oznake na svakom jeziku, a obrazac koristi font vaše teme. Boje, zaobljenost kutova, logotip u e-porukama i vlastiti tekst u izborniku dio su plana Pro. U planu Free ispod obrasca prikazuje se mali redak „Powered by Maiko“. Pro ga uklanja.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Postoji li ugovor o obradi podataka (DPA) i tko su podizvršitelji obrade?</button>
+          <div class="faq-a"><p>Da. DPA prema čl. 28. OUZP-a vrijedi za sve planove, uključujući Free. Prihvaćate ga u postavkama aplikacije, a cijeli tekst nalazi se na widerruf.app/dpa.html. Podizvršitelji obrade: Fly.io za poslužitelj aplikacije i bazu podataka u Frankfurtu u Njemačkoj te Mailjet za slanje e-pošte u Francuskoj. Sva obrada odvija se u EU-u.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Je li Maiko provjeren prema pravu moje zemlje?</button>
+          <div class="faq-a"><p>Maiko provodi funkcije koje zahtijeva Direktiva (EU) 2023/2673, koju svaka država EU-a prenosi gotovo istim tekstom, na primjer § 356a BGB u Njemačkoj, § 13a FAGG u Austriji i članak 138a ZVPot-1 u Sloveniji. Mi smo programeri softvera i nismo pribavili zasebno pravno mišljenje za svaku zemlju. Pravna procjena vaše trgovine, vaših informacija o odustajanju i vaših pravnih tekstova ostaje na vama ili vašem odvjetniku.</p></div>
         </div>
       </div>
     </div>

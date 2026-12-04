@@ -150,14 +150,101 @@
                 "@type": "Answer",
                 "text": "Il piano Free è gratis per sempre e include il modulo, le e-mail di conferma in tutte le 24 lingue UE e la dashboard. Il piano Pro costa $12/mese o $120/anno (17% di risparmio) e aggiunge, tra l'altro, Shopify Returns automatico, l'esclusione di prodotti, un periodo di recesso personalizzato e un dominio mittente personalizzato."
             }
-        }
-    ,
+        },
         {
             "@type": "Question",
             "name": "Posso escludere determinati prodotti dal diritto di recesso?",
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Sì. Con il piano Pro puoi definire tag prodotto (ad es. e-book, su misura). I prodotti con questi tag vengono esclusi automaticamente dal recesso. Puoi escludere anche intere collezioni. Il periodo di recesso nel modulo decorre dalla consegna: 20 giorni nel piano Free, modificabile con Pro (da 14 giorni o senza limite)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Il piano Free copre tutto ciò che richiede il pulsante di recesso UE?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sì. Tutto ciò che richiede la direttiva (UE) 2023/2673 è incluso nel piano Free: un link di recesso chiaramente indicato nel negozio, un modulo che funziona senza login del cliente e anche per gli ordini come ospite, la selezione di singoli articoli e quantità, un secondo passaggio con il pulsante «Conferma recesso» e un'e-mail di conferma immediata con il contenuto della dichiarazione e la data e l'ora di ricezione. Modulo ed e-mail sono disponibili in tutte le 24 lingue UE. Pro aggiunge comodità come Shopify Returns automatico, l'esclusione di prodotti, colori e logo personalizzati e la rimozione del marchio Maiko."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Il modulo è disponibile per tutto il periodo di recesso, anche prima della consegna?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sì. Il modulo è sempre disponibile nel negozio e Maiko non rifiuta mai un recesso per motivi di tempo. I recessi prima della consegna e per ordini senza data di consegna registrata vengono accettati. Se Shopify ha una data di consegna confermata e il recesso arriva dopo il termine (20 giorni dalla consegna nel piano Free, il tuo termine personalizzato con Pro), viene comunque accettato e solo contrassegnato per te come «Termine forse scaduto». Sei tu a decidere come gestirlo. In questo modo sono coperte anche le norme nazionali con termini più lunghi."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "I clienti possono recedere senza numero d'ordine?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il modulo chiede nome, e-mail e numero d'ordine. Se il numero non corrisponde a nessun ordine, per esempio perché il cliente l'ha digitato male o conosce solo la data d'acquisto, il recesso viene comunque accettato. Il cliente descrive allora gli articoli in un campo di testo libero. Questa impostazione è attiva di default nelle nuove installazioni e si può disattivare nelle impostazioni."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Il cliente deve indicare un motivo?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. La legge non richiede alcun motivo, per questo la sezione dei motivi è nascosta di default. Puoi attivarla nell'editor del modulo. Resta comunque facoltativa."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Cosa contiene l'e-mail di conferma e quale fuso orario viene usato?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il cliente riceve l'e-mail subito dopo l'invio, nella lingua che ha usato nel negozio, per esempio in italiano. Contiene il nome, il numero d'ordine, gli articoli oggetto del recesso con le quantità o la descrizione scritta dal cliente, e la data e l'ora di ricezione. L'ora viene fissata dal nostro server nel momento in cui la dichiarazione viene salvata, non dal dispositivo del cliente. Data e ora sono indicate nell'ora dell'Europa centrale (Europe/Berlin, la stessa di Lubiana o Vienna). L'esportazione CSV contiene inoltre il fuso orario e il timestamp UTC. Per vedere l'e-mail tu stesso, installa l'app e invia un recesso di prova con il tuo indirizzo e-mail."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Il piano Free è davvero gratuito, e ci sono limiti?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il piano Free è gratuito senza limiti di tempo. Non c'è alcun limite al numero di recessi, né al mese né in totale. L'unica restrizione è la protezione antispam: più di 10 invii dallo stesso indirizzo e-mail entro 10 minuti vengono bloccati."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Per quanto tempo vengono conservati i recessi, e cosa contiene l'esportazione CSV?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Di default i recessi vengono conservati per 365 giorni. In ogni piano puoi impostare un periodo personalizzato tra 1 e 3.650 giorni, le voci più vecchie vengono poi eliminate automaticamente. L'esportazione CSV contiene ID del recesso, data, ora, fuso orario, timestamp UTC (ISO 8601), numero d'ordine, nome del cliente, e-mail, motivo, stato, gli articoli oggetto del recesso con le quantità, la descrizione degli articoli scritta dal cliente e i dettagli del motivo."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Cosa succede ai dati se disinstallo l'app?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Con la disinstallazione termina l'accesso alla dashboard. Shopify ci chiede di cancellare i dati del negozio 48 ore dopo la disinstallazione, e a quel punto cancelliamo tutti i recessi e le impostazioni, al più tardi entro 30 giorni. Esporta il file CSV prima di disinstallare se ti servono i dati."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Dove appare il modulo e cosa posso personalizzare nel piano Free?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "L'onboarding crea una pagina di recesso e la collega nel menu, nel footer o come pulsante fluttuante, a tua scelta. Puoi anche collegare tu stesso la pagina dal footer che hai già. Nel piano Free puoi modificare tutti i testi e le etichette in ogni lingua, e il modulo usa il font del tuo tema. Colori, raggio degli angoli, logo nelle e-mail e un'etichetta di menu personalizzata fanno parte di Pro. Nel piano Free sotto il modulo compare una piccola riga «Powered by Maiko». Pro la rimuove."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Esiste un accordo sul trattamento dei dati (DPA), e chi sono i sub-responsabili?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sì. Il DPA ai sensi dell'art. 28 GDPR vale per tutti i piani, incluso Free. Lo accetti nelle impostazioni dell'app, il testo completo si trova su widerruf.app/dpa.html. Sub-responsabili del trattamento: Fly.io per il server dell'applicazione e il database a Francoforte, in Germania, e Mailjet per l'invio delle e-mail in Francia. Tutto il trattamento avviene nell'UE."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Maiko è stato verificato rispetto alla legge del mio paese?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Maiko implementa le funzioni richieste dalla direttiva (UE) 2023/2673, che ogni paese UE recepisce con una formulazione quasi identica, per esempio il § 356a BGB in Germania, il § 13a FAGG in Austria e l'articolo 138a ZVPot-1 in Slovenia. Siamo sviluppatori di software e non abbiamo richiesto un parere legale separato per ogni paese. La valutazione legale del tuo negozio, delle tue informazioni sul recesso e dei tuoi testi legali resta a te o al tuo avvocato."
             }
         }
     ]
@@ -882,7 +969,7 @@
       transition: max-height .3s ease;
     }
 
-    .faq-item.open .faq-a { max-height: 200px; }
+    .faq-item.open .faq-a { max-height: 900px; }
 
     .faq-a p {
       padding-bottom: 20px;
@@ -1431,6 +1518,50 @@
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Posso escludere determinati prodotti dal diritto di recesso?</button>
           <div class="faq-a"><p>Sì. Con il piano Pro puoi definire tag prodotto, ad es. "e-book" o "su misura". I prodotti con questi tag vengono nascosti automaticamente nel modulo di recesso. Puoi escludere anche intere collezioni. Il periodo di recesso nel modulo decorre dalla consegna: 20 giorni nel piano Free, modificabile con Pro (da 14 giorni o senza limite).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Il piano Free copre tutto ciò che richiede il pulsante di recesso UE?</button>
+          <div class="faq-a"><p>Sì. Tutto ciò che richiede la direttiva (UE) 2023/2673 è incluso nel piano Free: un link di recesso chiaramente indicato nel negozio, un modulo che funziona senza login del cliente e anche per gli ordini come ospite, la selezione di singoli articoli e quantità, un secondo passaggio con il pulsante «Conferma recesso» e un'e-mail di conferma immediata con il contenuto della dichiarazione e la data e l'ora di ricezione. Modulo ed e-mail sono disponibili in tutte le 24 lingue UE. Pro aggiunge comodità come Shopify Returns automatico, l'esclusione di prodotti, colori e logo personalizzati e la rimozione del marchio Maiko.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Il modulo è disponibile per tutto il periodo di recesso, anche prima della consegna?</button>
+          <div class="faq-a"><p>Sì. Il modulo è sempre disponibile nel negozio e Maiko non rifiuta mai un recesso per motivi di tempo. I recessi prima della consegna e per ordini senza data di consegna registrata vengono accettati. Se Shopify ha una data di consegna confermata e il recesso arriva dopo il termine (20 giorni dalla consegna nel piano Free, il tuo termine personalizzato con Pro), viene comunque accettato e solo contrassegnato per te come «Termine forse scaduto». Sei tu a decidere come gestirlo. In questo modo sono coperte anche le norme nazionali con termini più lunghi.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">I clienti possono recedere senza numero d'ordine?</button>
+          <div class="faq-a"><p>Il modulo chiede nome, e-mail e numero d'ordine. Se il numero non corrisponde a nessun ordine, per esempio perché il cliente l'ha digitato male o conosce solo la data d'acquisto, il recesso viene comunque accettato. Il cliente descrive allora gli articoli in un campo di testo libero. Questa impostazione è attiva di default nelle nuove installazioni e si può disattivare nelle impostazioni.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Il cliente deve indicare un motivo?</button>
+          <div class="faq-a"><p>No. La legge non richiede alcun motivo, per questo la sezione dei motivi è nascosta di default. Puoi attivarla nell'editor del modulo. Resta comunque facoltativa.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Cosa contiene l'e-mail di conferma e quale fuso orario viene usato?</button>
+          <div class="faq-a"><p>Il cliente riceve l'e-mail subito dopo l'invio, nella lingua che ha usato nel negozio, per esempio in italiano. Contiene il nome, il numero d'ordine, gli articoli oggetto del recesso con le quantità o la descrizione scritta dal cliente, e la data e l'ora di ricezione. L'ora viene fissata dal nostro server nel momento in cui la dichiarazione viene salvata, non dal dispositivo del cliente. Data e ora sono indicate nell'ora dell'Europa centrale (Europe/Berlin, la stessa di Lubiana o Vienna). L'esportazione CSV contiene inoltre il fuso orario e il timestamp UTC. Per vedere l'e-mail tu stesso, installa l'app e invia un recesso di prova con il tuo indirizzo e-mail.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Il piano Free è davvero gratuito, e ci sono limiti?</button>
+          <div class="faq-a"><p>Il piano Free è gratuito senza limiti di tempo. Non c'è alcun limite al numero di recessi, né al mese né in totale. L'unica restrizione è la protezione antispam: più di 10 invii dallo stesso indirizzo e-mail entro 10 minuti vengono bloccati.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Per quanto tempo vengono conservati i recessi, e cosa contiene l'esportazione CSV?</button>
+          <div class="faq-a"><p>Di default i recessi vengono conservati per 365 giorni. In ogni piano puoi impostare un periodo personalizzato tra 1 e 3.650 giorni, le voci più vecchie vengono poi eliminate automaticamente. L'esportazione CSV contiene ID del recesso, data, ora, fuso orario, timestamp UTC (ISO 8601), numero d'ordine, nome del cliente, e-mail, motivo, stato, gli articoli oggetto del recesso con le quantità, la descrizione degli articoli scritta dal cliente e i dettagli del motivo.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Cosa succede ai dati se disinstallo l'app?</button>
+          <div class="faq-a"><p>Con la disinstallazione termina l'accesso alla dashboard. Shopify ci chiede di cancellare i dati del negozio 48 ore dopo la disinstallazione, e a quel punto cancelliamo tutti i recessi e le impostazioni, al più tardi entro 30 giorni. Esporta il file CSV prima di disinstallare se ti servono i dati.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Dove appare il modulo e cosa posso personalizzare nel piano Free?</button>
+          <div class="faq-a"><p>L'onboarding crea una pagina di recesso e la collega nel menu, nel footer o come pulsante fluttuante, a tua scelta. Puoi anche collegare tu stesso la pagina dal footer che hai già. Nel piano Free puoi modificare tutti i testi e le etichette in ogni lingua, e il modulo usa il font del tuo tema. Colori, raggio degli angoli, logo nelle e-mail e un'etichetta di menu personalizzata fanno parte di Pro. Nel piano Free sotto il modulo compare una piccola riga «Powered by Maiko». Pro la rimuove.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Esiste un accordo sul trattamento dei dati (DPA), e chi sono i sub-responsabili?</button>
+          <div class="faq-a"><p>Sì. Il DPA ai sensi dell'art. 28 GDPR vale per tutti i piani, incluso Free. Lo accetti nelle impostazioni dell'app, il testo completo si trova su widerruf.app/dpa.html. Sub-responsabili del trattamento: Fly.io per il server dell'applicazione e il database a Francoforte, in Germania, e Mailjet per l'invio delle e-mail in Francia. Tutto il trattamento avviene nell'UE.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Maiko è stato verificato rispetto alla legge del mio paese?</button>
+          <div class="faq-a"><p>Maiko implementa le funzioni richieste dalla direttiva (UE) 2023/2673, che ogni paese UE recepisce con una formulazione quasi identica, per esempio il § 356a BGB in Germania, il § 13a FAGG in Austria e l'articolo 138a ZVPot-1 in Slovenia. Siamo sviluppatori di software e non abbiamo richiesto un parere legale separato per ogni paese. La valutazione legale del tuo negozio, delle tue informazioni sul recesso e dei tuoi testi legali resta a te o al tuo avvocato.</p></div>
         </div>
       </div>
     </div>

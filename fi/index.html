@@ -150,14 +150,101 @@
                 "@type": "Answer",
                 "text": "Free-suunnitelma on aina ilmainen ja sisältää lomakkeen, vahvistussähköpostit kaikilla 24 EU-kielellä ja hallintapaneelin. Pro-suunnitelma maksaa $12/kuukausi tai $120/vuosi (17% säästö) ja tuo muun muassa automaattiset Shopify Returns -palautukset, tuotteiden poissulkemisen, oman peruutusajan ja oman lähettäjädomainin."
             }
-        }
-    ,
+        },
         {
             "@type": "Question",
             "name": "Voinko sulkea tiettejä tuotteita pois peruuttamisoikeudesta?",
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Kyllä. Pro-paketissa voit määrittää tuotetageja (esim. e-kirja, mittatilaus). Näillä tageilla varustetut tuotteet suljetaan automaattisesti pois peruutuksesta. Voit sulkea pois myös kokonaisia kokoelmia. Lomakkeen peruutusaika lasketaan toimituksesta: Free-suunnitelmassa 20 päivää, Pro-suunnitelmassa määrität sen itse (vähintään 14 päivää tai rajoittamaton)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kattaako Free-suunnitelma kaiken, mitä EU:n peruutuspainike vaatii?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Kyllä. Kaikki, mitä direktiivi (EU) 2023/2673 vaatii, sisältyy Free-suunnitelmaan: selvästi merkitty peruutuslinkki kaupassa, lomake, joka toimii ilman asiakkaan kirjautumista ja myös vierastilauksissa, yksittäisten tuotteiden ja määrien valinta, toinen vaihe painikkeella ”Vahvista peruuttaminen” sekä välitön vahvistussähköposti, jossa on ilmoituksen sisältö sekä vastaanoton päivämäärä ja kellonaika. Lomake ja sähköposti ovat saatavilla kaikilla 24 EU-kielellä. Pro tuo lisää mukavuutta, kuten automaattiset Shopify Returns -palautukset, tuotteiden poissulkemisen, omat värit ja logon sekä Maiko-merkinnän poiston."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Onko lomake käytettävissä koko peruutusajan, myös ennen toimitusta?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Kyllä. Lomake on kaupassa aina käytettävissä, eikä Maiko koskaan hylkää peruutusta ajan vuoksi. Peruutukset ennen toimitusta ja tilauksissa, joille ei ole kirjattu toimituspäivää, otetaan vastaan. Jos Shopifyssa on vahvistettu toimituspäivä ja peruutus saapuu määräajan jälkeen (Free-suunnitelmassa 20 päivää toimituksesta, Pro-suunnitelmassa oma määräaikasi), se otetaan silti vastaan ja vain merkitään sinulle merkinnällä ”Määräaika on ehkä umpeutunut”. Sinä päätät, miten toimit. Näin myös kansalliset säännöt, joissa määräaika on pidempi, on huomioitu."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Voivatko asiakkaat peruuttaa ilman tilausnumeroa?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Lomake kysyy nimeä, sähköpostiosoitetta ja tilausnumeroa. Jos numeroa ei voi yhdistää mihinkään tilaukseen, esimerkiksi koska asiakas kirjoitti sen väärin tai tietää vain ostopäivän, peruutus otetaan silti vastaan. Asiakas kuvailee silloin tuotteet vapaatekstikentässä. Asetus on uusissa asennuksissa oletuksena päällä, ja sen voi kytkeä pois asetuksista."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Pitääkö asiakkaan ilmoittaa syy?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ei. Laki ei vaadi syytä, joten syyosio on oletuksena piilotettu. Voit ottaa sen käyttöön lomake-editorissa. Syyn ilmoittaminen on silloinkin vapaaehtoista."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Mitä vahvistussähköposti sisältää ja mitä aikavyöhykettä käytetään?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Asiakas saa sähköpostin heti lähettämisen jälkeen sillä kielellä, jota hän käytti kaupassa, esimerkiksi suomeksi. Se sisältää nimen, tilausnumeron, peruutetut tuotteet määrineen tai asiakkaan oman kuvauksen sekä vastaanoton päivämäärän ja kellonajan. Ajan asettaa palvelimemme sillä hetkellä, kun ilmoitus tallennetaan, ei asiakkaan laite. Päivämäärä ja kellonaika näytetään Keski-Euroopan aikana (Europe/Berlin, sama kuin Ljubljanassa tai Wienissä). CSV-vienti sisältää lisäksi aikavyöhykkeen ja UTC-aikaleiman. Jos haluat nähdä sähköpostin itse, asenna sovellus ja lähetä testiperuutus omalla sähköpostiosoitteellasi."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Onko Free-suunnitelma todella ilmainen, ja onko siinä rajoituksia?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Free-suunnitelma on ilmainen ilman aikarajaa. Peruutusten määrää ei ole rajoitettu kuukaudessa eikä kaikkiaan. Ainoa rajoitus on roskapostisuojaus: yli 10 lähetystä samasta sähköpostiosoitteesta 10 minuutin sisällä estetään."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kuinka kauan peruutuksia säilytetään, ja mitä CSV-vienti sisältää?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Peruutuksia säilytetään oletuksena 365 päivää. Voit kaikissa suunnitelmissa asettaa oman säilytysajan 1 ja 3 650 päivän väliltä, jolloin vanhemmat merkinnät poistetaan automaattisesti. CSV-vienti sisältää peruutuksen tunnuksen (ID), päivämäärän, kellonajan, aikavyöhykkeen, UTC-aikaleiman (ISO 8601), tilausnumeron, asiakkaan nimen, sähköpostiosoitteen, syyn, tilan, peruutetut tuotteet määrineen, asiakkaan oman kuvauksen tuotteista ja syyn tarkennuksen."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Mitä tiedoille tapahtuu, kun poistan sovelluksen?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Kun poistat sovelluksen, pääsy hallintapaneeliin päättyy. Shopify pyytää meitä poistamaan kaupan tiedot 48 tuntia poiston jälkeen, ja poistamme silloin kaikki peruutukset ja asetukset, viimeistään 30 päivän kuluessa. Vie CSV-tiedosto ennen poistamista, jos tarvitset tietoja."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Missä lomake näkyy, ja mitä voin muokata Free-suunnitelmassa?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Onboarding luo peruutussivun ja linkittää sen valikkoon, alatunnisteeseen tai kelluvaksi painikkeeksi, valintasi mukaan. Voit myös itse linkittää sivun nykyisestä alatunnisteestasi. Free-suunnitelmassa voit muokata kaikkia tekstejä ja nimikkeitä jokaisella kielellä, ja lomake käyttää teemasi fonttia. Värit, kulmien pyöristys, logo sähköposteissa ja oma valikkoteksti kuuluvat Pro-suunnitelmaan. Free-suunnitelmassa lomakkeen alla näkyy pieni rivi ”Powered by Maiko”. Pro poistaa sen."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Onko käytössä tietojenkäsittelysopimus (DPA), ja keitä ovat alikäsittelijät?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Kyllä. Tietosuoja-asetuksen (GDPR) 28 artiklan mukainen DPA koskee kaikkia suunnitelmia, myös Free-suunnitelmaa. Hyväksyt sen sovelluksen asetuksissa, koko teksti on osoitteessa widerruf.app/dpa.html. Alikäsittelijät: Fly.io sovelluspalvelimelle ja tietokannalle Frankfurtissa Saksassa sekä Mailjet sähköpostien lähettämiseen Ranskassa. Kaikki käsittely tapahtuu EU:ssa."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Onko Maiko tarkistettu oman maani lainsäädännön mukaan?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Maiko toteuttaa toiminnot, joita direktiivi (EU) 2023/2673 vaatii. Jokainen EU-maa saattaa direktiivin voimaan lähes samalla sanamuodolla, esimerkiksi § 356a BGB Saksassa, § 13a FAGG Itävallassa ja artikla 138a ZVPot-1 Sloveniassa. Olemme ohjelmistokehittäjiä emmekä ole hankkineet erillistä oikeudellista lausuntoa jokaisesta maasta. Kauppasi, peruutusehtojesi ja oikeudellisten tekstiesi oikeudellinen arviointi jää sinulle tai asianajajallesi."
             }
         }
     ]
@@ -882,7 +969,7 @@
       transition: max-height .3s ease;
     }
 
-    .faq-item.open .faq-a { max-height: 200px; }
+    .faq-item.open .faq-a { max-height: 900px; }
 
     .faq-a p {
       padding-bottom: 20px;
@@ -1431,6 +1518,50 @@
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Voinko sulkea tiettejä tuotteita pois peruuttamisoikeudesta?</button>
           <div class="faq-a"><p>Kyllä. Pro-paketissa voit määrittää tuotetageja, esim. "e-kirja" tai "mittatilaus". Näillä tageilla varustetut tuotteet piilotetaan automaattisesti peruutuslomakkeesta. Voit sulkea pois myös kokonaisia kokoelmia. Lomakkeen peruutusaika lasketaan toimituksesta: Free-suunnitelmassa 20 päivää, Pro-suunnitelmassa määrität sen itse (vähintään 14 päivää tai rajoittamaton).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kattaako Free-suunnitelma kaiken, mitä EU:n peruutuspainike vaatii?</button>
+          <div class="faq-a"><p>Kyllä. Kaikki, mitä direktiivi (EU) 2023/2673 vaatii, sisältyy Free-suunnitelmaan: selvästi merkitty peruutuslinkki kaupassa, lomake, joka toimii ilman asiakkaan kirjautumista ja myös vierastilauksissa, yksittäisten tuotteiden ja määrien valinta, toinen vaihe painikkeella ”Vahvista peruuttaminen” sekä välitön vahvistussähköposti, jossa on ilmoituksen sisältö sekä vastaanoton päivämäärä ja kellonaika. Lomake ja sähköposti ovat saatavilla kaikilla 24 EU-kielellä. Pro tuo lisää mukavuutta, kuten automaattiset Shopify Returns -palautukset, tuotteiden poissulkemisen, omat värit ja logon sekä Maiko-merkinnän poiston.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Onko lomake käytettävissä koko peruutusajan, myös ennen toimitusta?</button>
+          <div class="faq-a"><p>Kyllä. Lomake on kaupassa aina käytettävissä, eikä Maiko koskaan hylkää peruutusta ajan vuoksi. Peruutukset ennen toimitusta ja tilauksissa, joille ei ole kirjattu toimituspäivää, otetaan vastaan. Jos Shopifyssa on vahvistettu toimituspäivä ja peruutus saapuu määräajan jälkeen (Free-suunnitelmassa 20 päivää toimituksesta, Pro-suunnitelmassa oma määräaikasi), se otetaan silti vastaan ja vain merkitään sinulle merkinnällä ”Määräaika on ehkä umpeutunut”. Sinä päätät, miten toimit. Näin myös kansalliset säännöt, joissa määräaika on pidempi, on huomioitu.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Voivatko asiakkaat peruuttaa ilman tilausnumeroa?</button>
+          <div class="faq-a"><p>Lomake kysyy nimeä, sähköpostiosoitetta ja tilausnumeroa. Jos numeroa ei voi yhdistää mihinkään tilaukseen, esimerkiksi koska asiakas kirjoitti sen väärin tai tietää vain ostopäivän, peruutus otetaan silti vastaan. Asiakas kuvailee silloin tuotteet vapaatekstikentässä. Asetus on uusissa asennuksissa oletuksena päällä, ja sen voi kytkeä pois asetuksista.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Pitääkö asiakkaan ilmoittaa syy?</button>
+          <div class="faq-a"><p>Ei. Laki ei vaadi syytä, joten syyosio on oletuksena piilotettu. Voit ottaa sen käyttöön lomake-editorissa. Syyn ilmoittaminen on silloinkin vapaaehtoista.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Mitä vahvistussähköposti sisältää ja mitä aikavyöhykettä käytetään?</button>
+          <div class="faq-a"><p>Asiakas saa sähköpostin heti lähettämisen jälkeen sillä kielellä, jota hän käytti kaupassa, esimerkiksi suomeksi. Se sisältää nimen, tilausnumeron, peruutetut tuotteet määrineen tai asiakkaan oman kuvauksen sekä vastaanoton päivämäärän ja kellonajan. Ajan asettaa palvelimemme sillä hetkellä, kun ilmoitus tallennetaan, ei asiakkaan laite. Päivämäärä ja kellonaika näytetään Keski-Euroopan aikana (Europe/Berlin, sama kuin Ljubljanassa tai Wienissä). CSV-vienti sisältää lisäksi aikavyöhykkeen ja UTC-aikaleiman. Jos haluat nähdä sähköpostin itse, asenna sovellus ja lähetä testiperuutus omalla sähköpostiosoitteellasi.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Onko Free-suunnitelma todella ilmainen, ja onko siinä rajoituksia?</button>
+          <div class="faq-a"><p>Free-suunnitelma on ilmainen ilman aikarajaa. Peruutusten määrää ei ole rajoitettu kuukaudessa eikä kaikkiaan. Ainoa rajoitus on roskapostisuojaus: yli 10 lähetystä samasta sähköpostiosoitteesta 10 minuutin sisällä estetään.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kuinka kauan peruutuksia säilytetään, ja mitä CSV-vienti sisältää?</button>
+          <div class="faq-a"><p>Peruutuksia säilytetään oletuksena 365 päivää. Voit kaikissa suunnitelmissa asettaa oman säilytysajan 1 ja 3 650 päivän väliltä, jolloin vanhemmat merkinnät poistetaan automaattisesti. CSV-vienti sisältää peruutuksen tunnuksen (ID), päivämäärän, kellonajan, aikavyöhykkeen, UTC-aikaleiman (ISO 8601), tilausnumeron, asiakkaan nimen, sähköpostiosoitteen, syyn, tilan, peruutetut tuotteet määrineen, asiakkaan oman kuvauksen tuotteista ja syyn tarkennuksen.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Mitä tiedoille tapahtuu, kun poistan sovelluksen?</button>
+          <div class="faq-a"><p>Kun poistat sovelluksen, pääsy hallintapaneeliin päättyy. Shopify pyytää meitä poistamaan kaupan tiedot 48 tuntia poiston jälkeen, ja poistamme silloin kaikki peruutukset ja asetukset, viimeistään 30 päivän kuluessa. Vie CSV-tiedosto ennen poistamista, jos tarvitset tietoja.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Missä lomake näkyy, ja mitä voin muokata Free-suunnitelmassa?</button>
+          <div class="faq-a"><p>Onboarding luo peruutussivun ja linkittää sen valikkoon, alatunnisteeseen tai kelluvaksi painikkeeksi, valintasi mukaan. Voit myös itse linkittää sivun nykyisestä alatunnisteestasi. Free-suunnitelmassa voit muokata kaikkia tekstejä ja nimikkeitä jokaisella kielellä, ja lomake käyttää teemasi fonttia. Värit, kulmien pyöristys, logo sähköposteissa ja oma valikkoteksti kuuluvat Pro-suunnitelmaan. Free-suunnitelmassa lomakkeen alla näkyy pieni rivi ”Powered by Maiko”. Pro poistaa sen.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Onko käytössä tietojenkäsittelysopimus (DPA), ja keitä ovat alikäsittelijät?</button>
+          <div class="faq-a"><p>Kyllä. Tietosuoja-asetuksen (GDPR) 28 artiklan mukainen DPA koskee kaikkia suunnitelmia, myös Free-suunnitelmaa. Hyväksyt sen sovelluksen asetuksissa, koko teksti on osoitteessa widerruf.app/dpa.html. Alikäsittelijät: Fly.io sovelluspalvelimelle ja tietokannalle Frankfurtissa Saksassa sekä Mailjet sähköpostien lähettämiseen Ranskassa. Kaikki käsittely tapahtuu EU:ssa.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Onko Maiko tarkistettu oman maani lainsäädännön mukaan?</button>
+          <div class="faq-a"><p>Maiko toteuttaa toiminnot, joita direktiivi (EU) 2023/2673 vaatii. Jokainen EU-maa saattaa direktiivin voimaan lähes samalla sanamuodolla, esimerkiksi § 356a BGB Saksassa, § 13a FAGG Itävallassa ja artikla 138a ZVPot-1 Sloveniassa. Olemme ohjelmistokehittäjiä emmekä ole hankkineet erillistä oikeudellista lausuntoa jokaisesta maasta. Kauppasi, peruutusehtojesi ja oikeudellisten tekstiesi oikeudellinen arviointi jää sinulle tai asianajajallesi.</p></div>
         </div>
       </div>
     </div>

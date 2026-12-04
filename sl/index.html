@@ -150,14 +150,101 @@
                 "@type": "Answer",
                 "text": "Paket Free je za vedno brezplačen in vključuje obrazec, potrditvena e-poštna sporočila v vseh 24 jezikih EU in nadzorno ploščo. Paket Pro stane $12/mesec ali $120/leto (17% prihranka) in med drugim doda samodejne Shopify Returns, izključitev izdelkov, lasten rok za odstop in lastno domeno pošiljatelja."
             }
-        }
-    ,
+        },
         {
             "@type": "Question",
             "name": "Ali lahko izključim določene izdelke iz pravice do odstopa?",
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Da. S Pro načrtom lahko določite oznake izdelkov (npr. e-knjiga, po meri). Izdelki s temi oznakami so samodejno izključeni iz odstopa. Izključite lahko tudi cele zbirke. Rok za odstop v obrazcu se šteje od dostave: v paketu Free 20 dni, s paketom Pro ga določite sami (od 14 dni ali brez omejitve)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ali paket Free pokrije vse, kar zahteva EU gumb za odstop?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Da. Vse, kar zahteva Direktiva (EU) 2023/2673, je vključeno v paket Free: jasno označena povezava za odstop v trgovini, obrazec, ki deluje brez prijave stranke in tudi pri naročilih gostov, izbira posameznih izdelkov in količin, drugi korak z gumbom „Potrdi odstop“ ter takojšnje potrditveno e-poštno sporočilo z vsebino izjave ter datumom in uro prejema. Obrazec in e-poštno sporočilo sta na voljo v vseh 24 jezikih EU. Pro doda udobje, kot so samodejni Shopify Returns, izključitev izdelkov, lastne barve in logotip ter odstranitev oznake Maiko."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ali je obrazec dosegljiv ves čas odstopnega roka, tudi pred dostavo?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Da. Obrazec je v trgovini stalno dosegljiv in Maiko nikoli ne zavrne odstopa zaradi časa. Odstopi pred dostavo in pri naročilih brez zabeleženega datuma dostave so sprejeti. Če ima Shopify potrjen datum dostave in odstop prispe po izteku roka (20 dni od dostave v paketu Free, vaš lasten rok s paketom Pro), je kljub temu sprejet in za vas le označen kot „Rok je morda potekel“. Sami odločite, kako boste ravnali. Tako so upoštevana tudi nacionalna pravila z daljšimi roki."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ali lahko stranke odstopijo brez številke naročila?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Obrazec zahteva ime, e-poštni naslov in številko naročila. Če številke ni mogoče povezati z nobenim naročilom, na primer ker jo je stranka napačno vpisala ali pozna le datum nakupa, je odstop kljub temu sprejet. Stranka nato izdelke opiše v polju za prosto besedilo. Ta nastavitev je pri novih namestitvah privzeto vklopljena in jo lahko izklopite v nastavitvah."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ali mora stranka navesti razlog?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ne. Zakon razloga ne zahteva, zato je razdelek z razlogi privzeto skrit. Vklopite ga lahko v urejevalniku obrazca. Navedba razloga nato ostane neobvezna."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kaj vsebuje potrditveno e-poštno sporočilo in kateri časovni pas se uporablja?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Stranka prejme sporočilo takoj po oddaji, v jeziku, ki ga je uporabila v trgovini, na primer v slovenščini. Vsebuje ime, številko naročila, izdelke, od katerih stranka odstopa, s količinami ali strankin lasten opis ter datum in uro prejema. Čas določi naš strežnik v trenutku, ko se izjava shrani, in ne naprava stranke. Datum in ura sta prikazana po srednjeevropskem času (Europe/Berlin, enako kot v Ljubljani ali na Dunaju). Izvoz CSV dodatno vsebuje časovni pas in časovni žig UTC. Če želite sporočilo videti sami, namestite aplikacijo in oddajte testni odstop s svojim e-poštnim naslovom."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ali je paket Free res brezplačen in ali ima omejitve?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Paket Free je brezplačen brez časovne omejitve. Število odstopov ni omejeno, ne mesečno ne skupno. Edina omejitev je zaščita pred neželeno pošto: več kot 10 oddaj z istega e-poštnega naslova v 10 minutah se blokira."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kako dolgo se odstopi hranijo in kaj vsebuje izvoz CSV?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Odstopi se privzeto hranijo 365 dni. V vsakem paketu lahko nastavite lastno obdobje med 1 in 3.650 dnevi, starejši vnosi se nato samodejno izbrišejo. Izvoz CSV vsebuje ID odstopa, datum, uro, časovni pas, časovni žig UTC (ISO 8601), številko naročila, ime stranke, e-poštni naslov, razlog, status, izdelke, od katerih je stranka odstopila, s količinami, strankin lasten opis izdelkov in podrobnosti razloga."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kaj se zgodi s podatki, ko aplikacijo odstranim?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Z odstranitvijo se dostop do nadzorne plošče konča. Shopify nas 48 ur po odstranitvi pozove, naj izbrišemo podatke trgovine, in takrat izbrišemo vse odstope in nastavitve, najpozneje v 30 dneh. Če zapise potrebujete, pred odstranitvijo izvozite datoteko CSV."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kje se obrazec prikaže in kaj lahko prilagodim v paketu Free?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Onboarding ustvari stran za odstop in jo poveže v meniju, nogi ali kot plavajoči gumb, kakor izberete. Stran lahko tudi sami povežete iz obstoječe noge. V paketu Free urejate vsa besedila in oznake v vsakem jeziku, obrazec pa uporablja pisavo vaše teme. Barve, zaobljenost robov, logotip v e-poštnih sporočilih in lastno besedilo v meniju so del paketa Pro. V paketu Free je pod obrazcem majhna vrstica „Powered by Maiko“. Pro jo odstrani."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ali obstaja pogodba o obdelavi podatkov (DPA) in kdo so podobdelovalci?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Da. DPA po 28. členu GDPR velja za vse pakete, tudi za Free. Sprejmete jo v nastavitvah aplikacije, celotno besedilo je na voljo na widerruf.app/dpa.html. Podobdelovalci: Fly.io za aplikacijski strežnik in podatkovno bazo v Frankfurtu v Nemčiji ter Mailjet za pošiljanje e-pošte v Franciji. Vsa obdelava poteka v EU."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ali je bil Maiko preverjen glede na pravo v moji državi?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Maiko izvaja funkcije, ki jih zahteva Direktiva (EU) 2023/2673. Vse države EU jo prenašajo s skoraj enakim besedilom, na primer § 356a BGB v Nemčiji, § 13a FAGG v Avstriji in 138.a člen ZVPot-1 v Sloveniji. Smo razvijalci programske opreme in nismo pridobili ločenega pravnega mnenja za vsako državo. Pravna presoja vaše trgovine, vašega pouka o odstopu in vaših pravnih besedil ostaja na vas ali vašem odvetniku."
             }
         }
     ]
@@ -882,7 +969,7 @@
       transition: max-height .3s ease;
     }
 
-    .faq-item.open .faq-a { max-height: 200px; }
+    .faq-item.open .faq-a { max-height: 900px; }
 
     .faq-a p {
       padding-bottom: 20px;
@@ -1431,6 +1518,50 @@
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ali lahko izključim določene izdelke iz pravice do odstopa?</button>
           <div class="faq-a"><p>Da. S Pro načrtom lahko določite oznake izdelkov, npr. "e-knjiga" ali "po meri". Izdelki s temi oznakami so samodejno skriti v obrazcu za odstop. Izključite lahko tudi cele zbirke. Rok za odstop v obrazcu se šteje od dostave: v paketu Free 20 dni, s paketom Pro ga določite sami (od 14 dni ali brez omejitve).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ali paket Free pokrije vse, kar zahteva EU gumb za odstop?</button>
+          <div class="faq-a"><p>Da. Vse, kar zahteva Direktiva (EU) 2023/2673, je vključeno v paket Free: jasno označena povezava za odstop v trgovini, obrazec, ki deluje brez prijave stranke in tudi pri naročilih gostov, izbira posameznih izdelkov in količin, drugi korak z gumbom „Potrdi odstop“ ter takojšnje potrditveno e-poštno sporočilo z vsebino izjave ter datumom in uro prejema. Obrazec in e-poštno sporočilo sta na voljo v vseh 24 jezikih EU. Pro doda udobje, kot so samodejni Shopify Returns, izključitev izdelkov, lastne barve in logotip ter odstranitev oznake Maiko.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ali je obrazec dosegljiv ves čas odstopnega roka, tudi pred dostavo?</button>
+          <div class="faq-a"><p>Da. Obrazec je v trgovini stalno dosegljiv in Maiko nikoli ne zavrne odstopa zaradi časa. Odstopi pred dostavo in pri naročilih brez zabeleženega datuma dostave so sprejeti. Če ima Shopify potrjen datum dostave in odstop prispe po izteku roka (20 dni od dostave v paketu Free, vaš lasten rok s paketom Pro), je kljub temu sprejet in za vas le označen kot „Rok je morda potekel“. Sami odločite, kako boste ravnali. Tako so upoštevana tudi nacionalna pravila z daljšimi roki.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ali lahko stranke odstopijo brez številke naročila?</button>
+          <div class="faq-a"><p>Obrazec zahteva ime, e-poštni naslov in številko naročila. Če številke ni mogoče povezati z nobenim naročilom, na primer ker jo je stranka napačno vpisala ali pozna le datum nakupa, je odstop kljub temu sprejet. Stranka nato izdelke opiše v polju za prosto besedilo. Ta nastavitev je pri novih namestitvah privzeto vklopljena in jo lahko izklopite v nastavitvah.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ali mora stranka navesti razlog?</button>
+          <div class="faq-a"><p>Ne. Zakon razloga ne zahteva, zato je razdelek z razlogi privzeto skrit. Vklopite ga lahko v urejevalniku obrazca. Navedba razloga nato ostane neobvezna.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kaj vsebuje potrditveno e-poštno sporočilo in kateri časovni pas se uporablja?</button>
+          <div class="faq-a"><p>Stranka prejme sporočilo takoj po oddaji, v jeziku, ki ga je uporabila v trgovini, na primer v slovenščini. Vsebuje ime, številko naročila, izdelke, od katerih stranka odstopa, s količinami ali strankin lasten opis ter datum in uro prejema. Čas določi naš strežnik v trenutku, ko se izjava shrani, in ne naprava stranke. Datum in ura sta prikazana po srednjeevropskem času (Europe/Berlin, enako kot v Ljubljani ali na Dunaju). Izvoz CSV dodatno vsebuje časovni pas in časovni žig UTC. Če želite sporočilo videti sami, namestite aplikacijo in oddajte testni odstop s svojim e-poštnim naslovom.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ali je paket Free res brezplačen in ali ima omejitve?</button>
+          <div class="faq-a"><p>Paket Free je brezplačen brez časovne omejitve. Število odstopov ni omejeno, ne mesečno ne skupno. Edina omejitev je zaščita pred neželeno pošto: več kot 10 oddaj z istega e-poštnega naslova v 10 minutah se blokira.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kako dolgo se odstopi hranijo in kaj vsebuje izvoz CSV?</button>
+          <div class="faq-a"><p>Odstopi se privzeto hranijo 365 dni. V vsakem paketu lahko nastavite lastno obdobje med 1 in 3.650 dnevi, starejši vnosi se nato samodejno izbrišejo. Izvoz CSV vsebuje ID odstopa, datum, uro, časovni pas, časovni žig UTC (ISO 8601), številko naročila, ime stranke, e-poštni naslov, razlog, status, izdelke, od katerih je stranka odstopila, s količinami, strankin lasten opis izdelkov in podrobnosti razloga.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kaj se zgodi s podatki, ko aplikacijo odstranim?</button>
+          <div class="faq-a"><p>Z odstranitvijo se dostop do nadzorne plošče konča. Shopify nas 48 ur po odstranitvi pozove, naj izbrišemo podatke trgovine, in takrat izbrišemo vse odstope in nastavitve, najpozneje v 30 dneh. Če zapise potrebujete, pred odstranitvijo izvozite datoteko CSV.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kje se obrazec prikaže in kaj lahko prilagodim v paketu Free?</button>
+          <div class="faq-a"><p>Onboarding ustvari stran za odstop in jo poveže v meniju, nogi ali kot plavajoči gumb, kakor izberete. Stran lahko tudi sami povežete iz obstoječe noge. V paketu Free urejate vsa besedila in oznake v vsakem jeziku, obrazec pa uporablja pisavo vaše teme. Barve, zaobljenost robov, logotip v e-poštnih sporočilih in lastno besedilo v meniju so del paketa Pro. V paketu Free je pod obrazcem majhna vrstica „Powered by Maiko“. Pro jo odstrani.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ali obstaja pogodba o obdelavi podatkov (DPA) in kdo so podobdelovalci?</button>
+          <div class="faq-a"><p>Da. DPA po 28. členu GDPR velja za vse pakete, tudi za Free. Sprejmete jo v nastavitvah aplikacije, celotno besedilo je na voljo na widerruf.app/dpa.html. Podobdelovalci: Fly.io za aplikacijski strežnik in podatkovno bazo v Frankfurtu v Nemčiji ter Mailjet za pošiljanje e-pošte v Franciji. Vsa obdelava poteka v EU.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ali je bil Maiko preverjen glede na pravo v moji državi?</button>
+          <div class="faq-a"><p>Maiko izvaja funkcije, ki jih zahteva Direktiva (EU) 2023/2673. Vse države EU jo prenašajo s skoraj enakim besedilom, na primer § 356a BGB v Nemčiji, § 13a FAGG v Avstriji in 138.a člen ZVPot-1 v Sloveniji. Smo razvijalci programske opreme in nismo pridobili ločenega pravnega mnenja za vsako državo. Pravna presoja vaše trgovine, vašega pouka o odstopu in vaših pravnih besedil ostaja na vas ali vašem odvetniku.</p></div>
         </div>
       </div>
     </div>

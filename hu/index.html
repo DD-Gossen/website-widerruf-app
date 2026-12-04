@@ -150,14 +150,101 @@
                 "@type": "Answer",
                 "text": "A Free csomag örökre ingyenes, és tartalmazza az űrlapot, a visszaigazoló e-maileket mind a 24 EU nyelven, valamint a vezérlőpultot. A Pro csomag havi $12 vagy évi $120 (17% megtakarítás), és többek között automatikus Shopify Returns-t, termékkizárást, saját elállási határidőt és saját feladói domaint kínál."
             }
-        }
-    ,
+        },
         {
             "@type": "Question",
             "name": "Kizárhatok bizonyos termékeket az elállási jogból?",
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Igen. A Pro csomagban termékcímkéket határozhat meg (pl. e-könyv, egyedi gyártás). Az ilyen címkéjű termékek automatikusan kizárásra kerülnek az elállásból. Teljes kollekciókat is kizárhat. Az űrlapon az elállási határidő a kézbesítéstől számít: a Free csomagban 20 nap, a Pro csomagban saját maga állítja be (legalább 14 nap vagy korlátozás nélkül)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Lefed a Free csomag mindent, amit az uniós elállási gomb megkövetel?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Igen. Minden, amit az (EU) 2023/2673 irányelv előír, benne van a Free csomagban: jól láthatóan megjelölt elállási link a webáruházban, bejelentkezés nélkül és vendégrendeléseknél is működő űrlap, az egyes tételek és mennyiségek kiválasztása, egy második lépés az „Elállás megerősítése” gombbal, valamint azonnali visszaigazoló e-mail a nyilatkozat tartalmával és a beérkezés dátumával és időpontjával. Az űrlap és az e-mail mind a 24 uniós nyelven elérhető. A Pro kényelmi funkciókat ad hozzá, például automatikus Shopify Returns-t, termékkizárást, saját színeket és logót, valamint a Maiko-jelölés eltávolítását."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Elérhető az űrlap a teljes elállási határidő alatt, a kézbesítés előtt is?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Igen. Az űrlap folyamatosan elérhető a webáruházban, és a Maiko soha nem utasít el elállást az idő miatt. A kézbesítés előtti elállásokat és a rögzített kézbesítési dátum nélküli rendeléseknél érkező elállásokat is befogadja. Ha a Shopify ismer egy megerősített kézbesítési dátumot, és az elállás a határidő után érkezik (a Free csomagban 20 nappal a kézbesítés után, a Pro csomagban a saját határidőd után), a Maiko akkor is befogadja, és csak megjelöli neked „A határidő talán lejárt” jelzéssel. Te döntöd el, hogyan kezeled. Így a hosszabb határidőt előíró nemzeti szabályok is le vannak fedve."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Elállhatnak a vásárlók rendelésszám nélkül?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Az űrlap nevet, e-mail-címet és rendelésszámot kér. Ha a szám egyetlen rendeléshez sem rendelhető hozzá, például mert a vásárló elgépelte, vagy csak a vásárlás dátumát tudja, a Maiko ennek ellenére befogadja az elállást. A vásárló ilyenkor egy szabad szöveges mezőben írja le a tételeket. Ez a beállítás új telepítéseknél alapból be van kapcsolva, és a beállításokban kikapcsolható."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Meg kell adnia a vásárlónak az okot?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nem. A törvény nem ír elő indoklást, ezért az ok megadására szolgáló rész alapból rejtve van. Az űrlapszerkesztőben bekapcsolhatod. Ekkor is önkéntes marad."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Mit tartalmaz a visszaigazoló e-mail, és melyik időzónát használja?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A vásárló közvetlenül a beküldés után megkapja az e-mailt, azon a nyelven, amelyet a webáruházban használt, például magyarul. Tartalmazza a nevet, a rendelésszámot, az elállással érintett tételeket mennyiséggel vagy a vásárló saját leírását, valamint a beérkezés dátumát és időpontját. Az időpontot a szerverünk rögzíti a nyilatkozat mentésének pillanatában, nem a vásárló eszköze. A dátum és az időpont közép-európai idő szerint jelenik meg (Europe/Berlin, ugyanaz, mint Ljubljanában vagy Bécsben). A CSV-export ezen felül tartalmazza az időzónát és az UTC-időbélyeget. Ha magad is látni szeretnéd az e-mailt, telepítsd az alkalmazást, és küldj be egy tesztelállást a saját e-mail-címeddel."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Tényleg ingyenes a Free csomag, és vannak korlátai?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A Free csomag időkorlát nélkül ingyenes. Az elállások száma nincs korlátozva, sem havonta, sem összesen. Az egyetlen korlátozás a spamvédelem: ugyanarról az e-mail-címről 10 percen belül érkező 10-nél több beküldést letiltunk."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Meddig tároljuk az elállásokat, és mit tartalmaz a CSV-export?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Az elállásokat alapértelmezés szerint 365 napig tároljuk. Minden csomagban beállíthatsz saját időtartamot 1 és 3 650 nap között, a régebbi bejegyzések ekkor automatikusan törlődnek. A CSV-export tartalmazza az elállás azonosítóját (ID), a dátumot, az időpontot, az időzónát, az UTC-időbélyeget (ISO 8601), a rendelésszámot, a vásárló nevét, az e-mail-címet, az okot, az állapotot, az elállással érintett tételeket mennyiséggel, a vásárló saját leírását a tételekről és az ok részleteit."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Mi történik az adatokkal, ha eltávolítom az alkalmazást?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Az eltávolítással megszűnik a hozzáférés a vezérlőpulthoz. A Shopify 48 órával az eltávolítás után felkér minket az áruház adatainak törlésére, ekkor törlünk minden elállást és beállítást, legkésőbb 30 napon belül. Ha szükséged van a bejegyzésekre, az eltávolítás előtt exportáld a CSV-fájlt."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Hol jelenik meg az űrlap, és mit szabhatok testre a Free csomagban?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Az onboarding létrehoz egy elállási oldalt, és belinkeli a menüben, a láblécben vagy lebegő gombként, ahogy választod. Az oldalt a meglévő láblécedből magad is belinkelheted. A Free csomagban minden szöveget és feliratot szerkeszthetsz minden nyelven, az űrlap pedig a témád betűtípusát használja. A színek, a sarkok lekerekítése, a logó az e-mailekben és a saját menüfelirat a Pro része. A Free csomagban az űrlap alatt egy kis „Powered by Maiko” sor jelenik meg. A Pro eltávolítja."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Van adatfeldolgozási szerződés (DPA), és kik a további adatfeldolgozók?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Igen. A GDPR 28. cikke szerinti DPA minden csomagra vonatkozik, a Free csomagra is. Az alkalmazás beállításaiban fogadod el, a teljes szöveg a widerruf.app/dpa.html címen található. További adatfeldolgozók: a Fly.io az alkalmazásszerverhez és az adatbázishoz Frankfurtban, Németországban, valamint a Mailjet az e-mailek kézbesítéséhez Franciaországban. Minden adatkezelés az EU-ban történik."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Ellenőrizték a Maikót az én országom joga szerint?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A Maiko az (EU) 2023/2673 irányelv által előírt funkciókat valósítja meg. Az irányelvet minden uniós ország szinte azonos szöveggel ülteti át, például Németországban a § 356a BGB, Ausztriában a § 13a FAGG, Szlovéniában pedig a ZVPot-1 138a. cikke. Szoftverfejlesztők vagyunk, és nem kértünk külön jogi szakvéleményt minden országra. A webáruházad, az elállási tájékoztatód és a jogi szövegeid jogi megítélése a te vagy az ügyvéded feladata marad."
             }
         }
     ]
@@ -882,7 +969,7 @@
       transition: max-height .3s ease;
     }
 
-    .faq-item.open .faq-a { max-height: 200px; }
+    .faq-item.open .faq-a { max-height: 900px; }
 
     .faq-a p {
       padding-bottom: 20px;
@@ -1431,6 +1518,50 @@
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Kizárhatok bizonyos termékeket az elállási jogból?</button>
           <div class="faq-a"><p>Igen. A Pro csomagban termékcímkéket határozhat meg, pl. "e-könyv" vagy "egyedi gyártás". Az ilyen címkéjű termékek automatikusan elrejtésre kerülnek az elállási űrlapon. Teljes kollekciókat is kizárhat. Az űrlapon az elállási határidő a kézbesítéstől számít: a Free csomagban 20 nap, a Pro csomagban saját maga állítja be (legalább 14 nap vagy korlátozás nélkül).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Lefed a Free csomag mindent, amit az uniós elállási gomb megkövetel?</button>
+          <div class="faq-a"><p>Igen. Minden, amit az (EU) 2023/2673 irányelv előír, benne van a Free csomagban: jól láthatóan megjelölt elállási link a webáruházban, bejelentkezés nélkül és vendégrendeléseknél is működő űrlap, az egyes tételek és mennyiségek kiválasztása, egy második lépés az „Elállás megerősítése” gombbal, valamint azonnali visszaigazoló e-mail a nyilatkozat tartalmával és a beérkezés dátumával és időpontjával. Az űrlap és az e-mail mind a 24 uniós nyelven elérhető. A Pro kényelmi funkciókat ad hozzá, például automatikus Shopify Returns-t, termékkizárást, saját színeket és logót, valamint a Maiko-jelölés eltávolítását.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Elérhető az űrlap a teljes elállási határidő alatt, a kézbesítés előtt is?</button>
+          <div class="faq-a"><p>Igen. Az űrlap folyamatosan elérhető a webáruházban, és a Maiko soha nem utasít el elállást az idő miatt. A kézbesítés előtti elállásokat és a rögzített kézbesítési dátum nélküli rendeléseknél érkező elállásokat is befogadja. Ha a Shopify ismer egy megerősített kézbesítési dátumot, és az elállás a határidő után érkezik (a Free csomagban 20 nappal a kézbesítés után, a Pro csomagban a saját határidőd után), a Maiko akkor is befogadja, és csak megjelöli neked „A határidő talán lejárt” jelzéssel. Te döntöd el, hogyan kezeled. Így a hosszabb határidőt előíró nemzeti szabályok is le vannak fedve.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Elállhatnak a vásárlók rendelésszám nélkül?</button>
+          <div class="faq-a"><p>Az űrlap nevet, e-mail-címet és rendelésszámot kér. Ha a szám egyetlen rendeléshez sem rendelhető hozzá, például mert a vásárló elgépelte, vagy csak a vásárlás dátumát tudja, a Maiko ennek ellenére befogadja az elállást. A vásárló ilyenkor egy szabad szöveges mezőben írja le a tételeket. Ez a beállítás új telepítéseknél alapból be van kapcsolva, és a beállításokban kikapcsolható.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Meg kell adnia a vásárlónak az okot?</button>
+          <div class="faq-a"><p>Nem. A törvény nem ír elő indoklást, ezért az ok megadására szolgáló rész alapból rejtve van. Az űrlapszerkesztőben bekapcsolhatod. Ekkor is önkéntes marad.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Mit tartalmaz a visszaigazoló e-mail, és melyik időzónát használja?</button>
+          <div class="faq-a"><p>A vásárló közvetlenül a beküldés után megkapja az e-mailt, azon a nyelven, amelyet a webáruházban használt, például magyarul. Tartalmazza a nevet, a rendelésszámot, az elállással érintett tételeket mennyiséggel vagy a vásárló saját leírását, valamint a beérkezés dátumát és időpontját. Az időpontot a szerverünk rögzíti a nyilatkozat mentésének pillanatában, nem a vásárló eszköze. A dátum és az időpont közép-európai idő szerint jelenik meg (Europe/Berlin, ugyanaz, mint Ljubljanában vagy Bécsben). A CSV-export ezen felül tartalmazza az időzónát és az UTC-időbélyeget. Ha magad is látni szeretnéd az e-mailt, telepítsd az alkalmazást, és küldj be egy tesztelállást a saját e-mail-címeddel.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Tényleg ingyenes a Free csomag, és vannak korlátai?</button>
+          <div class="faq-a"><p>A Free csomag időkorlát nélkül ingyenes. Az elállások száma nincs korlátozva, sem havonta, sem összesen. Az egyetlen korlátozás a spamvédelem: ugyanarról az e-mail-címről 10 percen belül érkező 10-nél több beküldést letiltunk.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Meddig tároljuk az elállásokat, és mit tartalmaz a CSV-export?</button>
+          <div class="faq-a"><p>Az elállásokat alapértelmezés szerint 365 napig tároljuk. Minden csomagban beállíthatsz saját időtartamot 1 és 3 650 nap között, a régebbi bejegyzések ekkor automatikusan törlődnek. A CSV-export tartalmazza az elállás azonosítóját (ID), a dátumot, az időpontot, az időzónát, az UTC-időbélyeget (ISO 8601), a rendelésszámot, a vásárló nevét, az e-mail-címet, az okot, az állapotot, az elállással érintett tételeket mennyiséggel, a vásárló saját leírását a tételekről és az ok részleteit.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Mi történik az adatokkal, ha eltávolítom az alkalmazást?</button>
+          <div class="faq-a"><p>Az eltávolítással megszűnik a hozzáférés a vezérlőpulthoz. A Shopify 48 órával az eltávolítás után felkér minket az áruház adatainak törlésére, ekkor törlünk minden elállást és beállítást, legkésőbb 30 napon belül. Ha szükséged van a bejegyzésekre, az eltávolítás előtt exportáld a CSV-fájlt.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Hol jelenik meg az űrlap, és mit szabhatok testre a Free csomagban?</button>
+          <div class="faq-a"><p>Az onboarding létrehoz egy elállási oldalt, és belinkeli a menüben, a láblécben vagy lebegő gombként, ahogy választod. Az oldalt a meglévő láblécedből magad is belinkelheted. A Free csomagban minden szöveget és feliratot szerkeszthetsz minden nyelven, az űrlap pedig a témád betűtípusát használja. A színek, a sarkok lekerekítése, a logó az e-mailekben és a saját menüfelirat a Pro része. A Free csomagban az űrlap alatt egy kis „Powered by Maiko” sor jelenik meg. A Pro eltávolítja.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Van adatfeldolgozási szerződés (DPA), és kik a további adatfeldolgozók?</button>
+          <div class="faq-a"><p>Igen. A GDPR 28. cikke szerinti DPA minden csomagra vonatkozik, a Free csomagra is. Az alkalmazás beállításaiban fogadod el, a teljes szöveg a widerruf.app/dpa.html címen található. További adatfeldolgozók: a Fly.io az alkalmazásszerverhez és az adatbázishoz Frankfurtban, Németországban, valamint a Mailjet az e-mailek kézbesítéséhez Franciaországban. Minden adatkezelés az EU-ban történik.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Ellenőrizték a Maikót az én országom joga szerint?</button>
+          <div class="faq-a"><p>A Maiko az (EU) 2023/2673 irányelv által előírt funkciókat valósítja meg. Az irányelvet minden uniós ország szinte azonos szöveggel ülteti át, például Németországban a § 356a BGB, Ausztriában a § 13a FAGG, Szlovéniában pedig a ZVPot-1 138a. cikke. Szoftverfejlesztők vagyunk, és nem kértünk külön jogi szakvéleményt minden országra. A webáruházad, az elállási tájékoztatód és a jogi szövegeid jogi megítélése a te vagy az ügyvéded feladata marad.</p></div>
         </div>
       </div>
     </div>

@@ -150,14 +150,101 @@
                 "@type": "Answer",
                 "text": "Le plan Free est gratuit pour toujours et comprend le formulaire, les e-mails de confirmation dans les 24 langues de l'UE et le tableau de bord. Le plan Pro coûte $12/mois ou $120/an (17% d'économie) et ajoute notamment Shopify Returns automatique, l'exclusion de produits, votre propre délai de rétractation et un domaine d'envoi personnalisé."
             }
-        }
-    ,
+        },
         {
             "@type": "Question",
             "name": "Puis-je exclure certains produits du droit de rétractation ?",
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Oui. Avec le plan Pro, vous pouvez définir des tags produit (par ex. e-book, sur-mesure). Les produits avec ces tags sont automatiquement exclus de la rétractation. Vous pouvez aussi exclure des collections entières. Le délai de rétractation dans le formulaire court à partir de la livraison : 20 jours avec le plan Free, réglable avec Pro (à partir de 14 jours ou sans limite)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Le plan Free couvre-t-il tout ce qu'exige le bouton de rétractation de l'UE ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui. Tout ce qu'exige la directive (UE) 2023/2673 est inclus dans le plan Free : un lien de rétractation clairement identifié dans la boutique, un formulaire qui fonctionne sans connexion client et pour les commandes en tant qu'invité, la sélection d'articles et de quantités, une deuxième étape avec le bouton « Confirmer la rétractation » et un e-mail de confirmation immédiat avec le contenu de la déclaration ainsi que la date et l'heure de réception. Le formulaire et l'e-mail sont disponibles dans les 24 langues de l'UE. Pro ajoute du confort, comme Shopify Returns automatique, l'exclusion de produits, vos propres couleurs et logo, et la suppression de la mention Maiko."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Le formulaire est-il accessible pendant tout le délai de rétractation, y compris avant la livraison ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui. Le formulaire est accessible en permanence dans la boutique et Maiko ne refuse jamais une rétractation pour une question de délai. Les rétractations avant la livraison et pour les commandes sans date de livraison enregistrée sont acceptées. Si Shopify dispose d'une date de livraison confirmée et que la rétractation arrive après le délai (20 jours à compter de la livraison avec le plan Free, votre propre délai avec Pro), elle est tout de même acceptée et simplement signalée pour vous comme « Délai peut-être dépassé ». C'est vous qui décidez de la suite. Les règles nationales prévoyant des délais plus longs sont ainsi également couvertes."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Les clients peuvent-ils se rétracter sans numéro de commande ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le formulaire demande le nom, l'e-mail et le numéro de commande. Si le numéro ne correspond à aucune commande, par exemple parce que le client l'a mal saisi ou ne connaît que la date d'achat, la rétractation est tout de même acceptée. Le client décrit alors les articles dans un champ de texte libre. Ce réglage est activé par défaut pour les nouvelles installations et peut être désactivé dans les paramètres."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Le client doit-il indiquer un motif ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Non. La loi n'exige aucun motif, c'est pourquoi la section des motifs est masquée par défaut. Vous pouvez l'activer dans l'éditeur de formulaire. Elle reste alors facultative."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Que contient l'e-mail de confirmation, et quel fuseau horaire est utilisé ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le client reçoit l'e-mail juste après l'envoi, dans la langue qu'il a utilisée dans la boutique, par exemple en français. Il contient le nom, le numéro de commande, les articles concernés avec leurs quantités ou la description rédigée par le client, ainsi que la date et l'heure de réception. L'heure est fixée par notre serveur au moment où la déclaration est enregistrée, et non par l'appareil du client. La date et l'heure sont indiquées à l'heure d'Europe centrale (Europe/Berlin, comme à Ljubljana ou à Vienne). L'export CSV contient en plus le fuseau horaire et l'horodatage UTC. Pour voir l'e-mail vous-même, installez l'application et envoyez une rétractation de test avec votre propre adresse e-mail."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Le plan Free est-il vraiment gratuit, et y a-t-il des limites ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le plan Free est gratuit sans limite de durée. Le nombre de rétractations n'est pas limité, ni par mois ni au total. La seule restriction est la protection anti-spam : plus de 10 envois depuis la même adresse e-mail en 10 minutes sont bloqués."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Combien de temps les rétractations sont-elles conservées, et que contient l'export CSV ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Par défaut, les rétractations sont conservées 365 jours. Avec chaque plan, vous pouvez définir votre propre durée entre 1 et 3 650 jours, les entrées plus anciennes sont alors supprimées automatiquement. L'export CSV contient l'ID de la rétractation, la date, l'heure, le fuseau horaire, l'horodatage UTC (ISO 8601), le numéro de commande, le nom du client, l'e-mail, le motif, le statut, les articles concernés avec leurs quantités, la description des articles rédigée par le client et les précisions sur le motif."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Que deviennent les données si je désinstalle l'application ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "L'accès au tableau de bord prend fin avec la désinstallation. Shopify nous demande de supprimer les données de la boutique 48 heures après la désinstallation, et nous supprimons alors toutes les rétractations et tous les réglages, au plus tard sous 30 jours. Exportez le fichier CSV avant la désinstallation si vous avez besoin des enregistrements."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Où le formulaire apparaît-il, et que puis-je personnaliser avec le plan Free ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "L'onboarding crée une page de rétractation et la relie dans votre menu, votre pied de page ou sous forme de bouton flottant, selon votre choix. Vous pouvez aussi ajouter vous-même un lien vers la page dans votre pied de page existant. Avec le plan Free, vous modifiez tous les textes et libellés dans chaque langue, et le formulaire utilise la police de votre thème. Les couleurs, l'arrondi des angles, le logo dans les e-mails et un libellé de menu personnalisé font partie de Pro. Avec le plan Free, une petite ligne « Powered by Maiko » apparaît sous le formulaire. Pro la supprime."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Existe-t-il un accord de traitement des données (DPA), et qui sont les sous-traitants ultérieurs ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui. Le DPA au sens de l'art. 28 du RGPD s'applique à tous les plans, y compris Free. Vous l'acceptez dans les paramètres de l'application, le texte complet se trouve sur widerruf.app/dpa.html. Sous-traitants ultérieurs : Fly.io pour le serveur d'application et la base de données à Francfort, en Allemagne, et Mailjet pour l'envoi des e-mails en France. Tout le traitement a lieu dans l'UE."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Maiko a-t-il été vérifié au regard du droit de mon pays ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Maiko met en œuvre les fonctions exigées par la directive (UE) 2023/2673, que chaque pays de l'UE transpose avec une formulation presque identique, par exemple le § 356a BGB en Allemagne, le § 13a FAGG en Autriche et l'article 138a ZVPot-1 en Slovénie. Nous sommes des développeurs de logiciels et n'avons pas obtenu d'avis juridique distinct pour chaque pays. L'appréciation juridique de votre boutique, de vos conditions de rétractation et de vos textes juridiques vous revient, à vous ou à votre avocat."
             }
         }
     ]
@@ -882,7 +969,7 @@
       transition: max-height .3s ease;
     }
 
-    .faq-item.open .faq-a { max-height: 200px; }
+    .faq-item.open .faq-a { max-height: 900px; }
 
     .faq-a p {
       padding-bottom: 20px;
@@ -1431,6 +1518,50 @@
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Puis-je exclure certains produits du droit de rétractation ?</button>
           <div class="faq-a"><p>Oui. Avec le plan Pro, vous pouvez définir des tags produit, par ex. « e-book » ou « sur-mesure ». Les produits avec ces tags sont automatiquement masqués dans le formulaire de rétractation. Vous pouvez aussi exclure des collections entières. Le délai de rétractation dans le formulaire court à partir de la livraison : 20 jours avec le plan Free, réglable avec Pro (à partir de 14 jours ou sans limite).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Le plan Free couvre-t-il tout ce qu'exige le bouton de rétractation de l'UE ?</button>
+          <div class="faq-a"><p>Oui. Tout ce qu'exige la directive (UE) 2023/2673 est inclus dans le plan Free : un lien de rétractation clairement identifié dans la boutique, un formulaire qui fonctionne sans connexion client et pour les commandes en tant qu'invité, la sélection d'articles et de quantités, une deuxième étape avec le bouton « Confirmer la rétractation » et un e-mail de confirmation immédiat avec le contenu de la déclaration ainsi que la date et l'heure de réception. Le formulaire et l'e-mail sont disponibles dans les 24 langues de l'UE. Pro ajoute du confort, comme Shopify Returns automatique, l'exclusion de produits, vos propres couleurs et logo, et la suppression de la mention Maiko.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Le formulaire est-il accessible pendant tout le délai de rétractation, y compris avant la livraison ?</button>
+          <div class="faq-a"><p>Oui. Le formulaire est accessible en permanence dans la boutique et Maiko ne refuse jamais une rétractation pour une question de délai. Les rétractations avant la livraison et pour les commandes sans date de livraison enregistrée sont acceptées. Si Shopify dispose d'une date de livraison confirmée et que la rétractation arrive après le délai (20 jours à compter de la livraison avec le plan Free, votre propre délai avec Pro), elle est tout de même acceptée et simplement signalée pour vous comme « Délai peut-être dépassé ». C'est vous qui décidez de la suite. Les règles nationales prévoyant des délais plus longs sont ainsi également couvertes.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Les clients peuvent-ils se rétracter sans numéro de commande ?</button>
+          <div class="faq-a"><p>Le formulaire demande le nom, l'e-mail et le numéro de commande. Si le numéro ne correspond à aucune commande, par exemple parce que le client l'a mal saisi ou ne connaît que la date d'achat, la rétractation est tout de même acceptée. Le client décrit alors les articles dans un champ de texte libre. Ce réglage est activé par défaut pour les nouvelles installations et peut être désactivé dans les paramètres.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Le client doit-il indiquer un motif ?</button>
+          <div class="faq-a"><p>Non. La loi n'exige aucun motif, c'est pourquoi la section des motifs est masquée par défaut. Vous pouvez l'activer dans l'éditeur de formulaire. Elle reste alors facultative.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Que contient l'e-mail de confirmation, et quel fuseau horaire est utilisé ?</button>
+          <div class="faq-a"><p>Le client reçoit l'e-mail juste après l'envoi, dans la langue qu'il a utilisée dans la boutique, par exemple en français. Il contient le nom, le numéro de commande, les articles concernés avec leurs quantités ou la description rédigée par le client, ainsi que la date et l'heure de réception. L'heure est fixée par notre serveur au moment où la déclaration est enregistrée, et non par l'appareil du client. La date et l'heure sont indiquées à l'heure d'Europe centrale (Europe/Berlin, comme à Ljubljana ou à Vienne). L'export CSV contient en plus le fuseau horaire et l'horodatage UTC. Pour voir l'e-mail vous-même, installez l'application et envoyez une rétractation de test avec votre propre adresse e-mail.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Le plan Free est-il vraiment gratuit, et y a-t-il des limites ?</button>
+          <div class="faq-a"><p>Le plan Free est gratuit sans limite de durée. Le nombre de rétractations n'est pas limité, ni par mois ni au total. La seule restriction est la protection anti-spam : plus de 10 envois depuis la même adresse e-mail en 10 minutes sont bloqués.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Combien de temps les rétractations sont-elles conservées, et que contient l'export CSV ?</button>
+          <div class="faq-a"><p>Par défaut, les rétractations sont conservées 365 jours. Avec chaque plan, vous pouvez définir votre propre durée entre 1 et 3 650 jours, les entrées plus anciennes sont alors supprimées automatiquement. L'export CSV contient l'ID de la rétractation, la date, l'heure, le fuseau horaire, l'horodatage UTC (ISO 8601), le numéro de commande, le nom du client, l'e-mail, le motif, le statut, les articles concernés avec leurs quantités, la description des articles rédigée par le client et les précisions sur le motif.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Que deviennent les données si je désinstalle l'application ?</button>
+          <div class="faq-a"><p>L'accès au tableau de bord prend fin avec la désinstallation. Shopify nous demande de supprimer les données de la boutique 48 heures après la désinstallation, et nous supprimons alors toutes les rétractations et tous les réglages, au plus tard sous 30 jours. Exportez le fichier CSV avant la désinstallation si vous avez besoin des enregistrements.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Où le formulaire apparaît-il, et que puis-je personnaliser avec le plan Free ?</button>
+          <div class="faq-a"><p>L'onboarding crée une page de rétractation et la relie dans votre menu, votre pied de page ou sous forme de bouton flottant, selon votre choix. Vous pouvez aussi ajouter vous-même un lien vers la page dans votre pied de page existant. Avec le plan Free, vous modifiez tous les textes et libellés dans chaque langue, et le formulaire utilise la police de votre thème. Les couleurs, l'arrondi des angles, le logo dans les e-mails et un libellé de menu personnalisé font partie de Pro. Avec le plan Free, une petite ligne « Powered by Maiko » apparaît sous le formulaire. Pro la supprime.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Existe-t-il un accord de traitement des données (DPA), et qui sont les sous-traitants ultérieurs ?</button>
+          <div class="faq-a"><p>Oui. Le DPA au sens de l'art. 28 du RGPD s'applique à tous les plans, y compris Free. Vous l'acceptez dans les paramètres de l'application, le texte complet se trouve sur widerruf.app/dpa.html. Sous-traitants ultérieurs : Fly.io pour le serveur d'application et la base de données à Francfort, en Allemagne, et Mailjet pour l'envoi des e-mails en France. Tout le traitement a lieu dans l'UE.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">Maiko a-t-il été vérifié au regard du droit de mon pays ?</button>
+          <div class="faq-a"><p>Maiko met en œuvre les fonctions exigées par la directive (UE) 2023/2673, que chaque pays de l'UE transpose avec une formulation presque identique, par exemple le § 356a BGB en Allemagne, le § 13a FAGG en Autriche et l'article 138a ZVPot-1 en Slovénie. Nous sommes des développeurs de logiciels et n'avons pas obtenu d'avis juridique distinct pour chaque pays. L'appréciation juridique de votre boutique, de vos conditions de rétractation et de vos textes juridiques vous revient, à vous ou à votre avocat.</p></div>
         </div>
       </div>
     </div>
